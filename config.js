@@ -1,7 +1,7 @@
 // ###########################################
 // ##### Import required modules (START) #####
 // ###########################################
-import * as log from "deno-std-log";
+import * as log from "@std/log";
 // #########################################
 // ##### Import required modules (END) #####
 // #########################################
@@ -47,13 +47,14 @@ export const logging = {
 
   handlers: {
 
-    console: new log.handlers.ConsoleHandler("DEBUG", {
+    console: new log.ConsoleHandler("DEBUG", {
       
-      formatter: "{datetime} {levelName} {msg}",
+      // ##### Note: @std/log only accepts formatter functions (string templates were removed after std 0.167).
+      formatter: (rec) => `${rec.datetime.toISOString()} ${rec.levelName} ${rec.msg}`,
 
     }),
 
-    file: new log.handlers.RotatingFileHandler("INFO", {
+    file: new log.RotatingFileHandler("INFO", {
 
       filename: "./logs/process.log",
       maxBytes: 15,

@@ -15,11 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup deno
-        uses: denoland/setup-deno@main
+        uses: denoland/setup-deno@v2
         with:
-          deno-version: v1.28.x
+          deno-version: v2.x
       - name: Check out repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
       - name: Create Log Directory
         run: mkdir -p logs
       - name: Run Corpus Processor
@@ -34,7 +34,7 @@ jobs:
         id: date
         run: echo "title='Automatic Corpus Processing: $(date +'%Y-%m-%d')'" >> $GITHUB_OUTPUT
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v4
+        uses: peter-evans/create-pull-request@v7
         with:
           title: ${{ env.title }}
           branch: corpus-update

@@ -28,11 +28,9 @@
 // ###########################################
 // ##### Import required modules (START) #####
 // ###########################################
-import { config } from "dotenv";
-import { parse } from "deno-std-flags";
-import * as retried from "retried";
+import { load } from "@std/dotenv";
+import { parseArgs } from "@std/cli/parse-args";
 
-import { readJSON, readJSONFromURL, writeJSON, writeTXT } from "flat-data";
 import * as citationJS from "@citation-js/core";
 import "@enkore/citationjs-plugin"; // #####
 //import 'https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/main/src/index.js';
@@ -53,21 +51,26 @@ import { qidFromFilename, runFlags, writeFlagsReport } from "./lib/flags.js"; //
 
 import get from "just-safe-get";
 import extend from "just-extend";
-import * as log from "deno-std-log";
+import * as log from "@std/log";
 // ##### Note: information about API's sources, logging and additional settings
 import { abstractSources, logging, settings } from "./config.js"; // ##### Note: get needed information and scripts from (config.js)
 
-// ##### Note: It is needed to bring some standard modules from Node to process some information
-// ##### Note: https://reflect.run/articles/how-to-use-node-modules-in-deno/#:~:text=The%20Deno%20std%2Fnode%20library,to%20import%20and%20use%20Node.
-import { createRequire } from "https://deno.land/std@0.177.1/node/module.ts";
-const require = createRequire(import.meta.url);
+// ##### Note: Files are read and written with Deno's own APIs (Deno.readTextFile, Deno.stat, ...).
+// ##### The Node built-ins loaded through createRequire were removed in issue #87.
+import {
+  listFiles,
+  readJSON,
+  readJSONFromURL,
+  writeJSON,
+  writeTXT,
+} from "./lib/files.js";
 
 import {
   cron,
   daily,
   monthly,
   weekly,
-} from "https://deno.land/x/deno_cron@v1.0.0/cron.ts";
+} from "deno-cron";
 
 // #########################################
 // ##### Import required modules (END) #####
@@ -87,7 +90,7 @@ const sleep = (time = 1000) =>
 // ##### Note: This function is called by main()
 // ##### Note: This function calls fetchURLEntries(), saveFileEntries(), and fetchFileEntries()
 async function processArgs(args) {
-  const parsedArgs = parse(args, {
+  const parsedArgs = parseArgs(args, {
     string: ["entries", "filename"],
 
     alias: {
@@ -312,9 +315,8 @@ async function processArgs(args) {
 
     // ##### Note: To confirm that string to be saved is a valid json
     // function_log_new('./corpus/','reduced_entries.json',jsonAllObj_new_str);
-    const fs = require("fs/promises");
     // ##### Note (IMPORTANT): You must await here for file to be written!!!
-    await fs.writeFile("./corpus/reduced_entries.json", jsonAllObj_new_str); // ##### Note:  (await) pass with asynchronous function
+    await Deno.writeTextFile("./corpus/reduced_entries.json", jsonAllObj_new_str); // ##### Note:  (await) pass with asynchronous function
 
     // #################################################
     // ##### Note: Reading entries from new reduced file
@@ -476,12 +478,11 @@ async function fetchFileEntries(file) {
 // ##### Function to check requested and saved WikidataItem (START) #####
 // ######################################################################
 // ##### Note: To check items not listed in entries, which must be emptied.
-// ##### Note: Using Node.js module: fs.readdirSync and fs.readFile
+// ##### Note: Using Deno.readDir (via listFiles), Deno.stat and Deno.readTextFile
 // ##### Note: This function is called by processArgs()
 async function checkWikidataItem(items) {
   // ##### Note: For LOOP-1
-  const fs = require("fs");
-  const files = fs.readdirSync("./corpus/processed/"); // ##### Note: Existing XML files in directory (/corpus/processed)
+  const files = await listFiles("./corpus/processed/"); // ##### Note: Existing XML files in directory (/corpus/processed)
   const files_list = files;
   let total_files = files_list.length;
   // dl.debug("Log(checkWikidataItem): Existing files:");
@@ -519,8 +520,8 @@ async function checkWikidataItem(items) {
     }
 
     if (keep_wikidataitem_saved == 0) {
-      const item1 = fs.statSync(`./corpus/processed/${files_list_i}`); // ##### Note: item-size
-      const item2 = fs.statSync("./corpus/Template_emptied_XML.txt"); // ##### Note: template-size
+      const item1 = await Deno.stat(`./corpus/processed/${files_list_i}`); // ##### Note: item-size
+      const item2 = await Deno.stat("./corpus/Template_emptied_XML.txt"); // ##### Note: template-size
       // dl.debug(`${item1.size}`); // ##### Note: item-size
       // dl.debug(`${item2.size}`); // ##### Note: template-size
 
@@ -543,8 +544,7 @@ async function checkWikidataItem(items) {
       // ##### Note: content to write inside file to be emptied
 
       try {
-        const fs_p = require("fs").promises;
-        const content = await fs_p.readFile(
+        const content = await Deno.readTextFile(
           "./corpus/Template_emptied_XML.txt",
         ); // ##### Note:  (await) pass with asynchronous function
         const filename = `./corpus/processed/${files_list_i}`;
@@ -870,8 +870,7 @@ async function getItemData(items) {
 // ##### OBSERVATION: A script to polish entries will be made and remove repetitions.
 async function compute_content_empty_files() {
   // ##### Note: For LOOP-1
-  const fs = require("fs");
-  const files = fs.readdirSync("./corpus/processed/"); // ##### Note: Existing XML files in directory (/corpus/processed)
+  const files = await listFiles("./corpus/processed/"); // ##### Note: Existing XML files in directory (/corpus/processed)
   const files_list = files;
   let total_files = files_list.length;
   let total_content = 0;
@@ -880,8 +879,8 @@ async function compute_content_empty_files() {
   for (let i = 0; i < files_list.length; i++) {
     const files_list_i = String(files_list[i]);
 
-    const item1 = fs.statSync(`./corpus/processed/${files_list_i}`); // ##### Note: item-size
-    const item2 = fs.statSync("./corpus/Template_emptied_XML.txt"); // ##### Note: template-size
+    const item1 = await Deno.stat(`./corpus/processed/${files_list_i}`); // ##### Note: item-size
+    const item2 = await Deno.stat("./corpus/Template_emptied_XML.txt"); // ##### Note: template-size
     // dl.debug(`${item1.size}`); // ##### Note: item-size
     // dl.debug(`${item2.size}`); // ##### Note: template-size
 
@@ -1279,20 +1278,11 @@ async function main() {
   async function writeReport() {
     // ##### Note: Reading some information from logs
     // lastIndexOf()
-    const fs_p = require("fs").promises;
-    const Log_total_files_content = String(
-      await fs_p.readFile("./logs/Log_total_files.txt"),
-    ); // ##### Note:  (await) pass with asynchronous function
+    const Log_total_files_content = await Deno.readTextFile("./logs/Log_total_files.txt"); // ##### Note:  (await) pass with asynchronous function
     // const content_list = content.split(/\r?\n/);
-    const Log_process_time_content = String(
-      await fs_p.readFile("./logs/Log_process_time.txt"),
-    ); // ##### Note:  (await) pass with asynchronous function
-    const Log_emptied_content = String(
-      await fs_p.readFile("./logs/Log_emptied_files.txt"),
-    ); // ##### Note:  (await) pass with asynchronous function
-    const Log_XMLvalidation_content = String(
-      await fs_p.readFile("./logs/Log_XMLvalidation.txt"),
-    ); // ##### Note:  (await) pass with asynchronous function
+    const Log_process_time_content = await Deno.readTextFile("./logs/Log_process_time.txt"); // ##### Note:  (await) pass with asynchronous function
+    const Log_emptied_content = await Deno.readTextFile("./logs/Log_emptied_files.txt"); // ##### Note:  (await) pass with asynchronous function
+    const Log_XMLvalidation_content = await Deno.readTextFile("./logs/Log_XMLvalidation.txt"); // ##### Note:  (await) pass with asynchronous function
 
     // ##### Note: Creating report.html at directory logs
     const content_hr = `<hr style="height:2px; background-color: #fff;">`;
@@ -1449,10 +1439,8 @@ async function main() {
   RunBatches_ThenExtraFunctions();
 
   // ##### Note: Copying report.html to public_html. Therefore, we can assess at all times.
-  const fs = require("fs");
-
   try {
-    fs.copyFile(
+    await Deno.copyFile(
       "./logs/report.html",
       "/data/project/enkore/public_html/report.html",
     );
@@ -1471,7 +1459,7 @@ async function main() {
 // ##### Function-Conductor (END) #####
 // ####################################
 
-await config(); // ##### Note:  (await) pass with asynchronous function
+await load(); // ##### Note:  (await) pass with asynchronous function
 await log.setup(logging); // ##### Note:  (await) pass with asynchronous function
 
 const dl = log.getLogger();
