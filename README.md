@@ -6,7 +6,7 @@ git clone this repo:
 
 `git clone https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor.git`
 
-install deno - see https://deno.land/manual@v1.28.3/getting_started/installation
+install Deno 2 - see https://docs.deno.com/runtime/getting_started/installation/
 
 ## Running locally
 
@@ -16,7 +16,9 @@ To run the corpus locally, clone this repo, install deno and run:
 
 There are various flags that can be used to control the processor.
 
-`deno run -A --unstable ./process.js -f ./corpus/entries.json`
+`deno run --allow-read --allow-write --allow-net --allow-env ./process.js -f ./corpus/entries.json`
+
+Run the tests with `deno task test`.
 
 ## Wiki-manual
 https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki

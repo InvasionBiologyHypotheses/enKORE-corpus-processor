@@ -15,9 +15,9 @@
 // ##### ==============================================================================
 // ##### Comment for initialisation
 // ##### Note: This script is to run directly with DENO.
-// ##### COMMAND @ anywhere: $ deno run -A --unstable cron_gitpull_deno.js (if deno is added to path)
-// ##### COMMAND @ local-machine: $ /home/fernando/.deno/bin/deno run -A --unstable cron_gitpull_deno.js
-// ##### COMMAND @ Toolforge: /data/project/enkore/.deno/bin/deno run -A --unstable cron_gitpull_deno.js
+// ##### COMMAND @ anywhere: $ deno run --allow-run cron_gitpull_deno.js (if deno is added to path)
+// ##### COMMAND @ local-machine: $ /home/fernando/.deno/bin/deno run --allow-run cron_gitpull_deno.js
+// ##### COMMAND @ Toolforge: /data/project/enkore/.deno/bin/deno run --allow-run cron_gitpull_deno.js
 // ##### ==============================================================================
 
 
@@ -25,7 +25,7 @@
 // ##### Import required modules (START) #####
 // ###########################################
 //import * as mod from "https://deno.land/std@0.110.0/node/child_process.ts"; // ##### Note: Can be further used
-import {cron, daily, monthly, weekly} from 'https://deno.land/x/deno_cron/cron.ts';
+import {cron, daily, monthly, weekly} from 'https://deno.land/x/deno_cron@v1.0.0/cron.ts';
 
 // #########################################
 // ##### Import required modules (END) #####
