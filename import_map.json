@@ -12,6 +12,8 @@
     "just-safe-get": "npm:just-safe-get@4.1.1",
     "just-extend": "npm:just-extend@6.1.1",
     "wikidata-sdk": "npm:wikidata-sdk@8.1.0",
-    "xmlbuilder2": "npm:xmlbuilder2@3.0.2"
+    "xmlbuilder2": "npm:xmlbuilder2@3.0.2",
+    "entities": "npm:entities@4.5.0",
+    "fast-xml-parser": "npm:fast-xml-parser@5.12.1"
   }
 }

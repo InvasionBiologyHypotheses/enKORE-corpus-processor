@@ -1,0 +1,25 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Unit and regression tests
+        run: deno test --allow-read --allow-write --allow-env tests/
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+      - name: Schema check of the hand-fixed fixtures
+        run: scripts/xsd-validate.sh tests/fixtures/handfixed/*.handfixed.xml
+      - name: Schema check of the committed corpus
+        # Reports problems in the current corpus without blocking the PR;
+        # they are fixed when the corpus is regenerated with the new cleaner.
+        continue-on-error: true
+        run: scripts/xsd-validate.sh corpus/processed

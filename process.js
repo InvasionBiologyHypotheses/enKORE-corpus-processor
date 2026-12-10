@@ -46,6 +46,8 @@ import { function_log_append } from "./lib/log.js";
 
 // ##### Note: xmlexporter is imported to save contents to file(XML)
 import { generateXML } from "./lib/xmlexporter.js"; // ##### Note: get needed information and scripts from (xmlexporter.js)
+import { isBlocking, validateCorpus, validateRecord } from "./lib/recordvalidate.js"; // ##### Note: record validation (issue #88)
+import { qidFromFilename, runFlags, writeFlagsReport } from "./lib/flags.js"; // ##### Note: flags report (issue #88)
 // ##### Note: xmlvalidator is imported to assess contents from file(XML)
 // import { XMLvalidation_All } from "./lib/xmlvalidator.js"; // ##### Note: requires adjustment of paths
 
@@ -584,335 +586,38 @@ async function checkWikidataItem(items) {
 // ################################
 // ##### Validade XML (START) #####
 // ################################
-// ##### Note: Validation of the XML-file via checking 1) hearder, 2) footer, and 3) body.
-// ##### Note: (POSSIBILITY-CONSIDERED) XMLvalidation_All() can be applied when all XML files are created near the end of main().
-// ##### Note: (POSSIBILITY-AVAILABLE) XMLvalidaiton_Each(filename) can be applied inside processItem(), and it can use the return from generateXML().
-// ##### Note: It is possible to check validation online: https://validator.w3.org/. However, headers may be an issue, though acceptable.
-// ##### Note: Using Node.js module: fs.readdirSync, fs.readFile (fs.readFileSync optional)
+// ##### Note: Validation of every record in (/corpus/processed) at the end of a run, after each record
+// ##### was already validated in processItem() before writing. See lib/recordvalidate.js (issue #88).
 // ##### Note: This function is called by main()
 
-// ##### IMPORTANT: It may be better emptying files not listed in the SPARQL-query, and then calling this function.
-// ##### REASON: Tthere is not need to spend more time checking a file which will be later emptied.
+let corpusValidation = null; // ##### Note: totals from the latest XMLvalidation_All(), used in the flags report
+
 async function XMLvalidation_All() {
-  // ##### Note: (dl.debug) were changed to (console.log), so that this function can be further transferred into /lib
-  // ##### Note: To send this function into ./lib requires internal paths' adjustments (for reading/deleting files from /processed etc)
-  // ##### Note: Also remember to change from (async) to (export), which is similar to function_log
-
-  const fs = require("fs");
-  const files_list = fs.readdirSync("./corpus/processed/"); // ##### Note: Existing XML files in directory (/corpus/processed)
-  console.log("");
-  console.log(
-    "Log(XMLvalidation_All): = = = = = = = = = = = = = = = = = = = =",
-  );
-  console.log(files_list); // ##### Note: List of XML-files to be validated, and including the emptied ones.
-  console.log(
-    "Log(XMLvalidation_All): = = = = = = = = = = = = = = = = = = = =",
-  );
-  console.log("");
-  let total_files = files_list.length;
-
-  let total_files_passed_full = 0;
-  let total_files_passed_empty = 0;
-  let total_files_failed = 0;
-
-  // ##### Note: loop over elements already saved in directory (/corpus/processed)
-  for (let i = 0; i < files_list.length; i++) {
-    const files_list_i = String(files_list[i]);
-    console.log(
-      "============ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%",
-    );
-    console.log(files_list_i); // ##### Note: item already saved in directory (processed)
-    console.log("============");
-
-    const filename = `./corpus/processed/${files_list_i}`;
-    console.log(
-      "Log(XMLvalidation_All): ===== I ===== T ===== E ===== M =====",
-    );
-    console.log(`Log(XMLvalidation_All): ${filename}`);
-
-    // ##### Note: Temporary txt file to store  XML string content
-    const filename_temp = "./corpus/processed/TEMP.txt";
-    const fs = require("fs");
-    fs.copyFile(filename, filename_temp, (err) => {
-      if (err) throw err;
-      // console.log('Temporary file copied');
-    });
-
-    // ##### Note: Reading the string content from XML_converted_to_TXT
-    const fs_p = require("fs").promises;
-
-    // ####################
-    const content = await fs_p.readFile(filename); // Note: To be used with asynchronous function
-    // const content = fs_p.readFile(filename); // Note: To be used with synchronous function (also in export function)
-    // ####################
-
-    const content_string = String(content);
-    // console.log("= = = = = =");
-    // console.log(content_string);
-
-    // ##### Note: Delete temporary file because XML-string is stored in variable (content_string)
-    fs.unlink(filename_temp, (err) => {
-      if (err) {
-        // throw err;
-        // console.log("Delete file failed.");
-      }
-      // console.log("Delete file successfully.");
-    });
-
-    // ##### Note: String containing XML information is now created.
-    // ##### Note: We are now assessing its validation
-    // ##### Note: Variable (content_string)
-    // ##### https://learn.microsoft.com/en-us/dotnet/standard/data/xml/xml-schema-xsd-validation-with-xmlschemaset (For C#)
-
-    // #############################################################
-    // ##### Note: Creating functions for validating XML files #####
-    // #############################################################
-
-    function XML_validator_option1(filename, content_string) {
-      // ###################################
-      // ##### OPTION-1: XML validator #####
-      // ###################################
-      // ##### Note: Hand-implemented to deal with different headers
-
-      const filename_string = filename;
-      let content_string2 = content_string.split("\n"); // ##### Note: Converting string to list of string for individual line assessment
-
-      if (content_string2.length > 1) {
-        // ##### Note: XML-files not found in SPARQL will come empty! That is [""].
-
-        console.log("Log(XMLvalidation_All): = = = = = =");
-        console.log("Log(XMLvalidation_All): XML-CONTENT-BELOW");
-        // console.log(content_string2);
-        console.log("Log(XMLvalidation_All): = = = = = =");
-
-        // ##### Note: List of strings to be confirmed inside the XML-content
-        const XML_row_1 =
-          '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
-        const XML_row_2 =
-          '<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">';
-        const XML_row_end = "</oai_dc:dc>";
-
-        let XML_row_1_value = 0; // ##### Note: to be changed to 1 when passing the checking.
-        let XML_row_2_value = 0; // ##### Note: to be changed to 1 when passing the checking.
-        let XML_row_end_value = 0; // ##### Note: to be changed to 1 when passing the checking.
-
-        for (let j = 0; j < content_string2.length; j++) {
-          // ##### Note: loop through the rows of the XML file
-
-          const content_string2_j = String(content_string2[j]);
-
-          // ################################
-          // ##### Quality-Check: row_1 #####
-          // ################################
-          if (j == 0) {
-            // ##### Note: (includes) or (equal) may suit below. However, (equal) would not accept empty spaces starting and ending the string.
-            if (content_string2_j.includes(XML_row_1)) {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_1: PASSED!",
-              );
-              XML_row_1_value++; // ##### Note: adding 1 because it is passed.
-            } else {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_1: FAILED!",
-              );
-            }
-          }
-
-          // ################################
-          // ##### Quality-Check: row_2 #####
-          // ################################
-          if (j == 1) {
-            // ##### Note: (includes) or (equal) may suit below. However, (equal) would not accept empty spaces starting and ending the string.
-            if (content_string2_j.includes(XML_row_2)) {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_2: PASSED!",
-              );
-              XML_row_2_value++; // ##### Note: adding 1 because it is passed.
-            } else {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_2: FAILED!",
-              );
-            }
-          }
-
-          // ##################################
-          // ##### Quality-Check: row_end #####
-          // ##################################
-          if (j == content_string2.length - 1) {
-            // ##### Note: (includes) or (equal) may suit below. However, (equal) may complicate due to empty spaces starting and ending the string.
-            if (content_string2_j.includes(XML_row_end)) {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_end: PASSED!",
-              );
-              XML_row_end_value++; // ##### Note: adding 1 because it is passed.
-            } else {
-              console.log(
-                "Log(XMLvalidation_All): Quality check of row_end: FAILED!",
-              );
-            }
-          }
-
-          // #########################
-          // ##### Save DOI list #####
-          // #########################
-          // ##### Note: Saving DOI list to Log to be further used for NLP processing
-          if (
-            j > 1 &&
-            content_string2_j.includes("<dc:identifier>") &&
-            content_string2_j.includes("doi:")
-          ) {
-            let doi_string = content_string2_j
-              .replace("<dc:identifier>", "")
-              .replace("doi:", "https://doi.org/")
-              .replace("</dc:identifier>", "")
-              .replaceAll(" ", "");
-            function_log_append("./logs/", "Log_DOI_list.txt", `${doi_string}`);
-          } else {
-            // console.log("Doi not found inside XML-file");
-          }
-        }
-
-        // ###########################
-        // ##### To write result #####
-        // ###########################
-        const XML_result_write = `Quality check all rows: row_1: ${XML_row_1_value}; row_2: ${XML_row_2_value}; row_end: ${XML_row_end_value}`;
-
-        console.log(`Log(XMLvalidation_All): ${XML_result_write}`);
-        const XML_filename_result_write = ` ${filename_string}: ${XML_result_write}`; // ##### Note: adding filename to save quality save information.
-        function_log_append(
-          "./logs/",
-          "Log_XMLvalidation.txt",
-          XML_filename_result_write,
-        );
-
-        let XML_result_value =
-          XML_row_1_value + XML_row_2_value + XML_row_end_value;
-
-        if (XML_result_value == 3) {
-          return "Validator-1: passed all.";
-        } else {
-          return "Validator-1: failed one at least.";
-        }
-      } else {
-        return "Validator-1: empty file.";
-      }
-    }
-
-    function XML_validator_option2(content_string) {
-      // ###################################
-      // ##### OPTION-2: XML validator #####
-      // ###################################
-      // ##### Note: You must have jsdom for DOM checking (see error message).
-      // ##### https://stackoverflow.com/questions/6334119/check-for-xml-errors-using-javascript
-
-      const content_string2 = content_string;
-
-      // ##### Note: Once it runs fine, just place in function!
-      try {
-        const jsdom = require("jsdom");
-        console.log(
-          "Log(XMLvalidation_All): PASSED: Module (jsdom) is available.",
-        );
-      } catch (err) {
-        console.log(
-          "Log(XMLvalidation_All): FAILED: You must install module (jsdom), which is currently missing.",
-        );
-        console.log(
-          "Log(XMLvalidation_All): For Ubuntu (check your distribution), run the following lines.",
-        );
-        console.log("Log(XMLvalidation_All): Line: $ sudo apt install npm");
-        console.log("Log(XMLvalidation_All): Line: $ npm install jsdom");
-        console.log(
-          "Log(XMLvalidation_All): Line: $ npm install xmlhttprequest",
-        );
-      }
-
-      const XML_result = "Validator-2: passed all.";
-
-      return XML_result;
-    }
-
-    function XML_validator_option3(content_string) {
-      // ###################################
-      // ##### OPTION-3: XML validator #####
-      // ###################################
-      // ##### Note: You must have fast-xml-parse.
-      // ##### https://www.npmjs.com/package/fast-xml-parser
-
-      const content_string2 = content_string;
-
-      // ##### Note: Once it runs fine, just place in function!
-      try {
-        const {
-          XMLParser,
-          XMLBuilder,
-          XMLValidator,
-        } = require("fast-xml-parser");
-        const parser = new XMLParser();
-        let jObj = parser.parse(XMLdata);
-        const builder = new XMLBuilder();
-        const xmlContent = builder.build(jObj);
-        console.log(
-          "Log(XMLvalidation_All): PASSED: Module (fast-xml-parser) is available.",
-        );
-      } catch (err) {
-        console.log(
-          "Log(XMLvalidation_All): FAILED: You must install module (fast-xml-parser), which is currently missing.",
-        );
-        console.log(
-          "Log(XMLvalidation_All): For Ubuntu (check your distribution), run the following lines.",
-        );
-        console.log("Log(XMLvalidation_All): Line: $ sudo apt install npm");
-        console.log(
-          "Log(XMLvalidation_All): Line: $ npm install fast-xml-parser",
-        );
-      }
-
-      const XML_result = "Validator-3: passed all.";
-
-      return XML_result;
-    }
-
-    // #####################################
-    // ##### Section to call validator #####
-    // #####################################
-
-    try {
-      // ##### Note: Passing function for validation.
-      const XML_validation_result = XML_validator_option1(
-        filename,
-        content_string,
-      );
-      console.log(
-        `Log(XMLvalidation_All): XML-VALIDATOR could properly check file ${filename}`,
-      );
-      console.log(
-        `Log(XMLvalidation_All): XML-RESULT - ${XML_validation_result}`,
-      );
-      console.log(`\n`);
-      // ##### Note: To write result into log here.
-
-      // ##### Note: Counter for passed and failed XML-files
-      if (XML_validation_result.includes("passed all")) {
-        total_files_passed_full++;
-      } else if (XML_validation_result.includes("empty file")) {
-        total_files_passed_empty++;
-      } else if (XML_validation_result.includes("failed one at least")) {
-        total_files_failed++;
-      }
-    } catch (err) {
-      console.log(
-        `Log(XMLvalidation_All):XML-VALIDATOR could !NOT! properly check  file ${filename}. ERROR!`,
-      );
-      console.log(`\n`);
+  // ##### Note: Checks every non-empty record in (/corpus/processed) with validateRecord() from (lib/recordvalidate.js):
+  // ##### well-formed XML, oai_dc schema, and required fields (issue #88). Zero-byte files are deletion markers
+  // ##### for the OAI-PMH server and are counted, not validated.
+  const summary = await validateCorpus("./corpus/processed/");
+  for (const { file, errors } of summary.results) {
+    for (const e of errors) {
+      runFlags.add({
+        qid: qidFromFilename(file),
+        field: e.field ?? "",
+        rule: e.rule,
+        snippet: e.snippet ?? "",
+      });
     }
   }
+  corpusValidation = {
+    valid: summary.valid,
+    invalid: summary.invalid,
+    deleted: summary.deleted,
+  };
 
-  // ##### Note: To save totals to log
+  // ##### Note: To save totals to log (read by writeReport() for report.html)
   function_log_append(
     "./logs/",
     "Log_XMLvalidation.txt",
-    `# Total XML (passed) #v1[${total_files_passed_full}]#v1; Total XML (empty): #v2[${total_files_passed_empty}]#v2; Total (failed): #v3[${total_files_failed}]#v3`,
+    `# Total XML (passed) #v1[${summary.valid}]#v1; Total XML (empty): #v2[${summary.deleted}]#v2; Total (failed): #v3[${summary.invalid}]#v3`,
   );
 
   return "COMPLETE"; // ##### Note: This result is returned to main()
@@ -1082,7 +787,7 @@ async function processItem({ wikidataItem, crossrefItem, accumulatedData }) {
   dl.debug(`Log(processItem): Entering processItem ${wikidataItem.id}`);
   const filename = `./corpus/processed/wikidata-${wikidataItem.id}.xml`;
 
-  const xml = await generateXML({
+  const { xml, issues } = await generateXML({
     // ##### Note:  (await) pass with asynchronous function
 
     wikidataItem,
@@ -1090,9 +795,22 @@ async function processItem({ wikidataItem, crossrefItem, accumulatedData }) {
     accumulatedData,
   });
 
+  // ##### Note: flag what cleaning could not fix, then validate the record before writing it (issue #88)
+  const qid = wikidataItem.id;
+  issues.forEach((issue) => runFlags.add({ qid, ...issue }));
+  const { errors } = validateRecord(xml);
+  errors.forEach((e) =>
+    runFlags.add({ qid, field: e.field ?? "", rule: e.rule, snippet: e.snippet ?? "" })
+  );
+
   dl.debug(`Log(processItem): About to exit processItem ${wikidataItem.id}`);
 
-  // ##### Note: XMLvalidation can be assessed here via content from (const xml), or maybe after to make sure the file has been written properly.
+  if (errors.some(isBlocking)) {
+    // ##### Note: an invalid record would break harvesting, so the previous file (if any) is kept
+    dl.warning(`Log(processItem): ${qid} failed validation and was not written`);
+    runFlags.add({ qid, rule: "not-written", snippet: "record failed validation; previous file kept" });
+    return;
+  }
 
   return await writeTXT(filename, xml); // ##### Note:  (await) pass with asynchronous function
 }
@@ -1455,6 +1173,9 @@ async function main() {
     dl.debug(
       `Log(main): XML-VALIDATION: Individual check is presented at log.`,
     );
+
+    // ##### Note: flags report (logs/flags.json) and job summary (issue #88)
+    await writeFlagsReport(runFlags, { validation: corpusValidation });
 
     dl.debug(`Log(main): Computing files: non-empty and empty.`);
     const computed_files_RETURN = await compute_content_empty_files(); // ##### Note:  (await) pass with asynchronous function
