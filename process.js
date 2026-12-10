@@ -119,8 +119,8 @@ async function processArgs(args) {
       reduce: settings?.data?.reduce || false,
     },
 
-    boolean: ["pull", "read", "reduce"],
-    negatable: ["pull", "read", "reduce"],
+    boolean: ["pull", "read", "reduce", "prune"],
+    negatable: ["pull", "read", "reduce", "prune"],
   });
 
   // ###############################################################
@@ -198,7 +198,14 @@ async function processArgs(args) {
   // #################################################################
   // ##### To empty files of WikidataItems not in SPARQL (START) #####
   // #################################################################
-  const files_emptied = await checkWikidataItem(items); // ##### Note:  (await) pass with asynchronous function
+  // ##### Note (issue #93): files not in the entries list are blanked (deleted-record tombstones), so this only
+  // ##### happens when the list is the complete one (a pull), or when --prune is given. A run over a test list
+  // ##### or -i items used to blank every other file in corpus/processed/.
+  const prune = parsedArgs.pull || parsedArgs.prune;
+  if (!prune) {
+    dl.info("Log(processArgs): Not a full run: leaving the other files in corpus/processed/ alone (use --prune to override)");
+  }
+  const files_emptied = prune ? await checkWikidataItem(items) : "skipped"; // ##### Note:  (await) pass with asynchronous function
   dl.debug(
     `Log(processArgs) checking empty and non-empty items: ${files_emptied}!`,
   );

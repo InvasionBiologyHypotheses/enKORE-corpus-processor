@@ -28,3 +28,11 @@ Deno.test("entries_test00.json has a handful of unique items", async () => {
   assertEquals(reduceEntries(d).results.bindings.length, d.results.bindings.length);
   assertEquals(d.results.bindings.length >= 3 && d.results.bindings.length <= 5, true);
 });
+
+Deno.test("process.js only blanks files outside the list on a full run or with --prune (issue #93)", async () => {
+  const src = await Deno.readTextFile("process.js");
+  const code = src.split("\n").filter((l) => !l.trim().startsWith("//")).join("\n");
+  assertEquals(/const prune = parsedArgs\.pull \|\| parsedArgs\.prune;/.test(code), true);
+  assertEquals(/prune \? await checkWikidataItem\(items\)/.test(code), true);
+  assertEquals(/=\s*await checkWikidataItem\(items);/.test(code), false);
+});
