@@ -12,9 +12,9 @@
     "npm:@citation-js/core@0.9.0": "0.9.0",
     "npm:@citation-js/date@0.5.1": "0.5.1",
     "npm:@citation-js/name@0.4.2": "0.4.2",
+    "npm:croner@11.1.0": "11.1.0",
     "npm:entities@9.0.0": "9.0.0",
     "npm:fast-xml-parser@5.12.1": "5.12.1",
-    "npm:just-extend@6.2.0": "6.2.0",
     "npm:just-safe-get@4.2.0": "4.2.0",
     "npm:wikibase-sdk@12.0.1": "12.0.1",
     "npm:xmlbuilder2@5.0.0": "5.0.0"
@@ -101,6 +101,9 @@
     "argparse@2.0.1": {
       "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
     },
+    "croner@11.1.0": {
+      "integrity": "sha512-M22AqGQpnUb35pzV2lu0VNH4M0DzUrcqzkI71K8u6OtbVmkIWH4Jkb+2jwqi1kAooaNezm5AbErJizspj6k4qw=="
+    },
     "entities@9.0.0": {
       "integrity": "sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg=="
     },
@@ -132,9 +135,6 @@
         "argparse"
       ],
       "bin": true
-    },
-    "just-extend@6.2.0": {
-      "integrity": "sha512-cYofQu2Xpom82S6qD778jBDpwvvy39s1l/hrYij2u9AMdQcGRpaBu6kY4mVhuno5kJVi1DAz4aiphA2WI1/OAw=="
     },
     "just-safe-get@4.2.0": {
       "integrity": "sha512-+tS4Bvgr/FnmYxOGbwziJ8I2BFk+cP1gQHm6rm7zo61w1SbxBwWGEq/Ryy9Gb6bvnloPq6pz7Bmm4a0rjTNlXA=="
@@ -198,9 +198,9 @@
       "npm:@citation-js/core@0.9.0",
       "npm:@citation-js/date@0.5.1",
       "npm:@citation-js/name@0.4.2",
+      "npm:croner@11.1.0",
       "npm:entities@9.0.0",
       "npm:fast-xml-parser@5.12.1",
-      "npm:just-extend@6.2.0",
       "npm:just-safe-get@4.2.0",
       "npm:wikibase-sdk@12.0.1",
       "npm:xmlbuilder2@5.0.0"

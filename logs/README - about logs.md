@@ -24,4 +24,7 @@
 ### Description: Contains the information about the quality check of all XML files. 
 
 ## File: process.log
-### Description: To provide a brief information of performation about the entire process
+### Description: Messages of the latest runs, one JSON object per line (timestamp, level, "[module] message"). Written by src/logger.ts.
+
+## File: flags.json
+### Description: What cleaning could not fix reliably, per record, field and rule (see the README).
