@@ -33,6 +33,7 @@ Deno.test("no direct deno.land/std imports remain", async () => {
 Deno.test("every import map entry is pinned", async () => {
   const { imports } = JSON.parse(await Deno.readTextFile(new URL("import_map.json", root)));
   const unpinned = Object.entries(imports).filter(([, spec]) => {
+    if (spec.startsWith("./")) return false; // a file in this repository (e.g. lib/wikidata-sdk-compat.js)
     if (spec.startsWith("npm:") || spec.startsWith("jsr:")) {
       // npm:@scope/name@1.2.3 or jsr:@std/x@1.2.3[/sub]
       return !/^(npm|jsr):(@[^/]+\/)?[^@/]+@\d+\.\d+\.\d+/.test(spec);

@@ -6,14 +6,16 @@
     "@std/dotenv": "jsr:@std/dotenv@0.225.8",
     "@std/log": "jsr:@std/log@0.224.14",
     "@enkore/citationjs-plugin": "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/index.js",
-    "@citation-js/core": "npm:@citation-js/core@0.6.1",
+    "@citation-js/core": "npm:@citation-js/core@0.9.0",
     "@citation-js/date": "npm:@citation-js/date@0.5.1",
     "@citation-js/name": "npm:@citation-js/name@0.4.2",
-    "just-safe-get": "npm:just-safe-get@4.1.1",
-    "just-extend": "npm:just-extend@6.1.1",
-    "wikidata-sdk": "npm:wikidata-sdk@8.1.0",
-    "xmlbuilder2": "npm:xmlbuilder2@3.0.2",
-    "entities": "npm:entities@4.5.0",
-    "fast-xml-parser": "npm:fast-xml-parser@5.12.1"
+    "just-safe-get": "npm:just-safe-get@4.2.0",
+    "just-extend": "npm:just-extend@6.2.0",
+    "wikidata-sdk": "./lib/wikidata-sdk-compat.js",
+    "xmlbuilder2": "npm:xmlbuilder2@5.0.0",
+    "entities": "npm:entities@9.0.0",
+    "fast-xml-parser": "npm:fast-xml-parser@5.12.1",
+    "wikibase-sdk": "npm:wikibase-sdk@12.0.1",
+    "wikibase-sdk/wikidata.org": "npm:wikibase-sdk@12.0.1/wikidata.org"
   }
 }

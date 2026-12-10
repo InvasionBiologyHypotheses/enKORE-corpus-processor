@@ -1,0 +1,94 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "itemLabel",
+      "license",
+      "licenseLabel",
+      "topic",
+      "topicLabel"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q33482830"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Bacterial thymidine kinase as a non-invasive imaging reporter for Mycobacterium tuberculosis in live animals"
+        },
+        "topic": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q12204"
+        },
+        "topicLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "tuberculosis"
+        },
+        "license": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20007257"
+        },
+        "licenseLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Creative Commons Attribution 4.0 International"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q33819769"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Phylogenetic structure predicts capitular damage to Asteraceae better than origin or phylogenetic distance to natives"
+        },
+        "topic": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q85759287"
+        },
+        "topicLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "enemy release hypothesis"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q94479661"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Invasion and high-elevation acclimation of the red imported fire ant, Solenopsis invicta, in the southern Blue Ridge Escarpment region of North America"
+        },
+        "topic": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1194382"
+        },
+        "topicLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Solenopsis invicta"
+        },
+        "license": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20007257"
+        },
+        "licenseLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Creative Commons Attribution 4.0 International"
+        }
+      }
+    ]
+  }
+}
