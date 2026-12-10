@@ -2,9 +2,21 @@
   "version": "5",
   "specifiers": {
     "jsr:@std/assert@1.0.19": "1.0.19",
+    "jsr:@std/cli@1.0.32": "1.0.32",
+    "jsr:@std/dotenv@0.225.8": "0.225.8",
+    "jsr:@std/fmt@^1.0.5": "1.0.10",
+    "jsr:@std/fs@^1.0.11": "1.0.24",
     "jsr:@std/internal@^1.0.12": "1.0.14",
+    "jsr:@std/io@~0.225.2": "0.225.3",
+    "jsr:@std/log@0.224.14": "0.224.14",
+    "npm:@citation-js/core@0.6.1": "0.6.1",
+    "npm:@citation-js/date@0.5.1": "0.5.1",
+    "npm:@citation-js/name@0.4.2": "0.4.2",
     "npm:entities@4.5.0": "4.5.0",
     "npm:fast-xml-parser@5.12.1": "5.12.1",
+    "npm:just-extend@6.1.1": "6.1.1",
+    "npm:just-safe-get@4.1.1": "4.1.1",
+    "npm:wikidata-sdk@8.1.0": "8.1.0",
     "npm:xmlbuilder2@3.0.2": "3.0.2"
   },
   "jsr": {
@@ -14,11 +26,49 @@
         "jsr:@std/internal"
       ]
     },
+    "@std/cli@1.0.32": {
+      "integrity": "188b3a100d6202d64e3f5bd3d799c7fa4f6d77f92cc65eb7f641c1fa0aa92a66"
+    },
+    "@std/dotenv@0.225.8": {
+      "integrity": "27b8c1a9d00cbf938345a5924487c04d9b27bdd7e7bd1983f54bcf76d0a0174a"
+    },
+    "@std/fmt@1.0.10": {
+      "integrity": "90dfba288802ac6de82fb31d0917eb9e4450b9925b954d5e51fc29ac07419db5"
+    },
+    "@std/fs@1.0.24": {
+      "integrity": "f3061b45b81673a2bece689da041df32d174be064c89eb6397fb5718d3fb7877"
+    },
     "@std/internal@1.0.14": {
       "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
+    },
+    "@std/io@0.225.3": {
+      "integrity": "27b07b591384d12d7b568f39e61dff966b8230559122df1e9fd11cc068f7ddd1"
+    },
+    "@std/log@0.224.14": {
+      "integrity": "257f7adceee3b53bb2bc86c7242e7d1bc59729e57d4981c4a7e5b876c808f05e",
+      "dependencies": [
+        "jsr:@std/fmt",
+        "jsr:@std/fs",
+        "jsr:@std/io"
+      ]
     }
   },
   "npm": {
+    "@citation-js/core@0.6.1": {
+      "integrity": "sha512-zvVxsAP4ciVHiZ60TmKTfjui4m6xeISSp/rtIhOcvZxZ70bBfkt83+kGnuI4xRlhB/oUrZN2fC9BSRKdivSobQ==",
+      "dependencies": [
+        "@citation-js/date",
+        "@citation-js/name",
+        "fetch-ponyfill",
+        "sync-fetch"
+      ]
+    },
+    "@citation-js/date@0.5.1": {
+      "integrity": "sha512-1iDKAZ4ie48PVhovsOXQ+C6o55dWJloXqtznnnKy6CltJBQLIuLLuUqa8zlIvma0ZigjVjgDUhnVaNU1MErtZw=="
+    },
+    "@citation-js/name@0.4.2": {
+      "integrity": "sha512-brSPsjs2fOVzSnARLKu0qncn6suWjHVQtrqSUrnqyaRH95r/Ad4wPF5EsoWr+Dx8HzkCGb/ogmoAzfCsqlTwTQ=="
+    },
     "@nodable/entities@3.1.0": {
       "integrity": "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="
     },
@@ -61,6 +111,16 @@
         "sprintf-js"
       ]
     },
+    "base64-js@1.5.1": {
+      "integrity": "sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA=="
+    },
+    "buffer@5.7.1": {
+      "integrity": "sha512-EHcyIPBQ4BSGlvjB16k5KgAJ27CIsHY/2JBmCRReo48y9rQ3MaUzWX3KVlBa4U7MyX02HdVj0K7C3WaB3ju7FQ==",
+      "dependencies": [
+        "base64-js",
+        "ieee754"
+      ]
+    },
     "entities@4.5.0": {
       "integrity": "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw=="
     },
@@ -87,6 +147,15 @@
       ],
       "bin": true
     },
+    "fetch-ponyfill@7.1.0": {
+      "integrity": "sha512-FhbbL55dj/qdVO3YNK7ZEkshvj3eQ7EuIGV2I6ic/2YiocvyWv+7jg2s4AyS0wdRU75s3tA8ZxI/xPigb0v5Aw==",
+      "dependencies": [
+        "node-fetch"
+      ]
+    },
+    "ieee754@1.2.1": {
+      "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA=="
+    },
     "is-unsafe@2.0.3": {
       "integrity": "sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ=="
     },
@@ -97,6 +166,18 @@
         "esprima"
       ],
       "bin": true
+    },
+    "just-extend@6.1.1": {
+      "integrity": "sha512-1UWaMWIB90HnIZAmXOTLobwWc9lc1ZMUBRKf8PaozCAiNUif6wv1fyeXpqccWZCu7L9zxIgXG55vARuZluyvqw=="
+    },
+    "just-safe-get@4.1.1": {
+      "integrity": "sha512-Tgnp513ipAnS8oneoirig1V4buSR6aiuflN+BBm133Tz+hs58tad0bat6MkMSCPr2QtCQaHQ6BWC/aadWPGp9g=="
+    },
+    "node-fetch@2.6.13": {
+      "integrity": "sha512-StxNAxh15zr77QvvkmveSQ8uCQ4+v5FkvNTj0OESmiHu+VRi/gXArXtkWMElOsOUNLtUEvI4yS+rdtOHZTwlQA==",
+      "dependencies": [
+        "whatwg-url"
+      ]
     },
     "path-expression-matcher@1.6.2": {
       "integrity": "sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ=="
@@ -110,8 +191,38 @@
         "anynum"
       ]
     },
+    "sync-fetch@0.4.5": {
+      "integrity": "sha512-esiWJ7ixSKGpd9DJPBTC4ckChqdOjIwJfYhVHkcQ2Gnm41323p1TRmEI+esTQ9ppD+b5opps2OTEGTCGX5kF+g==",
+      "dependencies": [
+        "buffer",
+        "node-fetch"
+      ]
+    },
+    "tr46@0.0.3": {
+      "integrity": "sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw=="
+    },
     "undici-types@8.9.0": {
       "integrity": "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="
+    },
+    "webidl-conversions@3.0.1": {
+      "integrity": "sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ=="
+    },
+    "whatwg-url@5.0.0": {
+      "integrity": "sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==",
+      "dependencies": [
+        "tr46",
+        "webidl-conversions"
+      ]
+    },
+    "wikibase-sdk@8.1.1": {
+      "integrity": "sha512-1NjMnfNQ4OaLh0dFAeTMvV3vGAq6HXsNKGfYUJYOVyBPGBDMunlY3QZ8+72hLV5FiKmc6Bzg1xbI0jCHfHmIew=="
+    },
+    "wikidata-sdk@8.1.0": {
+      "integrity": "sha512-8v0dnY56JDRUd8YMrvSQeMjWJW5I2a2FVhm7h9Y0P9J11HrB3/utMAKaBwGOPPEMwsyjVZUvAskByepTtNvH3g==",
+      "dependencies": [
+        "wikibase-sdk"
+      ],
+      "deprecated": true
     },
     "xml-naming@0.3.1": {
       "integrity": "sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og=="
@@ -126,6 +237,21 @@
         "js-yaml"
       ]
     }
+  },
+  "remote": {
+    "https://deno.land/x/deno_cron@v1.0.0/cron.ts": "7f984d0c4c7ac4fb1ad3cd241d457e7808a9362735d910abb02dc689883ee3ef",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/api.js": "9cc0ff28f488e1db2bb5039506a5d41268b6daf3a612bab49195939074561f82",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/config.json": "57822f0fb33f5ac17da7d062ee11b691214fcf59f8d2675dc6d91f14ed4a17ae",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/customProps.json": "12c7b2edc45f1d0864d3baabde488745d7390224594da645d3cc485f65295fdc",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/entity.js": "aba1a5df7b3dd5a8ebf928e1df00b7ece4aa3b3967861cbe4b4753e51ac3f47d",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/id.js": "e560b4c137ad8bbf7fa1d12d4f6a67f499f3e8cdc38a35fb1e7a536472491918",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/ignoredProps.json": "6f281e9cfe6ff995c1155bbb93f27ed792b9335794a8e884e547edde86663483",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/index.js": "6dab37ba0f0648e0e0d3666b4a58d7cb31cf3f229de82a9bd6ae6ec102a7c61f",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/prop.js": "5dd94a4334eb1c44adde146045df559a9101bd5caba30bfbe49dad30eee393c4",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/props.json": "2f9752f672e93ef988d40d1048299f0d56e7afd20c47c6a7cf79f9b4bb008210",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/response.js": "e7e3b5a8fa00e927d99dadde3280ac926cd56584bb4777b365f56b068f62b472",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/types.json": "a0eff249518107cfaae22c938026f7aef23ff411d2585fc452b5abedafd9a8d0",
+    "https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/732c6b08de4153409a11fa5d7daaa67711a6def6/src/url.js": "bf11de4bb3a17025fe824e082cac7f32cfb52b61b432b754d20a77417fad57bd"
   },
   "workspace": {
     "dependencies": [
