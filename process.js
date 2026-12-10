@@ -33,9 +33,13 @@ import { parseArgs } from "@std/cli/parse-args";
 
 import * as citationJS from "@citation-js/core";
 import "@enkore/citationjs-plugin"; // #####
+import { installWikidataArrayFix } from "./lib/citation-fixes.js"; // ##### Note: parser fix for the citation plugin (issue #93)
+installWikidataArrayFix();
 //import 'https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/main/src/index.js';
 
 // ##### Note: function to provide date now in UTM
+import { assertEntries, reduceEntries } from "./lib/entries.js"; // ##### Note: entries checks (issue #93)
+import { DEFAULT_USER_AGENT, installPoliteFetch } from "./lib/http.js"; // ##### Note: User-Agent and 429 back-off (issue #93)
 import { function_DateNow } from "./lib/DateNow.js";
 
 // ##### Note: function to log in different files when needed
@@ -117,8 +121,8 @@ async function processArgs(args) {
       reduce: settings?.data?.reduce || false,
     },
 
-    boolean: ["pull", "read", "reduce"],
-    negatable: ["pull", "read", "reduce"],
+    boolean: ["pull", "read", "reduce", "prune"],
+    negatable: ["pull", "read", "reduce", "prune"],
   });
 
   // ###############################################################
@@ -151,188 +155,27 @@ async function processArgs(args) {
   // #############################################################
   // ##### Pull from Url or Read from file the entries (END) #####
   // #############################################################
-
-  // #################################################
-  // ##### Re-processing list of entries (START) #####
-  // #################################################
-
-  // let reduce_entries = parsedArgs.reduce;
-  // ##### Note: If reduce_entries = true, then it cannot read from a given file
-
-  // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  let reduce_entries = true; // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-  if (reduce_entries == true) {
-    // #############################################
-    // ##### Note:Generating reduced file
-
-    let file2reduce = "./corpus/entries_log1.json";
-    //let file2reduce = "./corpus/entries_test1.json";
-
-    if (parsedArgs.pull) {
-      let total_sleep = Math.round(
-        Number(`${entries?.results?.bindings?.length}`) / 1000,
-      );
-      dl.debug(
-        `Waiting [${total_sleep}] seconds to write file: ${file2reduce}`,
-      );
-      await sleep(total_sleep * 1000); // ##### Note:  (await) pass with asynchronous function
-    }
-
-    let entries_json_obj = await readJSON(file2reduce).catch((error) => {
-      // ##### Note: ERROR-FETCH // ##### Note:  (await) pass with asynchronous function
-
-      dl.error(`Log(fetchFileEntries): ERROR: ${error}`);
-      Deno.exit(1);
-    });
-
-    // ##### Note: Obtaining header and results objects
-    let json_head_obj = entries_json_obj.head;
-    let json_results_obj = entries_json_obj.results;
-
-    // ##### Note: Obtaining header and results strings
-    let json_head_string = '"head":' + JSON.stringify(json_head_obj);
-    let json_results_string = '"results":' + JSON.stringify(json_results_obj);
-    // dl.debug('{' + json_head_string + "," + json_results_string + '}'); // ##### Note: checking merged json-strings
-    let jsonAllObj_new = JSON.parse('{ "results":{"bindings":[]} }'); // ##### Note: Creating an empty object to be appended with unique elements
-    // dl.debug(``);
-    // dl.debug(`${JSON.stringify(jsonAllObj_new)}`);
-
-    let ii = 0; // ##### Note: index for the buiding jsonAllObj_new
-
-    for (let i = 0; i < entries_json_obj.results.bindings.length; i++) {
-      dl.debug(`Object-index obtained from original file of entries: [${i}]`); // ##### Note: index for the jsonAllObj_old
-
-      if (i == 0) {
-        ii++; // ##### Note: First element must be unique! Therefore, no checkig condition required.
-        // ##### Note: Below we append the information (only the URL is needed)
-        // let url2check = entries_json_obj.results.bindings[i].item;
-        // jsonAllObj_new.results.bindings[ii-1] = url2check;
-        const obj1 = JSON.parse(
-          '{ "item": ' +
-            JSON.stringify(entries_json_obj.results.bindings[i].item) +
-            " }",
-        );
-        jsonAllObj_new.results.bindings[ii - 1] = obj1;
-
-        // dl.debug(`Log(processArgs): url2check: ${JSON.stringify(url2check)}`); // ##### Note: This line can be removed, but visually better to keep.
-      } else if (i > 0) {
-        let jsonAllObj_old = entries_json_obj.results.bindings[i];
-        let url2check = jsonAllObj_old.item.value; // ##### Note: element to compare across growing-jsonAllOjb
-
-        dl.debug(
-          `Log(processArgs): URL (i.e. url2check): ${JSON.stringify(
-            url2check,
-          )}`,
-        );
-
-        if (JSON.stringify(jsonAllObj_new).includes(url2check)) {
-          // ##### NOTE: IMPORTANT!
-          // ##### NOTE: PIECE BELOW CAN BE ADJUSTED TO WRITE A NEW FILE CONTAINING INFORMATION WITHOUT REPETITIONS OF URLs
-          // ##### NOTE: HOWEVER, THE NEW FILE WOULD CONTAIN REPETITIONS OF KEYS CONTAINING SAME AND DIFFERENT VALUES
-
-          dl.debug(
-            `Log(processArgs): URL (i.e. url2check) exists: No URL to be appended.`,
-          ); // ##### Note: Append only contents that are missing
-
-          // ##### Note: Finding the item inside jsonAllObj_new that contains url2check so it can be appended with extra missig information
-          // ##### Note: You cannot append the same URL twice to avoid redownloading it.
-          for (let j = 0; j < jsonAllObj_new.results.bindings.length; j++) {
-            if (
-              JSON.stringify(jsonAllObj_new.results.bindings[j]).includes(
-                url2check,
-              )
-            ) {
-              // ##### Note: here we define index of jsonAllObj_new containing url2check
-
-              let Obj1 = jsonAllObj_new.results.bindings[j]; // ##### Note: Assign as an object
-              let Obj2 = jsonAllObj_old; // ##### Note: Retransmitting the object
-              delete Obj2.item; // ##### Note: Removing only the URL from retransmitted object
-              // ##### Note (ERROR): let Obj3 = Object.assign(Obj1, Obj2); Dos not preserve same key with different values. Therefore, working with strings.
-
-              let Obj1_str = JSON.stringify(Obj1); // ##### Note: Convert to string for a merge
-              let Obj2_str = JSON.stringify(Obj2); // ##### Note: Convert to string for a merge
-
-              let Obj3_str = (
-                Obj1_str.slice(0, -1) +
-                "," +
-                Obj2_str.slice(1, Obj2_str.length)
-              )
-                .replace(/\\/g, "")
-                .replace(/"/g, ""); // ##### Note: removing some characters
-              // ##### Note (ERROR) let Obj3 = JSON.parse(Obj3_str); it  deletes identical keys that contain same values and different values
-
-              let Obj3 = {
-                Obj3_str,
-              };
-
-              // ##### Note: Line below are just for checking merged information into new appended object
-              // console.log(``);
-              // console.log(`OBJECT-1 (objnew): ${JSON.stringify(Obj1)}`);
-              // console.log(``);
-              // console.log(`OBJECT-2 (objold): ${JSON.stringify(Obj2)}`);
-              // console.log(``);
-              // console.log(`OBJECT-3 (merged): ${Obj3_str}`);
-              // console.log(``);
-              // console.log(`OBJECT-3 (merged): ${JSON.stringify(Obj3)}`);
-              // jsonAllObj_new.results.bindings[j] = Obj3; // ##### Note: To replace results with appended new result
-            }
-          }
-        } else {
-          dl.debug(
-            `Log(processArgs): URL (i.e. url2check) does not exist in buiding entries.json (here defined as jsonAllObj_new): Appending URL from (jsonAllObj_old) to (jsonAllObj_new).`,
-          ); // ##### Note: Append all contents
-          ii++;
-          // ##### Note: Below we append the information (only the URL is needed)
-          // jsonAllObj_new.results.bindings[ii-1] = entries_json_obj.results.bindings[i].item;
-          const obj1 = JSON.parse(
-            '{ "item": ' +
-              JSON.stringify(entries_json_obj.results.bindings[i].item) +
-              " }",
-          );
-          jsonAllObj_new.results.bindings[ii - 1] = obj1;
-        }
-      }
-
-      dl.debug(``);
-      dl.debug(
-        `Given index number for the new reduced file of entries: [${ii}]`,
-      );
-      dl.debug(``);
-      dl.debug(
-        `(jsonAllObj_new) total URLs is: ${JSON.stringify(
-          jsonAllObj_new.results.bindings.length,
-        )}`,
-      );
-      dl.debug(``);
-    }
-
-    // Note: var/const jsonAllObj_new_str = JSON.stringify(jsonAllObj_new); does not allow beaultify json (Ctrl+Shift+I)
-    let jsonAllObj_new_str = JSON.stringify(jsonAllObj_new); // ##### Note: var
-    dl.debug(`Log(processArgs): New temporary reduced list of entries is:`);
-    dl.debug(`${jsonAllObj_new_str}`);
-
-    // ##### Note: To confirm that string to be saved is a valid json
-    // function_log_new('./corpus/','reduced_entries.json',jsonAllObj_new_str);
-    // ##### Note (IMPORTANT): You must await here for file to be written!!!
-    await Deno.writeTextFile("./corpus/reduced_entries.json", jsonAllObj_new_str); // ##### Note:  (await) pass with asynchronous function
-
-    // #################################################
-    // ##### Note: Reading entries from new reduced file
-    function_log_append(
-      "./logs/",
-      "Log_entries.txt",
-      `Log(fetchFileEntries): Replacing entries sourced from above-defined with entries indicated below`,
-    );
-    // ##### Note: You must await for the new file below
-    const read = await fetchFileEntries("./corpus/reduced_entries.json"); // ##### Note:  (await) pass with asynchronous function
-
-    extend(entries, read);
+  // ####################################################
+  // ##### Checking and de-duplicating the entries ######
+  // ####################################################
+  // ##### Note (issue #93): an empty or malformed entries list stops the run. De-duplication
+  // ##### now works on the entries that were given (it used to re-read corpus/entries_log1.json
+  // ##### and replace them, so a test run with an empty file became a full run).
+  try {
+    assertEntries(entries, parsedArgs.file || parsedArgs.url || "entries");
+  } catch (error) {
+    dl.error(`Log(processArgs): ${error.message}`);
+    Deno.exit(1);
   }
-  // ###############################################
-  // ##### Re-processing list of entries (END) #####
-  // ###############################################
+  const reduced = reduceEntries(entries);
+  dl.debug(
+    `Log(processArgs): ${entries.results.bindings.length} entries reduced to ${reduced.results.bindings.length} unique items`,
+  );
+  if (parsedArgs.pull) {
+    // ##### Note: the reduced list is only saved for full runs, so test runs leave tracked files alone
+    await writeJSON("./corpus/reduced_entries.json", reduced);
+  }
+  entries = reduced;
 
   // ##### Note: Below we will display URLs to be accessed (repetitions can occur depending on which entries.json is used) #####
   let items = [];
@@ -357,7 +200,14 @@ async function processArgs(args) {
   // #################################################################
   // ##### To empty files of WikidataItems not in SPARQL (START) #####
   // #################################################################
-  const files_emptied = await checkWikidataItem(items); // ##### Note:  (await) pass with asynchronous function
+  // ##### Note (issue #93): files not in the entries list are blanked (deleted-record tombstones), so this only
+  // ##### happens when the list is the complete one (a pull), or when --prune is given. A run over a test list
+  // ##### or -i items used to blank every other file in corpus/processed/.
+  const prune = parsedArgs.pull || parsedArgs.prune;
+  if (!prune) {
+    dl.info("Log(processArgs): Not a full run: leaving the other files in corpus/processed/ alone (use --prune to override)");
+  }
+  const files_emptied = prune ? await checkWikidataItem(items) : "skipped"; // ##### Note:  (await) pass with asynchronous function
   dl.debug(
     `Log(processArgs) checking empty and non-empty items: ${files_emptied}!`,
   );
@@ -713,7 +563,7 @@ async function getCrossrefItem(DOI, retries = 4, delay = 0) {
 
       return null;
     } else if (retries > 0) {
-      getCrossrefItem(
+      return getCrossrefItem(
         DOI,
         retries - 1,
         response.status == "429" ? 5000 : delay, // ##### Note: ERROR-RATE
@@ -827,7 +677,7 @@ async function processItem({ wikidataItem, crossrefItem, accumulatedData }) {
 // ##### Note: This function calls findAbstract(), getCrossrefItem(),  processItem()
 async function getItemData(items) {
   dl.debug(`Log(getItemData): Started getItemData`);
-  const { data } = await new citationJS.Cite.async(items); // ##### Note:  (await) pass with asynchronous function
+  const { data } = await citationJS.Cite.async(items); // ##### Note:  (await) pass with asynchronous function
   dl.debug(`Log(getItemData): Received all items from batch.`);
 
   // ##### Note: (1) SOURCE OF DATA
@@ -1460,6 +1310,15 @@ async function main() {
 // ####################################
 
 await load(); // ##### Note:  (await) pass with asynchronous function
+
+// ##### Note (issue #93): every request gets a User-Agent and is retried with back-off on 429/502/503/504.
+// ##### Set USER_AGENT in .env to add contact details (Wikimedia asks for them), e.g. "enKORE/1.0 (you@example.org)".
+const userAgent = installPoliteFetch({
+  userAgent: Deno.env.get("USER_AGENT") || DEFAULT_USER_AGENT,
+  onRetry: ({ url, status, attempt, waitMs }) =>
+    dl.warn(`Log(http): HTTP ${status} from ${url}; retry ${attempt} in ${Math.round(waitMs / 1000)}s`),
+});
+citationJS.util.setUserAgent(userAgent);
 await log.setup(logging); // ##### Note:  (await) pass with asynchronous function
 
 const dl = log.getLogger();
