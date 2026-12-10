@@ -33,6 +33,8 @@ import { parseArgs } from "@std/cli/parse-args";
 
 import * as citationJS from "@citation-js/core";
 import "@enkore/citationjs-plugin"; // #####
+import { installWikidataArrayFix } from "./lib/citation-fixes.js"; // ##### Note: parser fix for the citation plugin (issue #93)
+installWikidataArrayFix();
 //import 'https://raw.githubusercontent.com/InvasionBiologyHypotheses/enKORE-citation-js-plugin/main/src/index.js';
 
 // ##### Note: function to provide date now in UTM
@@ -675,7 +677,7 @@ async function processItem({ wikidataItem, crossrefItem, accumulatedData }) {
 // ##### Note: This function calls findAbstract(), getCrossrefItem(),  processItem()
 async function getItemData(items) {
   dl.debug(`Log(getItemData): Started getItemData`);
-  const { data } = await new citationJS.Cite.async(items); // ##### Note:  (await) pass with asynchronous function
+  const { data } = await citationJS.Cite.async(items); // ##### Note:  (await) pass with asynchronous function
   dl.debug(`Log(getItemData): Received all items from batch.`);
 
   // ##### Note: (1) SOURCE OF DATA

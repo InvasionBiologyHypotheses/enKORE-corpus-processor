@@ -34,5 +34,5 @@ Deno.test("process.js only blanks files outside the list on a full run or with -
   const code = src.split("\n").filter((l) => !l.trim().startsWith("//")).join("\n");
   assertEquals(/const prune = parsedArgs\.pull \|\| parsedArgs\.prune;/.test(code), true);
   assertEquals(/prune \? await checkWikidataItem\(items\)/.test(code), true);
-  assertEquals(/=\s*await checkWikidataItem\(items);/.test(code), false);
+  assertEquals(/=\s*await checkWikidataItem\(items\);/.test(code), false);
 });
