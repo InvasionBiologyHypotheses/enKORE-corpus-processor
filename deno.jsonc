@@ -6,6 +6,10 @@
   
   "tasks": {
 
+    // ##### Note: tests for text cleaning, record validation and the flags report (issue #88)
+    "test": "deno test --allow-read --allow-write --allow-env tests/",
+    "validate-xsd": "scripts/xsd-validate.sh corpus/processed",
+
     // #####
     // ##### Note: option below pulls entries from URL, but does not provide a filename to save entries.
     // ##### However, if (entries.json) is provided inside file (config.js), then the code takes this information from (config.js).

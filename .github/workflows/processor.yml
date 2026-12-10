@@ -24,6 +24,12 @@ jobs:
         run: mkdir -p logs
       - name: Run Corpus Processor
         run: deno task process
+      - name: Schema check of generated records
+        # Records that fail are also listed in logs/flags.json (issue #88).
+        continue-on-error: true
+        run: |
+          sudo apt-get update && sudo apt-get install -y libxml2-utils
+          scripts/xsd-validate.sh corpus/processed
       - name: Set Date Environment Variable
         id: date
         run: echo "title='Automatic Corpus Processing: $(date +'%Y-%m-%d')'" >> $GITHUB_OUTPUT
