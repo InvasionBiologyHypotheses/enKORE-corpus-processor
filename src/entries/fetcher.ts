@@ -40,6 +40,23 @@ export function assertEntries(
 }
 
 /**
+ * Throws when a pulled list is much shorter than the previous one. A silent change at the endpoint
+ * (the 2025 graph split left the main endpoint with 8 of about 13,000 items) would otherwise turn
+ * into a run that blanks nearly every record.
+ *
+ * @param count unique items in the new list
+ * @param previous unique items in the previous list; 0 or less skips the check
+ * @param minShare smallest acceptable count as a share of `previous`
+ */
+export function assertNotShrunk(count: number, previous: number, minShare: number, source = "entries"): void {
+  if (previous > 0 && count < previous * minShare) {
+    throw new Error(
+      `${source}: ${count} items against ${previous} in the previous list (below ${Math.round(minShare * 100)}%); the endpoint or the query has probably changed, stopping before anything is overwritten`,
+    );
+  }
+}
+
+/**
  * Same list with one binding per item URL, in first-seen order, keeping only
  * the item (the other columns were never used downstream).
  */
@@ -73,6 +90,10 @@ export interface EntrySource {
   url: string | null;
   /** Where a pulled list is saved, or the file to read when not pulling. */
   file: string | null;
+  /** The previous de-duplicated list; a pull much shorter than this fails. Skipped when missing. */
+  previous?: string | null;
+  /** Smallest acceptable pull as a share of the previous list. */
+  minShare?: number;
 }
 
 /**
@@ -80,16 +101,12 @@ export interface EntrySource {
  * saved to `file` when one is given. Throws when the list is missing, empty or
  * not SPARQL JSON.
  */
-export async function fetchEntries({ pull, url, file }: EntrySource): Promise<SparqlEntries> {
+export async function fetchEntries({ pull, url, file, previous = null, minShare = 0.8 }: EntrySource): Promise<SparqlEntries> {
   let entries: unknown;
   if (pull) {
     if (!url) throw new Error("no entries URL to pull from");
     log.info(`Fetching entries from ${url}`);
     entries = await readJSONFromURL(url);
-    if (file) {
-      await writeJSON(file, entries, null, 2);
-      log.debug(`Saved entries to ${file}`);
-    }
   } else {
     if (!file) throw new Error("no entries file to read (give one with -f)");
     log.info(`Reading entries from ${file}`);
@@ -98,8 +115,27 @@ export async function fetchEntries({ pull, url, file }: EntrySource): Promise<Sp
 
   assertEntries(entries, file || url || "entries");
   const reduced = reduceEntries(entries);
+  if (pull) {
+    assertNotShrunk(reduced.results.bindings.length, await previousCount(previous), minShare, url!);
+    // saved only after the checks, so a bad pull does not overwrite a good list
+    if (file) {
+      await writeJSON(file, entries, null, 2);
+      log.debug(`Saved entries to ${file}`);
+    }
+  }
   log.debug(
     `${entries.results.bindings.length} entries reduced to ${reduced.results.bindings.length} unique items`,
   );
   return reduced;
+}
+
+/** Number of unique items in the previous list, or 0 when there is none or it cannot be read. */
+async function previousCount(file: string | null): Promise<number> {
+  if (!file) return 0;
+  try {
+    const bindings = (await readJSON(file) as SparqlEntries)?.results?.bindings ?? [];
+    return new Set(bindings.map((b) => b?.item?.value)).size;
+  } catch {
+    return 0;
+  }
 }

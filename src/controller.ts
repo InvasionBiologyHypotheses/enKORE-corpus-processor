@@ -36,7 +36,13 @@ export interface Modules {
 
 /** The real modules, each wired to its default settings. */
 export const defaultModules = (): Modules => ({
-  fetchEntries: (o) => fetchEntries({ pull: o.pull, url: o.url, file: o.file }),
+  fetchEntries: (o) => fetchEntries({
+      pull: o.pull,
+      url: o.url,
+      file: o.file,
+      previous: settings.paths.reducedEntries,
+      minShare: settings.entries.minShare,
+    }),
   fetchItems: fetchWikidataItems,
   fetchSources,
   store: new FileRecordStore(),
