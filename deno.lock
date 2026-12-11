@@ -17,7 +17,7 @@
     "npm:fast-xml-parser@5.12.1": "5.12.1",
     "npm:just-safe-get@4.2.0": "4.2.0",
     "npm:wikibase-sdk@12.0.1": "12.0.1",
-    "npm:xmlbuilder2@5.0.0": "5.0.0"
+    "npm:xmlbuilder2@5.1.1": "5.1.1"
   },
   "jsr": {
     "@std/assert@1.0.19": {
@@ -71,8 +71,8 @@
     "@nodable/entities@3.1.0": {
       "integrity": "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="
     },
-    "@oozcitak/dom@4.0.0": {
-      "integrity": "sha512-WRSdWhf8/9Do92M0BM4YJscvLcUGQnMGEJzGGLh33QmMCFDrT92R4hQzfu07fswvD3QD9a+cXOxyVEcpOERRfA==",
+    "@oozcitak/dom@5.2.1": {
+      "integrity": "sha512-r4kcFzwszxE8fJBnryNaIwglqVicBGzF71QcXiScSCL4EQhBdU0avOnncFFESyKHsBIgl0LwSmi/COK3wXTdPg==",
       "dependencies": [
         "@oozcitak/infra",
         "@oozcitak/url",
@@ -163,8 +163,8 @@
     "xml-naming@0.3.1": {
       "integrity": "sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og=="
     },
-    "xmlbuilder2@5.0.0": {
-      "integrity": "sha512-kMxoRddrHHBQfKm1Tk7Ig7xikNcSChCqZoJE/su0dPyxK/e0pL7vOfHbGBKKDHONaYnLnityU2ChKvOxB1RrUQ==",
+    "xmlbuilder2@5.1.1": {
+      "integrity": "sha512-iJhvJvZayEJwF+LHzEIfRlnJ7o3LoU3kSYivS5yBXMsK4UZQagrk6sY77l74Nv3q9PXR98dHMeGadASyd++P7A==",
       "dependencies": [
         "@oozcitak/dom",
         "@oozcitak/infra",
@@ -203,7 +203,7 @@
       "npm:fast-xml-parser@5.12.1",
       "npm:just-safe-get@4.2.0",
       "npm:wikibase-sdk@12.0.1",
-      "npm:xmlbuilder2@5.0.0"
+      "npm:xmlbuilder2@5.1.1"
     ]
   }
 }
