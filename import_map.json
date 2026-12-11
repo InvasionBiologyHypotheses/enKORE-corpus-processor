@@ -11,7 +11,7 @@
     "@citation-js/name": "npm:@citation-js/name@0.4.2",
     "just-safe-get": "npm:just-safe-get@4.2.0",
     "wikidata-sdk": "./src/sources/wikidata-sdk-compat.ts",
-    "xmlbuilder2": "npm:xmlbuilder2@5.0.0",
+    "xmlbuilder2": "npm:xmlbuilder2@5.1.1",
     "entities": "npm:entities@9.0.0",
     "fast-xml-parser": "npm:fast-xml-parser@5.12.1",
     "wikibase-sdk": "npm:wikibase-sdk@12.0.1",
