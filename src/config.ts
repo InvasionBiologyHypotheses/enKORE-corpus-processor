@@ -12,22 +12,52 @@ import { parseArgs } from "@std/cli/parse-args";
 
 // ##### Entries (issue #25) ###########################################################
 
-/** The query that lists the works to process. Edit and test it at https://query.wikidata.org/ */
-export const SPARQL_QUERY = `SELECT DISTINCT ?item ?itemLabel ?license ?licenseLabel ?topic ?topicLabel
+/**
+ * The query that lists the works to process. Edit and test it at https://query.wikidata.org/
+ *
+ * Since the 2025 graph split the works (scholarly articles) are only in the scholarly graph, while
+ * the topics and licence classes are only in the main graph. Neither endpoint alone sees both, so
+ * the query runs on the main endpoint and reaches the scholarly graph with SERVICE. The topic and
+ * licence sets are selected first and passed to the remote part, which keeps it fast. The first
+ * branch covers the few works that still sit in the main graph. Only ?item is used downstream.
+ */
+export const SPARQL_QUERY = `SELECT DISTINCT ?item
 WHERE {
-  ?item wdt:P6104 wd:Q56241615;
-        wdt:P356 ?doi ;
-        wdt:P921 ?topic .
- 
-  {?topic wdt:P31 wd:Q41719 .}
+  {
+    ?item wdt:P6104 wd:Q56241615;
+          wdt:P356 ?doi ;
+          wdt:P921 ?topic .
+    {?topic wdt:P31 wd:Q41719 .}
+    UNION
+    {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
+    UNION
+    {?item wdt:P275 ?license .
+    ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
+  }
   UNION
-  {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
+  {
+    { SELECT ?topic WHERE {
+        {?topic wdt:P31 wd:Q41719 .}
+        UNION
+        {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
+    } }
+    SERVICE <https://query-scholarly.wikidata.org/sparql> {
+      ?item wdt:P6104 wd:Q56241615;
+            wdt:P356 ?doi ;
+            wdt:P921 ?topic .
+    }
+  }
   UNION
-  {?item wdt:P275 ?license .
-  ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
-}
-GROUP BY ?item ?itemLabel ?license ?licenseLabel ?topic ?topicLabel`;
+  {
+    { SELECT ?license WHERE { ?license wdt:P31*/wdt:P279* wd:Q30939938 . } }
+    SERVICE <https://query-scholarly.wikidata.org/sparql> {
+      ?item wdt:P6104 wd:Q56241615;
+            wdt:P356 ?doi ;
+            wdt:P921 ?topic ;
+            wdt:P275 ?license .
+    }
+  }
+}`;
 
 // ##### Settings ######################################################################
 
@@ -37,8 +67,11 @@ GROUP BY ?item ?itemLabel ?license ?licenseLabel ?topic ?topicLabel`;
  */
 export const settings = {
   entries: {
+    /** The main endpoint: the query reaches the scholarly graph by federation, see {@linkcode SPARQL_QUERY}. */
     endpoint: "https://query.wikidata.org/sparql",
     query: SPARQL_QUERY,
+    /** A pull with fewer unique items than this share of the previous list stops the run. */
+    minShare: 0.8,
     /** Entries are saved here when pulled, unless -f gives another file. */
     file: "./corpus/entries_log2.json",
   },

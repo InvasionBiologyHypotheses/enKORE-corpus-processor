@@ -1,6 +1,7 @@
 // Issue #93: test entry files are valid, and empty lists are errors, not fallbacks.
-import { assertEquals, assertRejects, assertThrows } from "@std/assert";
-import { assertEntries, fetchEntries, itemUrls, qidOf, reduceEntries } from "../src/entries/fetcher.ts";
+import { assert, assertEquals, assertRejects, assertThrows } from "@std/assert";
+import { SPARQL_QUERY, settings } from "../src/config.ts";
+import { assertEntries, assertNotShrunk, fetchEntries, itemUrls, qidOf, reduceEntries } from "../src/entries/fetcher.ts";
 
 const item = (q: string) => ({ item: { type: "uri", value: `http://www.wikidata.org/entity/${q}` }, topic: { value: "x" } });
 
@@ -48,4 +49,61 @@ Deno.test("fetchEntries stops on an empty list instead of falling back to anothe
   await assertRejects(() => fetchEntries({ pull: false, url: null, file }), Error, "no results.bindings");
   await assertRejects(() => fetchEntries({ pull: false, url: null, file: null }), Error, "no entries file");
   await assertRejects(() => fetchEntries({ pull: true, url: null, file: null }), Error, "no entries URL");
+});
+
+const listOf = (n: number) => ({ results: { bindings: Array.from({ length: n }, (_, i) => item(`Q${i + 1}`)) } });
+
+/** Runs `body` with fetch answering every request with `answer`. */
+async function withFetch(answer: unknown, body: () => Promise<void>) {
+  const real = globalThis.fetch;
+  globalThis.fetch = () => Promise.resolve(Response.json(answer));
+  try {
+    await body();
+  } finally {
+    globalThis.fetch = real;
+  }
+}
+
+Deno.test("assertNotShrunk fails on a much shorter list and skips when there is no previous one", () => {
+  assertNotShrunk(100, 100, 0.8);
+  assertNotShrunk(80, 100, 0.8);
+  assertNotShrunk(8, 0, 0.8);
+  assertThrows(() => assertNotShrunk(8, 13000, 0.8, "pull"), Error, "8 items against 13000");
+});
+
+Deno.test("a pull that shrank is refused and does not overwrite the saved list", async () => {
+  const dir = await Deno.makeTempDir({ prefix: "entries-test-" });
+  const previous = `${dir}/reduced.json`;
+  const file = `${dir}/entries.json`;
+  await Deno.writeTextFile(previous, JSON.stringify(listOf(100)));
+  await Deno.writeTextFile(file, "kept");
+  await withFetch(listOf(8), async () => {
+    await assertRejects(() => fetchEntries({ pull: true, url: "https://x/sparql", file, previous }), Error, "previous list");
+  });
+  assertEquals(await Deno.readTextFile(file), "kept");
+});
+
+Deno.test("a pull of about the same size is saved; a missing previous list skips the check", async () => {
+  const dir = await Deno.makeTempDir({ prefix: "entries-test-" });
+  const file = `${dir}/entries.json`;
+  await Deno.writeTextFile(`${dir}/reduced.json`, JSON.stringify(listOf(100)));
+  await withFetch(listOf(90), async () => {
+    const out = await fetchEntries({ pull: true, url: "https://x/sparql", file, previous: `${dir}/reduced.json` });
+    assertEquals(itemUrls(out).length, 90);
+    assertEquals(JSON.parse(await Deno.readTextFile(file)).results.bindings.length, 90);
+    assertEquals(itemUrls(await fetchEntries({ pull: true, url: "https://x/sparql", file: null, previous: `${dir}/none.json` })).length, 90);
+  });
+});
+
+Deno.test("an empty pull fails whatever the previous list was", async () => {
+  await withFetch({ results: { bindings: [] } }, async () => {
+    await assertRejects(() => fetchEntries({ pull: true, url: "https://x/sparql", file: null }), Error, "empty");
+  });
+});
+
+Deno.test("the default query reaches the scholarly graph by federation (the main endpoint has almost no works)", () => {
+  assertEquals(settings.entries.endpoint, "https://query.wikidata.org/sparql");
+  assert(SPARQL_QUERY.includes("SERVICE <https://query-scholarly.wikidata.org/sparql>"));
+  assert(!SPARQL_QUERY.includes("wikibase:label"));
+  assert(settings.entries.minShare > 0 && settings.entries.minShare < 1);
 });
