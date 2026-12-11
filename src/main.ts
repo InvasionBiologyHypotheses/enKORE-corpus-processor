@@ -1,7 +1,11 @@
-// Entry point: deno task process [flags] (see src/config.ts for the flags).
-//
-// Reads .env (USER_AGENT, UPDATE_URL, ...), sets up logging and the polite HTTP
-// client, then runs the pipeline once or on the schedule.
+/**
+ * Entry point: deno task process [flags] (see src/config.ts for the flags).
+ *
+ * Reads .env (USER_AGENT, UPDATE_URL, ...), sets up logging and the polite HTTP
+ * client, then runs the pipeline once or on the schedule.
+ *
+ * @module
+ */
 
 import { load } from "@std/dotenv";
 
@@ -12,6 +16,7 @@ import { runScheduled } from "./scheduler.ts";
 import { initWikidataSource } from "./sources/mod.ts";
 import { DEFAULT_USER_AGENT, installPoliteFetch } from "./util/http.ts";
 
+/** Sets up the environment, logging and HTTP, then runs the pipeline once or on the schedule. Exits the process when done. */
 async function main(): Promise<void> {
   await load({ export: true });
   await setupLogging();

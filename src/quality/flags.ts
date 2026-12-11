@@ -1,29 +1,42 @@
-// Flags report (issue #88).
-//
-// Collects everything the pipeline could not fix reliably, one entry per
-// record, field and rule, and writes it to logs/flags.json. The run summary
-// (and the GitHub job summary when GITHUB_STEP_SUMMARY is set) shows the
-// counts, and a CI warning is printed if the total rose since the last run.
+/**
+ * Flags report (issue #88).
+ *
+ * Collects everything the pipeline could not fix reliably, one entry per
+ * record, field and rule, and writes it to logs/flags.json. The run summary
+ * (and the GitHub job summary when GITHUB_STEP_SUMMARY is set) shows the
+ * counts, and a CI warning is printed if the total rose since the last run.
+ *
+ * @module
+ */
 
 import type { CorpusValidation } from "./validate.ts";
 import type { Flag } from "../types.ts";
 
+/** The content of logs/flags.json. */
 export interface FlagsReport {
+  /** ISO time the report was made. */
   generated: string;
+  /** Number of flags. */
   total: number;
+  /** Number of records with at least one flag. */
   records: number;
+  /** Flags per rule. */
   byRule: Record<string, number>;
   flags: Flag[];
+  /** Result of validating the corpus, when known. */
   validation?: Pick<CorpusValidation, "valid" | "invalid" | "deleted">;
 }
 
+/** Identifies a flag: one per record, field and rule. */
 const keyOf = (f: { qid: string; field: string; rule: string }) =>
   `${f.qid}\u0000${f.field}\u0000${f.rule}`;
 
+/** Collects the flags of a run. A flag with the same record, field and rule as an earlier one is ignored. */
 export class FlagCollector {
   flags: Flag[] = [];
   private seen = new Set<string>();
 
+  /** Adds a flag unless that record, field and rule already has one. */
   add({ qid, field = "", rule, snippet = "" }: {
     qid: string;
     field?: string;
@@ -43,12 +56,14 @@ export class FlagCollector {
     this.seen = new Set(this.flags.map(keyOf));
   }
 
+  /** Number of flags per rule, sorted by rule name. */
   countsByRule(): Record<string, number> {
     const counts: Record<string, number> = {};
     for (const f of this.flags) counts[f.rule] = (counts[f.rule] ?? 0) + 1;
     return Object.fromEntries(Object.entries(counts).sort());
   }
 
+  /** The report, with the flags sorted by Q-id, field and rule. */
   toReport(): FlagsReport {
     const flags = [...this.flags].sort((a, b) =>
       a.qid.localeCompare(b.qid, "en", { numeric: true }) ||
@@ -70,7 +85,13 @@ export function qidFromFilename(file: string): string {
 }
 
 /**
- * Write the report, compare with the previous one and print the summary.
+ * Writes the report, compares it with the previous one and prints the summary.
+ * Also appends the summary to the GitHub job summary when `GITHUB_STEP_SUMMARY`
+ * is set, and prints a CI warning if the total rose.
+ *
+ * @param collector the flags of the run
+ * @param options.path where to write the report
+ * @param options.validation the corpus validation to include
  */
 export async function writeFlagsReport(
   collector: FlagCollector,
@@ -107,6 +128,12 @@ export async function writeFlagsReport(
   return { report, previousTotal, markdown };
 }
 
+/**
+ * The summary of a report as Markdown.
+ *
+ * @param report the report to summarise
+ * @param previousTotal the total of the previous run, shown for comparison
+ */
 export function summaryMarkdown(
   report: FlagsReport,
   previousTotal: number | null = null,

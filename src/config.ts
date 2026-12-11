@@ -1,8 +1,12 @@
-// Configuration and command-line options (issue #24).
-//
-// Everything that is a setting rather than logic lives here: the SPARQL query
-// that lists the entries, the metadata services, where files go, pacing, and the
-// optional schedule. parseOptions() merges these defaults with command-line flags.
+/**
+ * Configuration and command-line options (issue #24).
+ *
+ * Everything that is a setting rather than logic lives here: the SPARQL query
+ * that lists the entries, the metadata services, where files go, pacing, and the
+ * optional schedule. parseOptions() merges these defaults with command-line flags.
+ *
+ * @module
+ */
 
 import { parseArgs } from "@std/cli/parse-args";
 
@@ -27,6 +31,10 @@ GROUP BY ?item ?itemLabel ?license ?licenseLabel ?topic ?topicLabel`;
 
 // ##### Settings ######################################################################
 
+/**
+ * Defaults for everything that is a setting rather than logic. Command-line flags
+ * override some of them in {@linkcode parseOptions}.
+ */
 export const settings = {
   entries: {
     endpoint: "https://query.wikidata.org/sparql",
@@ -60,7 +68,12 @@ export const settings = {
   schedule: "",
 };
 
-/** SPARQL endpoint URL for a query. */
+/**
+ * The URL that asks a SPARQL endpoint for a query's result as JSON.
+ *
+ * @param endpoint the SPARQL endpoint
+ * @param query the query text, which is URL-encoded here
+ */
 export function sparqlUrl(
   endpoint: string = settings.entries.endpoint,
   query: string = settings.entries.query,
@@ -80,6 +93,10 @@ export interface AbstractSource {
   format: "json";
 }
 
+/**
+ * The abstract services, tried in order (see `findAbstract` in src/sources/abstracts.ts):
+ * Crossref by DOI, PubMed Central by PMCID, PubMed by PMID.
+ */
 export const abstractSources: AbstractSource[] = [
   {
     name: "crossref",
@@ -112,6 +129,7 @@ export const crossrefWorkUrl = (doi: string): string =>
 
 // ##### Command line ##################################################################
 
+/** The options of one run: the command-line flags merged with the defaults in {@linkcode settings}. */
 export interface RunOptions {
   /** Pull the entries from the SPARQL endpoint (true) or read them from `file` (false). */
   pull: boolean;
@@ -121,7 +139,9 @@ export interface RunOptions {
   items: string | null;
   /** Where entries are saved (pull) or read from (no pull). */
   file: string | null;
+  /** Index of the first item to process. */
   offset: number;
+  /** Items fetched together in one batch. */
   size: number;
   /** Rest between batches, in milliseconds. */
   delay: number;
@@ -131,7 +151,12 @@ export interface RunOptions {
   cron: string;
 }
 
-/** Command-line flags merged with the defaults above. */
+/**
+ * Command-line flags merged with the defaults above.
+ *
+ * @param args the arguments, normally `Deno.args`
+ * @returns the options of the run
+ */
 export function parseOptions(args: string[]): RunOptions {
   const parsed = parseArgs(args, {
     string: ["items", "file", "url", "cron"],

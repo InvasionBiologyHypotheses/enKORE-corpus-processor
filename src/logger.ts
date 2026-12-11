@@ -1,22 +1,27 @@
-// Logger module (issue #29).
-//
-// One place for everything the pipeline reports while it runs:
-//
-//   getLogger(scope)  messages for people: one format, one level setting, written
-//                     to the console and to logs/process.log (JSON lines).
-//   Metrics           counters for statistics and monitoring (records written,
-//                     source errors, ...). They go in the report and the run summary.
-//   RunLog            the text files in logs/ (Log_*.txt) that earlier runs kept.
-//   Issues (missing or conflicting metadata) are collected by the FlagCollector in
-//   src/quality/flags.ts and end up in logs/flags.json.
-//
-// Modules ask for a scoped logger and never touch handlers or log files themselves.
+/**
+ * Logger module (issue #29).
+ *
+ * One place for everything the pipeline reports while it runs:
+ *
+ *   getLogger(scope)  messages for people: one format, one level setting, written
+ *                     to the console and to logs/process.log (JSON lines).
+ *   Metrics           counters for statistics and monitoring (records written,
+ *                     source errors, ...). They go in the report and the run summary.
+ *   RunLog            the text files in logs/ (Log_*.txt) that earlier runs kept.
+ *   Issues (missing or conflicting metadata) are collected by the FlagCollector in
+ *   src/quality/flags.ts and end up in logs/flags.json.
+ *
+ * Modules ask for a scoped logger and never touch handlers or log files themselves.
+ *
+ * @module
+ */
 
 import * as log from "@std/log";
 import { settings } from "./config.ts";
 
 // ##### Messages ######################################################################
 
+/** The logging methods a module uses. */
 export interface Logger {
   debug(message: string): void;
   info(message: string): void;
@@ -35,6 +40,7 @@ export function getLogger(scope: string): Logger {
   };
 }
 
+/** Options for {@linkcode setupLogging}. */
 export interface LoggingOptions {
   /** Lowest level shown on the console. */
   consoleLevel?: log.LevelName;
@@ -42,7 +48,12 @@ export interface LoggingOptions {
   dir?: string | null;
 }
 
-/** Sets up the console and file handlers. Call once, before the first message. */
+/**
+ * Sets up the console and file handlers. Call once, before the first message.
+ *
+ * @param options.consoleLevel lowest level shown on the console
+ * @param options.dir directory of `process.log`; no file when null
+ */
 export async function setupLogging(
   { consoleLevel = "DEBUG", dir = settings.paths.logs }: LoggingOptions = {},
 ): Promise<void> {
@@ -77,14 +88,17 @@ export async function setupLogging(
 export class Metrics {
   private counts = new Map<string, number>();
 
+  /** Adds `by` to the counter `name`, which starts at 0. */
   increment(name: string, by = 1): void {
     this.counts.set(name, (this.counts.get(name) ?? 0) + by);
   }
 
+  /** The value of a counter, 0 if it was never incremented. */
   get(name: string): number {
     return this.counts.get(name) ?? 0;
   }
 
+  /** All counters as a plain object, sorted by name. */
   snapshot(): Record<string, number> {
     return Object.fromEntries([...this.counts].sort(([a], [b]) => a.localeCompare(b)));
   }

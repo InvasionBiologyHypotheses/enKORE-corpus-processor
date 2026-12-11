@@ -1,7 +1,11 @@
-// Metadata processor (issue #28): one item from sources to a saved record.
-//
-//   SourceBundle -> RecordMetadata (metadata.ts) -> XML (exporter, #30)
-//   -> flags and validation (quality, #88) -> store (saver, #27)
+/**
+ * Metadata processor (issue #28): one item from sources to a saved record.
+ *
+ *   SourceBundle -> RecordMetadata (metadata.ts) -> XML (exporter, #30)
+ *   -> flags and validation (quality, #88) -> store (saver, #27)
+ *
+ * @module
+ */
 
 import { exportXml } from "../exporter/xml.ts";
 import { getLogger } from "../logger.ts";
@@ -22,6 +26,10 @@ export type ProcessResult = "written" | "rejected";
  * Turns the sources' data for one item into a record and saves it. A record that
  * is not valid XML or breaks the schema is not written: it would break harvesting,
  * so the previous file (if any) is kept.
+ *
+ * @param bundle what the sources returned for the item
+ * @param deps.store where the record is saved
+ * @param deps.flags collects what could not be fixed or failed validation
  */
 export async function processItem(
   bundle: SourceBundle,

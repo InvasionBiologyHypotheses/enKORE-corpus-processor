@@ -1,9 +1,13 @@
-// Metadata saver module (issue #27): records on the file system.
-//
-// One XML file per Wikidata item in corpus/processed/, named wikidata-<Q-id>.xml.
-// A zero-byte file (the content of the deleted-record template) marks a deleted
-// record for the OAI-PMH server. A database store can implement the same
-// RecordStore interface later.
+/**
+ * Metadata saver module (issue #27): records on the file system.
+ *
+ * One XML file per Wikidata item in corpus/processed/, named wikidata-<Q-id>.xml.
+ * A zero-byte file (the content of the deleted-record template) marks a deleted
+ * record for the OAI-PMH server. A database store can implement the same
+ * RecordStore interface later.
+ *
+ * @module
+ */
 
 import { settings } from "./config.ts";
 import { listFiles, writeTXT } from "./util/files.ts";
@@ -18,7 +22,9 @@ export interface RecordStore {
   count(): Promise<CountResult>;
 }
 
+/** What {@linkcode RecordStore.prune} did. */
 export interface PruneResult {
+  /** Records found. */
   total: number;
   /** Files blanked now. */
   emptied: string[];
@@ -28,21 +34,28 @@ export interface PruneResult {
   kept: number;
 }
 
+/** What {@linkcode RecordStore.count} found. */
 export interface CountResult {
   total: number;
+  /** Records with content. */
   content: number;
+  /** Deleted-record markers. */
   empty: number;
+  /** File names of the deleted-record markers. */
   emptyFiles: string[];
 }
 
+/** File name of an item's record: `wikidata-<Q-id>.xml`. */
 export const recordFilename = (qid: string): string => `wikidata-${qid}.xml`;
 
+/** A {@linkcode RecordStore} that keeps one XML file per record in a directory. */
 export class FileRecordStore implements RecordStore {
   constructor(
     private dir: string = settings.paths.processed,
     private deletedTemplatePath: string = settings.paths.deletedTemplate,
   ) {}
 
+  /** Writes the record to `<dir>/wikidata-<Q-id>.xml`. */
   async save(qid: string, xml: string): Promise<void> {
     await writeTXT(`${this.dir}${recordFilename(qid)}`, xml);
   }
@@ -56,10 +69,12 @@ export class FileRecordStore implements RecordStore {
     }
   }
 
+  /** The XML files in the directory. */
   private async recordFiles(): Promise<string[]> {
     return (await listFiles(this.dir)).filter((f) => f.endsWith(".xml"));
   }
 
+  /** Writes the deleted-record content over every record whose Q-id is not in `keep`. */
   async prune(keep: Set<string>): Promise<PruneResult> {
     const keepFiles = new Set([...keep].map(recordFilename));
     const content = await this.deletedContent();
@@ -83,6 +98,7 @@ export class FileRecordStore implements RecordStore {
     return result;
   }
 
+  /** Counts records by whether they hold the deleted-record content. */
   async count(): Promise<CountResult> {
     const deletedSize = new TextEncoder().encode(await this.deletedContent()).length;
     const files = await this.recordFiles();

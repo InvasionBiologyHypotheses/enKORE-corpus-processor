@@ -1,10 +1,14 @@
-// Controller module (issue #24): runs the pipeline.
-//
-//   entries (#25) -> [prune] -> per batch: sources (#26) -> processor (#28)
-//   -> exporter (#30) -> saver (#27) -> validation, flags report and run report
-//
-// The controller owns the order of the steps and the state of one run (flags,
-// metrics, run logs). The modules it calls do not know about each other.
+/**
+ * Controller module (issue #24): runs the pipeline.
+ *
+ *   entries (#25) -> [prune] -> per batch: sources (#26) -> processor (#28)
+ *   -> exporter (#30) -> saver (#27) -> validation, flags report and run report
+ *
+ * The controller owns the order of the steps and the state of one run (flags,
+ * metrics, run logs). The modules it calls do not know about each other.
+ *
+ * @module
+ */
 
 import { type RunOptions, settings } from "./config.ts";
 import { fetchEntries, itemUrls, qidOf } from "./entries/fetcher.ts";
@@ -30,6 +34,7 @@ export interface Modules {
   sleep: (ms: number) => Promise<void>;
 }
 
+/** The real modules, each wired to its default settings. */
 export const defaultModules = (): Modules => ({
   fetchEntries: (o) => fetchEntries({ pull: o.pull, url: o.url, file: o.file }),
   fetchItems: fetchWikidataItems,
@@ -39,9 +44,13 @@ export const defaultModules = (): Modules => ({
   sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
 });
 
+/** What {@linkcode runPipeline} returns. */
 export interface RunResult {
+  /** Number of items in the run. */
   items: number;
+  /** Counters from {@linkcode Metrics}. */
   metrics: Record<string, number>;
+  /** Number of flags raised. */
   flags: number;
 }
 
@@ -87,7 +96,12 @@ async function processBatch(
   });
 }
 
-/** Runs the pipeline once. Throws when the entries can't be used. */
+/**
+ * Runs the pipeline once. Throws when the entries can't be used.
+ *
+ * @param options the options of the run
+ * @param modules what the controller calls; tests pass stand-ins
+ */
 export async function runPipeline(
   options: RunOptions,
   modules: Modules = defaultModules(),

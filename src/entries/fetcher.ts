@@ -1,11 +1,15 @@
-// Entry fetcher module (issue #25): which works to process.
-//
-// The entries are SPARQL JSON from the Wikidata Query Service, either pulled
-// from the endpoint (and saved) or read from a saved file. Before #93 an empty
-// list did not stop a run: the old "reduce" step re-read corpus/entries_log1.json,
-// replaced the entries it had been given and so turned a test run with an empty
-// file into a run over every item. An empty or malformed list is now an error,
-// and de-duplication works on the list that was given.
+/**
+ * Entry fetcher module (issue #25): which works to process.
+ *
+ * The entries are SPARQL JSON from the Wikidata Query Service, either pulled
+ * from the endpoint (and saved) or read from a saved file. Before #93 an empty
+ * list did not stop a run: the old "reduce" step re-read corpus/entries_log1.json,
+ * replaced the entries it had been given and so turned a test run with an empty
+ * file into a run over every item. An empty or malformed list is now an error,
+ * and de-duplication works on the list that was given.
+ *
+ * @module
+ */
 
 import { getLogger } from "../logger.ts";
 import type { SparqlEntries } from "../types.ts";
@@ -61,10 +65,13 @@ export function qidOf(itemUrl: string): string {
   return itemUrl.replace(WIKIDATA_ENTITY_PREFIX, "");
 }
 
+/** Where {@linkcode fetchEntries} gets the entries from. */
 export interface EntrySource {
   /** Pull from the SPARQL endpoint (true) or read from `file` (false). */
   pull: boolean;
+  /** The SPARQL URL to pull from. */
   url: string | null;
+  /** Where a pulled list is saved, or the file to read when not pulling. */
   file: string | null;
 }
 

@@ -1,7 +1,11 @@
-// Metadata source fetcher (issue #26): all sources for an item, in one bundle.
-//
-// A source module returns data for one identifier and nothing else. To add a
-// source, add a module here and call it from fetchSources().
+/**
+ * Metadata source fetcher (issue #26): all sources for an item, in one bundle.
+ *
+ * A source module returns data for one identifier and nothing else. To add a
+ * source, add a module here and call it from fetchSources().
+ *
+ * @module
+ */
 
 import type { SourceBundle, WikidataItem } from "../types.ts";
 import { findAbstract } from "./abstracts.ts";

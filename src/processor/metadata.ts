@@ -1,13 +1,18 @@
-// Metadata processor (issue #28): what the sources returned -> RecordMetadata.
-//
-// This is the only place that knows the shape of the Wikidata (citation.js) and
-// Crossref data. Exporters read the standard RecordMetadata it returns.
-//
-// Behaviour is the same as the old lib/xmlexporter.js; quirks that were kept on
-// purpose are marked "kept".
+/**
+ * Metadata processor (issue #28): what the sources returned -> RecordMetadata.
+ *
+ * This is the only place that knows the shape of the Wikidata (citation.js) and
+ * Crossref data. Exporters read the standard RecordMetadata it returns.
+ *
+ * Behaviour is the same as the old lib/xmlexporter.js; quirks that were kept on
+ * purpose are marked "kept".
+ *
+ * @module
+ */
 
 import type { RecordMetadata, SourceBundle, WikidataItem } from "../types.ts";
 
+/** Maps a CSL publication type to a Dublin Core type; other types become "text". */
 const PUBLICATION_TYPES: Record<string, string> = {
   "article-journal": "journal article",
 };
@@ -62,6 +67,8 @@ function themesOf(item: WikidataItem): string[] {
 
 /**
  * Collects the metadata of one item from the sources into the standard structure.
+ *
+ * @param bundle what the sources returned for the item
  */
 export function buildMetadata(
   { wikidataItem, crossrefItem, abstract }: SourceBundle,
