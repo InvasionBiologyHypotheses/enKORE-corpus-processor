@@ -16,18 +16,40 @@ To run the corpus locally, clone this repo, install deno and run:
 
 There are various flags that can be used to control the processor.
 
-`deno run --allow-read --allow-write --allow-net --allow-env ./process.js -f ./corpus/entries.json`
+`deno run --allow-read --allow-write --allow-net --allow-env ./src/main.ts -f ./corpus/entries.json`
 
-Run the tests with `deno task test`.
+Flags (see `src/config.ts`): `-p false` reads the entries from `-f <file>` instead of pulling them, `-i "<url>|<url>"` processes just those items, `-s`/`-o`/`-d` set the batch size, first item and rest between batches (ms), `--prune` blanks the records that are not in the entries even when not pulling, and `--cron "<expr>"` repeats the run on a schedule (cron expression with seconds). Set `USER_AGENT` in `.env` to add contact details to every request.
+
+Run the tests with `deno task test` and type-check with `deno task check`.
+
+## How the code is organised
+
+The pipeline is TypeScript, run directly by Deno. Each step is a module that knows nothing about the others; `src/controller.ts` calls them in order.
+
+| Module | Issue | What it does |
+| --- | --- | --- |
+| `src/controller.ts` | #24 | Orders the steps of a run and owns its state (flags, metrics, run logs). |
+| `src/config.ts` | #24 | Settings (SPARQL query, services, paths, pacing) and command-line flags. |
+| `src/entries/fetcher.ts` | #25 | Gets the entries from the SPARQL endpoint or a saved file, checks and de-duplicates them. |
+| `src/sources/` | #26 | One module per metadata source (Wikidata through citation.js, Crossref, abstracts); `mod.ts` gathers them. |
+| `src/processor/` | #28 | Turns what the sources returned into one standard `RecordMetadata`, then runs the export, checks and save for each item. |
+| `src/exporter/` | #30 | `RecordMetadata` to oai_dc XML; `textclean.ts` cleans every value. |
+| `src/quality/` | #88 | Record validation and the flags report. |
+| `src/saver.ts` | #27 | Records on the file system (`RecordStore`), deleted-record markers and pruning. |
+| `src/logger.ts` | #29 | Scoped log messages, run counters (`Metrics`) and the text logs in `logs/`. |
+| `src/report.ts` | #29 | `logs/report.html`, built from the numbers of the run. |
+| `src/scheduler.ts` | #24 | Runs a job once or on a cron schedule. |
+
+Types shared by the modules are in `src/types.ts`.
 
 ## Wiki-manual
 https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki
 
 ## Cleaning, validation and flags
 
-Every field value is cleaned before the record is built (`lib/textclean.js`): HTML entities are decoded to UTF-8, inline HTML/JATS/MathML tags are stripped (keeping their text), UTF-8 that was read as Latin-1 is repaired where that is unambiguous, text is normalised to NFC, characters XML forbids are removed and whitespace is collapsed. Characters outside ASCII are kept.
+Every field value is cleaned before the record is built (`src/exporter/textclean.ts`): HTML entities are decoded to UTF-8, inline HTML/JATS/MathML tags are stripped (keeping their text), UTF-8 that was read as Latin-1 is repaired where that is unambiguous, text is normalised to NFC, characters XML forbids are removed and whitespace is collapsed. Characters outside ASCII are kept.
 
-Each record is then validated (`lib/recordvalidate.js`): well-formed XML, the oai_dc schema, and a title, an identifier and at least one creator or date. A record that is not well formed or breaks the schema is not written, and the previous file is kept.
+Each record is then validated (`src/quality/validate.ts`): well-formed XML, the oai_dc schema, and a title, an identifier and at least one creator or date. A record that is not well formed or breaks the schema is not written, and the previous file is kept.
 
 Anything that can't be fixed reliably (likely mojibake, unknown entities or markup, replacement characters, missing fields, invalid records) goes into `logs/flags.json` with the Q-id, field, rule and a snippet. The counts are printed at the end of a run and added to the GitHub job summary, with a warning if the total went up since the last run.
 

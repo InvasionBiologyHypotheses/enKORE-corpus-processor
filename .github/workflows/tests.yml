@@ -12,6 +12,8 @@ jobs:
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
+      - name: Type check
+        run: deno task check
       - name: Unit and regression tests
         run: deno test --allow-read --allow-write --allow-env tests/
       - name: Install xmllint

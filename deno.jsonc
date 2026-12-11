@@ -9,31 +9,32 @@
   // ##### the abstract APIs, env for .env settings.
   "tasks": {
 
-    // ##### Note: tests for text cleaning, record validation and the flags report (issue #88)
+    // ##### Note: tests for the modules (issues #23, #88); "check" type-checks the code
     "test": "deno test --allow-read --allow-write --allow-env tests/",
+    "check": "deno check src/main.ts tests/",
     "validate-xsd": "scripts/xsd-validate.sh corpus/processed",
 
     // #####
     // ##### Note: option below pulls entries from URL, but does not provide a filename to save entries.
     // ##### However, if (entries.json) is provided inside file (config.js), then the code takes this information from (config.js).
     // ##### Meaning, filename (entries.json) provided in (deno.jsonc) has priority over (config.js)
-    //"process": "deno run --allow-read --allow-write --allow-net --allow-env process.js",
+    //"process": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts",
     // #####
     // ##### Note: option below pulls entries from URL and save to file indicated.
-    "process": "deno run --allow-read --allow-write --allow-net --allow-env process.js -f ./corpus/entries_log1.json",
-    "process-pull": "deno run --allow-read --allow-write --allow-net --allow-env process.js -f ./corpus/entries_log1.json", // ##### same as above, but called using a more descripted string
+    "process": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -f ./corpus/entries_log1.json",
+    "process-pull": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -f ./corpus/entries_log1.json", // ##### same as above, but called using a more descripted string
     // #####
     // ##### Note: 
-    "process-dry": "deno run --allow-read --allow-write --allow-net --allow-env process.js",
+    "process-dry": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts",
     // #####
     // ##### Note: option below pulls entries from existing and indicated.
     // ##### Note: If you do not pull entries from URL (i.e. -p false), then you must provide a file containing the entries to be processed
     // ##### Note: If pull (false), then a filename must be given in (deno.jsonc)
-    "process-read-test00": "deno run --allow-read --allow-write --allow-net --allow-env process.js -p false -f ./corpus/entries_test00.json", // ##### run to test target list of entries
-    "process-read-test1": "deno run --allow-read --allow-write --allow-net --allow-env process.js -p false -f ./corpus/entries_test1.json", // ##### run to test target list of entries (selected items)
-    "process-read-test2": "deno run --allow-read --allow-write --allow-net --allow-env process.js -p false -f ./corpus/entries_test2.json", // ##### run to test target list of entries (all mergeded)
-    "process-read-test3": "deno run --allow-read --allow-write --allow-net --allow-env process.js -p false -f ./corpus/entries_test3.json", // ##### run to test target list of entries (all mergeded and reduced)
-    "process-read-entries_14867_23Feb2023": "deno run --allow-read --allow-write --allow-net --allow-env process.js -p false -f ./corpus/entries_14867_23Feb2023.json" // ##### run to test target list of entries
+    "process-read-test00": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -p false -f ./corpus/entries_test00.json", // ##### run to test target list of entries
+    "process-read-test1": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -p false -f ./corpus/entries_test1.json", // ##### run to test target list of entries (selected items)
+    "process-read-test2": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -p false -f ./corpus/entries_test2.json", // ##### run to test target list of entries (all mergeded)
+    "process-read-test3": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -p false -f ./corpus/entries_test3.json", // ##### run to test target list of entries (all mergeded and reduced)
+    "process-read-entries_14867_23Feb2023": "deno run --allow-read --allow-write --allow-net --allow-env src/main.ts -p false -f ./corpus/entries_14867_23Feb2023.json" // ##### run to test target list of entries
 
   }
 
