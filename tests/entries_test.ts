@@ -101,9 +101,9 @@ Deno.test("an empty pull fails whatever the previous list was", async () => {
   });
 });
 
-Deno.test("the default query reaches the scholarly graph by federation (the main endpoint has almost no works)", () => {
-  assertEquals(settings.entries.endpoint, "https://query.wikidata.org/sparql");
-  assert(SPARQL_QUERY.includes("SERVICE <https://query-scholarly.wikidata.org/sparql>"));
-  assert(!SPARQL_QUERY.includes("wikibase:label"));
+Deno.test("the default query runs on QLever and needs no federation or label service", () => {
+  assertEquals(settings.entries.endpoint, "https://qlever.dev/api/wikidata");
+  assert(SPARQL_QUERY.includes("PREFIX wdt:"));
+  assert(!SPARQL_QUERY.includes("SERVICE"));
   assert(settings.entries.minShare > 0 && settings.entries.minShare < 1);
 });

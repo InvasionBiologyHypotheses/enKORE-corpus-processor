@@ -90,7 +90,7 @@ Deno.test("a pulled run saves to the configured entries file unless -f says othe
 
 Deno.test("the SPARQL URL asks for JSON and carries the whole query", () => {
   const url = new URL(sparqlUrl());
-  assertEquals(url.origin + url.pathname, "https://query.wikidata.org/sparql");
+  assertEquals(url.origin + url.pathname, "https://qlever.dev/api/wikidata");
   assertEquals(url.searchParams.get("format"), "json");
   assert(url.searchParams.get("query")!.includes("wdt:P6104 wd:Q56241615"));
 });

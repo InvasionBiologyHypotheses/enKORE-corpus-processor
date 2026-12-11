@@ -13,50 +13,27 @@ import { parseArgs } from "@std/cli/parse-args";
 // ##### Entries (issue #25) ###########################################################
 
 /**
- * The query that lists the works to process. Edit and test it at https://query.wikidata.org/
+ * The query that lists the works to process. Edit and test it at https://qlever.dev/wikidata
  *
- * Since the 2025 graph split the works (scholarly articles) are only in the scholarly graph, while
- * the topics and licence classes are only in the main graph. Neither endpoint alone sees both, so
- * the query runs on the main endpoint and reaches the scholarly graph with SERVICE. The topic and
- * licence sets are selected first and passed to the remote part, which keeps it fast. The first
- * branch covers the few works that still sit in the main graph. Only ?item is used downstream.
+ * It runs on QLever (the new Wikidata query service, WDQS v2), which holds the whole graph.
+ * The old Blazegraph endpoints are split into a main and a scholarly graph, and neither sees
+ * both the works and the topic and licence classes. QLever needs the prefixes spelled out.
+ * Only ?item is used downstream.
  */
-export const SPARQL_QUERY = `SELECT DISTINCT ?item
+export const SPARQL_QUERY = `PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT DISTINCT ?item
 WHERE {
-  {
-    ?item wdt:P6104 wd:Q56241615;
-          wdt:P356 ?doi ;
-          wdt:P921 ?topic .
-    {?topic wdt:P31 wd:Q41719 .}
-    UNION
-    {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
-    UNION
-    {?item wdt:P275 ?license .
-    ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
-  }
+  ?item wdt:P6104 wd:Q56241615;
+        wdt:P356 ?doi ;
+        wdt:P921 ?topic .
+
+  {?topic wdt:P31 wd:Q41719 .}
   UNION
-  {
-    { SELECT ?topic WHERE {
-        {?topic wdt:P31 wd:Q41719 .}
-        UNION
-        {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
-    } }
-    SERVICE <https://query-scholarly.wikidata.org/sparql> {
-      ?item wdt:P6104 wd:Q56241615;
-            wdt:P356 ?doi ;
-            wdt:P921 ?topic .
-    }
-  }
+  {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
   UNION
-  {
-    { SELECT ?license WHERE { ?license wdt:P31*/wdt:P279* wd:Q30939938 . } }
-    SERVICE <https://query-scholarly.wikidata.org/sparql> {
-      ?item wdt:P6104 wd:Q56241615;
-            wdt:P356 ?doi ;
-            wdt:P921 ?topic ;
-            wdt:P275 ?license .
-    }
-  }
+  {?item wdt:P275 ?license .
+  ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
 }`;
 
 // ##### Settings ######################################################################
@@ -67,8 +44,8 @@ WHERE {
  */
 export const settings = {
   entries: {
-    /** The main endpoint: the query reaches the scholarly graph by federation, see {@linkcode SPARQL_QUERY}. */
-    endpoint: "https://query.wikidata.org/sparql",
+    /** QLever, the new Wikidata query service. */
+    endpoint: "https://qlever.dev/api/wikidata",
     query: SPARQL_QUERY,
     /** A pull with fewer unique items than this share of the previous list stops the run. */
     minShare: 0.8,
