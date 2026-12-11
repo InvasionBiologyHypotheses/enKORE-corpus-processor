@@ -1,4 +1,8 @@
-// Crossref source (issue #26): licence and publisher of a work, by DOI.
+/**
+ * Crossref source (issue #26): licence and publisher of a work, by DOI.
+ *
+ * @module
+ */
 
 import { crossrefWorkUrl } from "../config.ts";
 import { getLogger } from "../logger.ts";

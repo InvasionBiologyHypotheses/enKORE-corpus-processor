@@ -1,9 +1,17 @@
-// Fix for the citation.js Wikidata plugin (issue #93).
+/**
+ * Fix for the citation.js Wikidata plugin (issue #93).
+ *
+ * @module
+ */
 import * as citationJS from "@citation-js/core";
 
-// The citation plugin merges wikibase responses with reduce() but starts from {}, so
-// Object.assign(undefined, entities) throws for every item. This re-registers the same parser with a proper start value.
-// Remove it once the plugin itself is fixed.
+/**
+ * Re-registers the plugin's `@wikidata/array+object` input parser with a proper start value.
+ *
+ * The citation plugin merges wikibase responses with `reduce()` but starts from `{}`, so
+ * `Object.assign(undefined, entities)` throws for every item. Remove this once the plugin
+ * itself is fixed.
+ */
 export function installWikidataArrayFix(): void {
   // The plugin API accepts "outputs", which the published types leave out.
   const parser = {

@@ -1,38 +1,49 @@
-// Record validation (issue #88).
-//
-// validateRecord() checks one generated oai_dc record before it is written:
-//   - well-formed XML, including that every entity reference is one XML
-//     defines and that no character XML 1.0 forbids is present;
-//   - the oai_dc schema (oai_dc.xsd + simpledc20021212.xsd): root element
-//     oai_dc:dc in the right namespace, children only the 15 Dublin Core
-//     elements, each text-only with at most an xml:lang attribute;
-//   - required fields: a title, an identifier, and at least one creator or
-//     date.
-// The full XSD check with xmllint runs in CI against schemas/ (see
-// scripts/xsd-validate.sh); this module is the in-pipeline equivalent so a
-// run needs no native tools.
-//
-// validateCorpus() runs validateRecord() over a directory of records.
-// Zero-byte files are deletion markers for the OAI-PMH server and are skipped.
+/**
+ * Record validation (issue #88).
+ *
+ * validateRecord() checks one generated oai_dc record before it is written:
+ *   - well-formed XML, including that every entity reference is one XML
+ *     defines and that no character XML 1.0 forbids is present;
+ *   - the oai_dc schema (oai_dc.xsd + simpledc20021212.xsd): root element
+ *     oai_dc:dc in the right namespace, children only the 15 Dublin Core
+ *     elements, each text-only with at most an xml:lang attribute;
+ *   - required fields: a title, an identifier, and at least one creator or
+ *     date.
+ * The full XSD check with xmllint runs in CI against schemas/ (see
+ * scripts/xsd-validate.sh); this module is the in-pipeline equivalent so a
+ * run needs no native tools.
+ *
+ * validateCorpus() runs validateRecord() over a directory of records.
+ * Zero-byte files are deletion markers for the OAI-PMH server and are skipped.
+ *
+ * @module
+ */
 
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 import { listFiles } from "../util/files.ts";
 import type { ValidationError } from "../types.ts";
 
+/** Namespace of the `oai_dc:dc` root element. */
 export const OAI_DC_NS = "http://www.openarchives.org/OAI/2.0/oai_dc/";
+/** Namespace of the Dublin Core elements. */
 export const DC_NS = "http://purl.org/dc/elements/1.1/";
 
+/** The 15 elements of simple Dublin Core, by local name. */
 export const DC_ELEMENTS = new Set([
   "title", "creator", "subject", "description", "publisher", "contributor",
   "date", "type", "format", "identifier", "source", "language", "relation",
   "coverage", "rights",
 ]);
 
+/** Characters XML 1.0 forbids. */
 // deno-lint-ignore no-control-regex
 const FORBIDDEN_CHAR_RE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/;
+/** An entity reference, with or without its closing semicolon. */
 const ENTITY_RE = /&([^;\s<&]*);?/g;
+/** The entities XML defines itself. */
 const XML_ENTITIES = new Set(["amp", "lt", "gt", "quot", "apos"]);
 
+/** The first entity reference that XML does not define (or that has no semicolon), or null. */
 function checkEntities(xml: string): string | null {
   for (const m of xml.matchAll(ENTITY_RE)) {
     const [whole, name] = m;
@@ -44,6 +55,7 @@ function checkEntities(xml: string): string | null {
   return null;
 }
 
+/** Parses a record into ordered nodes, keeping attributes and leaving entities as they are. */
 const parser = new XMLParser({
   preserveOrder: true,
   ignoreAttributes: false,
@@ -53,9 +65,11 @@ const parser = new XMLParser({
   trimValues: false,
 });
 
+/** A node of the parsed XML (fast-xml-parser's ordered output). */
 // deno-lint-ignore no-explicit-any
 type XmlNode = Record<string, any>;
 
+/** The namespace declarations of an element, by prefix ("" for the default namespace). */
 function namespacesOf(node: XmlNode): Record<string, string> {
   const attrs: Record<string, string> = node[":@"] ?? {};
   const ns: Record<string, string> = {};
@@ -66,11 +80,17 @@ function namespacesOf(node: XmlNode): Record<string, string> {
   return ns;
 }
 
+/** The tag name of a node, which is its only key besides the attributes. */
 function elementName(node: XmlNode): string {
   return Object.keys(node).find((k) => k !== ":@") ?? "";
 }
 
-/** Validate one record. */
+/**
+ * Validates one record: well-formedness, the oai_dc schema and the required fields.
+ *
+ * @param xml the record
+ * @returns whether it is well-formed, and every error found (`invalid-xml`, `schema` or `missing-field`)
+ */
 export function validateRecord(
   xml: string,
 ): { wellFormed: boolean; errors: ValidationError[] } {
@@ -158,10 +178,15 @@ export function isBlocking(error: ValidationError): boolean {
   return error.rule === "invalid-xml" || error.rule === "schema";
 }
 
+/** Result of {@linkcode validateCorpus}. */
 export interface CorpusValidation {
+  /** Records without blocking errors. */
   valid: number;
+  /** Records with blocking errors. */
   invalid: number;
+  /** Zero-byte deletion markers. */
   deleted: number;
+  /** The errors of each file that has any, blocking or not. */
   results: { file: string; errors: ValidationError[] }[];
 }
 

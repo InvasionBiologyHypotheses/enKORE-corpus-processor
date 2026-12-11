@@ -1,12 +1,18 @@
-// Shared types for the corpus processor (issue #23).
-//
-// The pipeline moves one item through these shapes:
-//   entries (SPARQL JSON) -> item URL -> SourceBundle (what the sources returned)
-//   -> RecordMetadata (one standard structure, issue #28) -> XML (exporter, issue #30)
+/**
+ * Shared types for the corpus processor (issue #23).
+ *
+ * The pipeline moves one item through these shapes:
+ *   entries (SPARQL JSON) -> item URL -> SourceBundle (what the sources returned)
+ *   -> RecordMetadata (one standard structure, issue #28) -> XML (exporter, issue #30)
+ *
+ * @module
+ */
 
 /** A problem found in one value, with the surrounding text. */
 export interface TextIssue {
+  /** Name of the rule that was broken, e.g. "mojibake". */
   rule: string;
+  /** The text around the problem. */
   snippet: string;
 }
 
@@ -24,7 +30,9 @@ export interface ValidationError {
 
 /** One line of the flags report (logs/flags.json). */
 export interface Flag {
+  /** Wikidata Q-id of the record. */
   qid: string;
+  /** Dublin Core element, e.g. "dc:title"; "" when the flag is about the record. */
   field: string;
   rule: string;
   snippet: string;
@@ -36,6 +44,7 @@ export interface SparqlEntries {
   results: { bindings: SparqlBinding[] };
 }
 
+/** One row of a SPARQL result: the item, plus any other selected variables. */
 export interface SparqlBinding {
   item: { type?: string; value: string };
   [variable: string]: unknown;

@@ -1,4 +1,8 @@
-// Abstract sources (issue #26): Crossref, PubMed Central and PubMed, in that order.
+/**
+ * Abstract sources (issue #26): Crossref, PubMed Central and PubMed, in that order.
+ *
+ * @module
+ */
 
 import get from "just-safe-get";
 

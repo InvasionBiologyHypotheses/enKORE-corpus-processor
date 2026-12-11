@@ -1,10 +1,15 @@
-// Polite HTTP for Wikidata, CrossRef and the abstract services (issue #93).
-//
-// installPoliteFetch() wraps globalThis.fetch once, so the Wikidata, CrossRef,
-// PubMed and citation.js requests all get (1) a descriptive User-Agent, as the
-// Wikimedia User-Agent policy asks, and (2) back-off with retries on 429 and
-// transient 5xx answers, honouring Retry-After.
+/**
+ * Polite HTTP for Wikidata, CrossRef and the abstract services (issue #93).
+ *
+ * installPoliteFetch() wraps globalThis.fetch once, so the Wikidata, CrossRef,
+ * PubMed and citation.js requests all get (1) a descriptive User-Agent, as the
+ * Wikimedia User-Agent policy asks, and (2) back-off with retries on 429 and
+ * transient 5xx answers, honouring Retry-After.
+ *
+ * @module
+ */
 
+/** The User-Agent sent when none is configured. */
 export const DEFAULT_USER_AGENT =
   "enKORE-corpus-processor/1.0 (https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor)";
 
@@ -35,8 +40,10 @@ export function backoffMs(
   return Math.min(maxMs, Math.max(0, wait));
 }
 
+/** Answers that are retried: rate limiting and transient server errors. */
 const RETRY_STATUS = new Set([429, 502, 503, 504]);
 
+/** What is passed to `onRetry` before each wait. */
 export interface RetryInfo {
   url: string;
   status: number;
@@ -44,15 +51,29 @@ export interface RetryInfo {
   waitMs: number;
 }
 
+/** Options for {@linkcode makePoliteFetch}. */
 export interface PoliteFetchOptions {
+  /** Sent when the request has no User-Agent. */
   userAgent?: string;
+  /** Retries before the last answer is returned (default 6). */
   retries?: number;
+  /** First back-off wait in milliseconds, doubled each attempt (default 2000). */
   baseMs?: number;
+  /** Longest wait in milliseconds (default 120000). */
   maxMs?: number;
+  /** Replaces the wait; tests pass a stand-in. */
   sleep?: (ms: number) => Promise<void>;
+  /** Called before each wait. */
   onRetry?: (info: RetryInfo) => void;
 }
 
+/**
+ * Wraps a fetch function so that requests get a User-Agent and are retried with
+ * back-off on 429, 502, 503 and 504. Requests with a body are not retried, as the
+ * body can be read only once.
+ *
+ * @param baseFetch the fetch to wrap
+ */
 export function makePoliteFetch(
   baseFetch: typeof fetch,
   opts: PoliteFetchOptions = {},
@@ -82,6 +103,7 @@ export function makePoliteFetch(
   };
 }
 
+/** Whether globalThis.fetch has been replaced already. */
 let installed = false;
 
 /** Replace globalThis.fetch with the polite version (idempotent). Returns the User-Agent in use. */

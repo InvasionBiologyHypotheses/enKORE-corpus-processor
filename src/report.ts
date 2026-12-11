@@ -1,7 +1,11 @@
-// Run report: logs/report.html.
-//
-// The report is built from the numbers of the run itself. It used to read them back
-// out of the text logs with lastIndexOf("#v1[").
+/**
+ * Run report: logs/report.html.
+ *
+ * The report is built from the numbers of the run itself. It used to read them back
+ * out of the text logs with lastIndexOf("#v1[").
+ *
+ * @module
+ */
 
 import { settings } from "./config.ts";
 import { getLogger, timestamp } from "./logger.ts";
@@ -21,9 +25,10 @@ export interface RunSummary {
   metrics: Record<string, number>;
 }
 
+/** Rounds to a number of decimal places. */
 const round = (value: number, digits: number) => Math.round(value * 10 ** digits) / 10 ** digits;
 
-/** The report page. */
+/** The report page as HTML, built from the numbers of the run. */
 export function renderReport(summary: RunSummary): string {
   const { seconds, files, validation, emptied, metrics } = summary;
   const row = (label: string, value: string | number) => `<p> ${label}: ${value} </p>`;

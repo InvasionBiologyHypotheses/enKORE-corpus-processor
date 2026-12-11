@@ -1,19 +1,25 @@
-// XML exporter (issue #30): RecordMetadata -> oai_dc XML.
-//
-// This module only knows the standard metadata structure (src/types.ts) and
-// the oai_dc format. It does not know where the values came from; that is the
-// job of src/processor/metadata.ts.
-//
-// Every value is cleaned (src/exporter/textclean.ts) before it is added. What
-// can't be fixed reliably is returned as `issues` for the flags report (#88).
+/**
+ * XML exporter (issue #30): RecordMetadata -> oai_dc XML.
+ *
+ * This module only knows the standard metadata structure (src/types.ts) and
+ * the oai_dc format. It does not know where the values came from; that is the
+ * job of src/processor/metadata.ts.
+ *
+ * Every value is cleaned (src/exporter/textclean.ts) before it is added. What
+ * can't be fixed reliably is returned as `issues` for the flags report (#88).
+ *
+ * @module
+ */
 
 import xmlbuilder2 from "xmlbuilder2";
 
 import type { DcElement, FieldIssue, RecordMetadata, RenderedRecord } from "../types.ts";
 import { cleanText } from "./textclean.ts";
 
+/** The xmlbuilder2 element that is being filled. */
 type XMLBuilder = ReturnType<typeof xmlbuilder2.create>;
 
+/** Creates the XML declaration and the `oai_dc:dc` root element with its namespaces. */
 function createXmlRoot(): XMLBuilder {
   return xmlbuilder2
     .create({ version: "1.0", encoding: "UTF-8", standalone: true })
@@ -26,6 +32,10 @@ function createXmlRoot(): XMLBuilder {
     });
 }
 
+/**
+ * Adds one element per non-empty value of `data`, cleaned. What the cleaning
+ * flags is appended to `issues`.
+ */
 function addXMLElement(
   root: XMLBuilder,
   { identifier, data }: DcElement,
