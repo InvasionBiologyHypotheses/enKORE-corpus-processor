@@ -73,7 +73,8 @@ function themesOf(item: WikidataItem): string[] {
 export function buildMetadata(
   { wikidataItem, crossrefItem, abstract }: SourceBundle,
 ): RecordMetadata {
-  const licenseUrl = String(crossrefItem?.license?.[0]?.URL);
+  const url = crossrefItem?.license?.[0]?.URL;
+  const licenseUrl = typeof url === "string" && /^https?:\/\//.test(url.trim()) ? url.trim() : "";
   const openAccess = licenseUrl.includes("creativecommons");
 
   // The abstract is only given for openly licensed works.
@@ -93,7 +94,9 @@ export function buildMetadata(
     type: PUBLICATION_TYPES[wikidataItem.type ?? ""] ?? "text",
     date: dateOf(wikidataItem),
     language: wikidataItem.language,
-    rights: openAccess ? licenseUrl : "",
+    // Every licence URL Crossref gives is stated (publisher TDM licences too, issue #105);
+    // only Creative Commons licences also allow the abstract (above).
+    rights: licenseUrl,
     openAccess,
     hypotheses: hypothesesOf(wikidataItem),
     themes: themesOf(wikidataItem),
