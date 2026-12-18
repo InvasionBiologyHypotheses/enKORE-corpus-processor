@@ -4,6 +4,15 @@
 
   "importMap": "import_map.json",
 
+  // ##### Note: Deno workspace (needs Deno 2.1+). The existing pipeline in src/ stays at the root and keeps
+  // ##### working unchanged; the packages are empty skeletons for the planned split (issue #89).
+  "workspace": ["./packages/*"],
+
+  // ##### Note: shared formatting config for every package
+  "fmt": {
+    "exclude": ["corpus/", "logs/", "deno.lock"]
+  },
+
   // ##### Note: lint skips the legacy cron scripts (dead code, kept for reference) and generated output
   "lint": {
     "exclude": ["cron_gitpull_deno.js", "cron_gitpull_node.js", "corpus/", "logs/"]
@@ -15,8 +24,8 @@
   "tasks": {
 
     // ##### Note: tests for the modules (issues #23, #88); "check" type-checks the code
-    "test": "deno test --allow-read --allow-write --allow-env tests/",
-    "check": "deno check src/main.ts tests/",
+    "test": "deno test --allow-read --allow-write --allow-env tests/ packages/",
+    "check": "deno check src/main.ts tests/ packages/*/mod.ts packages/*/mod_test.ts",
     "lint": "deno lint",
     "validate-xsd": "scripts/xsd-validate.sh corpus/processed",
 
