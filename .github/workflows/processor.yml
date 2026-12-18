@@ -19,7 +19,7 @@ jobs:
         with:
           deno-version: v2.x
       - name: Check out repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Create Log Directory
         run: mkdir -p logs
       - name: Run Corpus Processor
@@ -32,9 +32,9 @@ jobs:
           scripts/xsd-validate.sh corpus/processed
       - name: Set Date Environment Variable
         id: date
-        run: echo "title='Automatic Corpus Processing: $(date +'%Y-%m-%d')'" >> $GITHUB_OUTPUT
+        run: echo "title=Automatic Corpus Processing: $(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
-          title: ${{ env.title }}
+          title: ${{ steps.date.outputs.title }}
           branch: corpus-update
