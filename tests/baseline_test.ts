@@ -14,6 +14,7 @@ import {
   parseFields,
 } from "../src/quality/baseline.ts";
 import { renderRecord } from "../src/exporter/xml.ts";
+import { cleanText } from "../src/exporter/textclean.ts";
 import { validateRecord } from "../src/quality/validate.ts";
 
 const dir = new URL("./fixtures/baseline/", import.meta.url);
@@ -51,7 +52,7 @@ test("classify tells the categories apart", () => {
 });
 
 for (const [category, qids] of Object.entries(manifest)) {
-  if (category === "emptied-now") continue;
+  if (category === "emptied-now" || category === "glued-abstract") continue;
   for (const qid of qids) {
     test(`${qid} still shows the "${category}" difference`, () => {
       const { diffs } = compareRecords(
@@ -133,5 +134,18 @@ test("editorial overrides are the ones the fixtures show", () => {
       current.includes(o.current) && old.includes(o.old),
       `${o.qid} ${o.field}`,
     );
+  }
+});
+
+test("glued Abstract headings in the current files are cleaned (#104)", () => {
+  const glued = manifest["glued-abstract"].flatMap((qid) =>
+    parseFields(read(`${qid}.current.xml`)).filter((f) =>
+      f.name === "dc:description" && /^Abstract(?:\p{Lu}|\s)/u.test(f.value)
+    )
+  );
+  assert.ok(glued.length >= 1, "fixtures should include a glued heading");
+  for (const f of glued) {
+    const { text } = cleanText(f.value, { field: "dc:description" });
+    assert.ok(!/^Abstract/.test(text), text.slice(0, 40));
   }
 });
