@@ -1,0 +1,205 @@
+[
+ {
+  "qid": "Q101035772",
+  "field": "dc:title",
+  "category": "editorial-candidate",
+  "old": "外来种对生物多样性的影响及其控制",
+  "current": "The impacts of non-native species on biodiversity and its control"
+ },
+ {
+  "qid": "Q101035772",
+  "field": "dc:language",
+  "category": "other",
+  "old": "en",
+  "current": "zh"
+ },
+ {
+  "qid": "Q101036814",
+  "field": "dc:title",
+  "category": "editorial-candidate",
+  "old": "城市郊区外来杂草生态位特点及对生物多样性影响研究",
+  "current": "Niche characteristic of exotic weeds in suburb and the impacts on biodiversity"
+ },
+ {
+  "qid": "Q101036814",
+  "field": "dc:language",
+  "category": "other",
+  "old": "en",
+  "current": "zh"
+ },
+ {
+  "qid": "Q105625594",
+  "field": "dc:title",
+  "category": "editorial-candidate",
+  "old": "中国西南纵向岭谷区外来入侵植物对生物多样性的影响",
+  "current": "The Impacts of the Alien Invasive Plants on Biodiversity in Longitudinal Range-Gorge Region of Southwest China"
+ },
+ {
+  "qid": "Q105625594",
+  "field": "dc:language",
+  "category": "other",
+  "old": "en",
+  "current": "zh"
+ },
+ {
+  "qid": "Q109048148",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Invasive Species as Hosts of Zoonotic Infections: The Case of American Mink () and",
+  "current": "Invasive Species as Hosts of Zoonotic Infections: The Case of American Mink (Neovison vison) and Leishmania infantum"
+ },
+ {
+  "qid": "Q110625842",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Impact of (Linnaeus, 1758) (Pisces: Cichlidae) invasion on taxonomic and functional diversity of native fish species in the upper Kabompo River, northwest of Zambia",
+  "current": "Impact of Oreochromis niloticus (Linnaeus, 1758) (Pisces: Cichlidae) invasion on taxonomic and functional diversity of native fish species in the upper Kabompo River, northwest of Zambia"
+ },
+ {
+  "qid": "Q110625885",
+  "field": "dc:title",
+  "category": "other",
+  "old": "High Genetic Diversity of an Invasive Alien Species: Comparison between Fur-Farmed and Feral American Mink () in China",
+  "current": "High Genetic Diversity of an Invasive Alien Species: Comparison between Fur-Farmed and Feral American Mink (Neovison vison) in China"
+ },
+ {
+  "qid": "Q110629947",
+  "field": "dc:type",
+  "category": "other",
+  "old": "text",
+  "current": "journal article"
+ },
+ {
+  "qid": "Q110756941",
+  "field": "dc:title",
+  "category": "other",
+  "old": "(Cyperaceae), a newly-discovered native species in Lithuania: population, habitats and threats",
+  "current": "Scirpus radicans (Cyperaceae), a newly-discovered native species in Lithuania: population, habitats and threats"
+ },
+ {
+  "qid": "Q111246029",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Ecology and distribution of an invasive species Aster­lanceolatus willd. on wet habitats in Belgrade",
+  "current": "Ecology and distribution of an invasive species Aster lanceolatus willd. on wet habitats in Belgrade"
+ },
+ {
+  "qid": "Q111833511",
+  "field": "dc:title",
+  "category": "other",
+  "old": "<b>Invasive Species. Vectors and Management Strategies</b>, EDITED BY GREGORY M. RUIZ AND JAMES T. CARLTON, xii + 518 pp., 23×15×3.5 cm, ISBN 1 55963 903 2 paperback, US$ 40.00, Washington, DC, USA: Island Press, 2003",
+  "current": "Invasive Species. Vectors and Management Strategies"
+ },
+ {
+  "qid": "Q111833511",
+  "field": "dc:type",
+  "category": "other",
+  "old": "journal article",
+  "current": "text"
+ },
+ {
+  "qid": "Q114097272",
+  "field": "dc:title",
+  "category": "other",
+  "old": "<i>Invasive Species: Vectors and Management Strategies. <i>Based on a conference held in Edgewater, Maryland, 8–11 November 1999.</i></i> <i>Edited by </i>Gregory M  Ruiz <i>and </i>, James T  Carlton. <i>Washington (DC): Island Press</i>. $75.00 (hardcover); $40.00 (paper). xiii + 518 p; ill.; index. ISBN: 1–55963–902–4 (hc); 1–55963–903–2 (pb). 2003.",
+  "current": "<i>Invasive Species: Vectors and Management Strategies. <i>Based on a conference held in Edgewater, Maryland, 8–11 November 1999.</i></i> <i>Edited by </i>Gregory_M_ Ruiz <i>and </i>, James_T_ Carlton. <i>Washington (DC): Island Press</i>. $75.00 (hardcover); $40.00 (paper). xiii + 518 p; ill.; index. ISBN: 1–55963–902–4 (hc); 1–55963–903–2 (pb). 2003."
+ },
+ {
+  "qid": "Q114227381",
+  "field": "dc:type",
+  "category": "other",
+  "old": "journal article",
+  "current": "text"
+ },
+ {
+  "qid": "Q43882131",
+  "field": "dc:title",
+  "category": "other",
+  "old": "[The invasion route of the metacyclical larvae of Litomosoides carinii Chandler 1931 (Filariidae)].",
+  "current": "The invasion route of the metacyclical larvae of Litomosoides carinii Chandler 1931 (Filariidae)"
+ },
+ {
+  "qid": "Q53052441",
+  "field": "dc:title",
+  "category": "other",
+  "old": "[Impact of 2013 American Society of Clinical Oncology/College of American Pathologist guidelines on borderline immunostaining results for HER2: a retrospective study on HER2 FISH results in 1 780 cases of invasive breast cancers].",
+  "current": "Impact of 2013 American Society of Clinical Oncology/College of American Pathologist guidelines on borderline immunostaining results for HER2: a retrospective study on HER2 FISH results in 1 780 cases of invasive breast cancers"
+ },
+ {
+  "qid": "Q56157099",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Management implications of the Macquarie Island trophic cascade revisited: a reply to Dowdinget��al.(2009)",
+  "current": "Management implications of the Macquarie Island trophic cascade revisited: a reply to Dowding et al.(2009)"
+ },
+ {
+  "qid": "Q56395405",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Seed bank and growth comparisons of native () and invasive alien ( and ) plants: implications for conservation",
+  "current": "Seed bank and growth comparisons of native (Virgilia divaricata) and invasive alien (Acacia mearnsii and A. melanoxylon) plants: implications for conservation"
+ },
+ {
+  "qid": "Q56435435",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Experimental management control ofOpuntia dillenii Haw. andAgave americana L. in Teno Rural Park, Canary Islands",
+  "current": "Experimental management control of Opuntia dillenii_Haw. and Agave americana_L. in Teno Rural Park, Canary Islands"
+ },
+ {
+  "qid": "Q56636546",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Biology and Impacts of Pacific Island Invasive Species. 2. Boiga irregularis, the Brown Tree Snake (Reptilia: Colubridae)1",
+  "current": "Biology and Impacts of Pacific Island Invasive Species. 2. Boiga irregularis, the Brown Tree Snake (Reptilia: Colubridae)"
+ },
+ {
+  "qid": "Q56784310",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Impact of Argentine ants (Linepithema humile) on an arboreal ant community in Do�ana National Park, Spain",
+  "current": "Impact of Argentine ants (Linepithema humile) on an arboreal ant community in Doñana National Park, Spain"
+ },
+ {
+  "qid": "Q57068134",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Exploring the relationship between nichie breadth and invasion success",
+  "current": "Exploring the relationship between niche breadth and invasion success"
+ },
+ {
+  "qid": "Q61797581",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Invasion genetics of the mummichog (): recent anthropogenic introduction in Iberia",
+  "current": "Invasion genetics of the mummichog (Fundulus heteroclitus): recent anthropogenic introduction in Iberia"
+ },
+ {
+  "qid": "Q61807501",
+  "field": "dc:title",
+  "category": "other",
+  "old": "Improving the efficiency of the Fukui trap as a capture tool for the invasive European green crab () in Newfoundland, Canada",
+  "current": "Improving the efficiency of the Fukui trap as a capture tool for the invasive European green crab (Carcinus maenas) in Newfoundland, Canada"
+ },
+ {
+  "qid": "Q61808496",
+  "field": "dc:description",
+  "category": "editorial-candidate",
+  "old": "Agricultural intensification and shifts in precipitation regimes due to global climate change are expected to increase nutrient concentrations in aquatic ecosystems. However, the direct effects of nutrients widely present in wastewaters, such as nitrate, are poorly studied. Here, we use multiple indicators of fish health to experimentally test the effects of three ecologically relevant nitrate concentrations (<10, 50 and 250 mg NO3-/l) on wild-collected mosquitofish (Gambusia holbrooki), a species widely introduced for mosquito biocontrol in often eutrophic waters. Overall, biomarkers (histopathology, feeding assays, growth and caloric content and stable isotopes as indicators of energy content) did not detect overt signs of serious disease in juveniles, males or females of mosquitofish. However, males reduced food intake at the highest nitrate concentration compared to the controls and females. Similarly, juveniles reduced energy reserves without significant changes in growth or food intake. Calorimetry was positively associated with the number of perivisceral fat cells in juveniles, and the growth rate of females was negatively associated with δ15N signature in muscle. This study shows that females are more tolerant to nitrate than males and juveniles and illustrates the advantages of combing short- and long-term biomarkers in environmental risk assessment, including when testing for the adequacy of legal thresholds for pollutants.",
+  "current": "Agricultural intensification and shifts in precipitation regimes due to global climate change are expected to increase nutrient concentrations in aquatic ecosystems. However, the direct effects of nutrients widely present in wastewaters, such as nitrate, are poorly studied. Here, we use multiple indicators of fish health to experimentally test the effects of three ecologically relevant nitrate concentrations ("
+ },
+ {
+  "qid": "Q66795051",
+  "field": "dc:title",
+  "category": "editorial-candidate",
+  "old": "外来物种入侵的预警与立法管理",
+  "current": "On the Strategy of Prevention and Legislative Management for Invasion of Alien Species"
+ },
+ {
+  "qid": "Q66811161",
+  "field": "dc:title",
+  "category": "editorial-candidate",
+  "old": "海岸带生物入侵的生态后果及管理对策建议",
+  "current": "Ecological Consequences and Management of Biological Invasions in Chinese Coastal Zone"
+ }
+]
