@@ -9,74 +9,102 @@
  */
 
 import { parseArgs } from "@std/cli/parse-args";
+import {
+  type Config,
+  fillUrl,
+  loadConfig,
+  type ProjectConfig,
+  selectProject,
+} from "@enkore/core";
 
-// ##### Entries (issue #25) ###########################################################
+// ##### Settings come from the config file (roadmap f2) ###############################
+//
+// The defaults live in config/enkore.yaml (schema and loader: packages/core/config).
+// `--config <file> [--project <name>]` swaps in another setup; the exports below keep
+// their shape, so the pipeline modules did not change.
+
+/** The config shipped with the repository. */
+export const DEFAULT_CONFIG_PATH = new URL("../config/enkore.yaml", import.meta.url);
+
+/** The abstract services' settings plus a function that builds the request URL. */
+export interface AbstractSource {
+  name: string;
+  wikidataProperty: { id: string; label: string };
+  url: (id: string) => string;
+  /** Path of the abstract in the JSON the service returns. */
+  path: string;
+  format: "json";
+}
+
+function fromProject(project: ProjectConfig) {
+  const url = (name: string) => project.endpoints[name].url;
+  const entries = project.sources.entries;
+  return {
+    settings: {
+      entries: {
+        endpoint: url(entries.endpoint),
+        query: entries.query,
+        minShare: entries.minShare,
+        file: entries.file,
+      },
+      paths: { ...project.outputs },
+      processing: {
+        initialOffset: project.processing.initialOffset,
+        processingDelay: project.processing.delay,
+        batchSize: project.processing.batchSize,
+      },
+      /** Seconds-resolution cron expression. Off when empty. */
+      schedule: project.schedules.find((s) => s.enabled)?.cron ?? "",
+    },
+    abstractSources: project.sources.abstracts.map((a): AbstractSource => ({
+      name: a.name,
+      wikidataProperty: { ...a.property },
+      url: (id) => fillUrl(url(a.endpoint), id),
+      path: a.path,
+      format: "json",
+    })),
+    crossrefWork: (doi: string) => fillUrl(url(project.sources.licence), doi),
+  };
+}
+
+const initial = fromProject(
+  selectProject(await loadConfig(DEFAULT_CONFIG_PATH.pathname)).project,
+);
+
+/** The query that lists the works to process, as the default config has it. */
+export const SPARQL_QUERY = initial.settings.entries.query;
 
 /**
- * The query that lists the works to process. Edit and test it at https://qlever.dev/wikidata
+ * Settings of the active project. Command-line flags override some of them in
+ * {@linkcode parseOptions}; {@linkcode applyConfig} replaces them from a config file.
+ */
+export const settings = initial.settings;
+
+/** The abstract services, tried in order (see `findAbstract` in src/sources/abstracts.ts). */
+export const abstractSources: AbstractSource[] = initial.abstractSources;
+
+let crossrefWork = initial.crossrefWork;
+
+/** Crossref works API, used for licence and publisher. */
+export const crossrefWorkUrl = (doi: string): string => crossrefWork(doi);
+
+/**
+ * Switches the running pipeline to a project of a config.
  *
- * It runs on QLever (the new Wikidata query service, WDQS v2), which holds the whole graph.
- * The old Blazegraph endpoints are split into a main and a scholarly graph, and neither sees
- * both the works and the topic and licence classes. QLever needs the prefixes spelled out.
- * Only ?item is used downstream.
+ * @param config a validated config
+ * @param project the project name; the config's default when omitted
  */
-export const SPARQL_QUERY = `PREFIX wd: <http://www.wikidata.org/entity/>
-PREFIX wdt: <http://www.wikidata.org/prop/direct/>
-SELECT DISTINCT ?item
-WHERE {
-  ?item wdt:P6104 wd:Q56241615;
-        wdt:P356 ?doi ;
-        wdt:P921 ?topic .
-
-  {?topic wdt:P31 wd:Q41719 .}
-  UNION
-  {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
-  UNION
-  {?item wdt:P275 ?license .
-  ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
-}`;
-
-// ##### Settings ######################################################################
-
-/**
- * Defaults for everything that is a setting rather than logic. Command-line flags
- * override some of them in {@linkcode parseOptions}.
- */
-export const settings = {
-  entries: {
-    /** QLever, the new Wikidata query service. */
-    endpoint: "https://qlever.dev/api/wikidata",
-    query: SPARQL_QUERY,
-    /** A pull with fewer unique items than this share of the previous list stops the run. */
-    minShare: 0.8,
-    /** Entries are saved here when pulled, unless -f gives another file. */
-    file: "./corpus/entries_log2.json",
-  },
-
-  paths: {
-    /** One XML record per Wikidata item. */
-    processed: "./corpus/processed/",
-    /** A file with this content marks a deleted record. Empty (zero bytes) when the file is missing. */
-    deletedTemplate: "./corpus/Template_emptied_XML.txt",
-    /** The de-duplicated list, written after a pull. */
-    reducedEntries: "./corpus/reduced_entries.json",
-    logs: "./logs/",
-    /** Copied here after a run when the folder exists (Toolforge). */
-    publicReport: "/data/project/enkore/public_html/report.html",
-  },
-
-  processing: {
-    /** Index of the first item to process. */
-    initialOffset: 0,
-    /** Rest between batches, in milliseconds. */
-    processingDelay: 1000,
-    /** Items fetched together. */
-    batchSize: 1,
-  },
-
-  /** Seconds-resolution cron expression, e.g. "0 56 6 * * 1" for Mondays 06:56. Off when empty. */
-  schedule: "",
-};
+export function applyConfig(config: Config, project?: string): string {
+  const { name, project: p } = selectProject(config, project);
+  const next = fromProject(p);
+  Object.assign(settings.entries, next.settings.entries);
+  Object.assign(settings.paths, next.settings.paths);
+  Object.assign(settings.processing, next.settings.processing);
+  settings.schedule = next.settings.schedule;
+  abstractSources.splice(0, abstractSources.length, ...next.abstractSources);
+  crossrefWork = next.crossrefWork;
+  return name;
+}
 
 /**
  * The URL that asks a SPARQL endpoint for a query's result as JSON.
@@ -91,51 +119,21 @@ export function sparqlUrl(
   return `${endpoint}?format=json&query=${encodeURIComponent(query)}`;
 }
 
-// ##### Metadata services (issue #26) #################################################
-
-/** A service that can return an abstract for an item that has the given Wikidata property. */
-export interface AbstractSource {
-  name: string;
-  wikidataProperty: { id: string; label: string };
-  url: (id: string) => string;
-  /** Path of the abstract in the JSON the service returns. */
-  path: string;
-  format: "json";
-}
-
 /**
- * The abstract services, tried in order (see `findAbstract` in src/sources/abstracts.ts):
- * Crossref by DOI, PubMed Central by PMCID, PubMed by PMID.
+ * Applies `--config` / `--project` from the arguments (if any) to {@linkcode settings}.
+ * Call before {@linkcode parseOptions}, which takes its defaults from the settings.
+ *
+ * @throws {ConfigError} when the file is missing or invalid
  */
-export const abstractSources: AbstractSource[] = [
-  {
-    name: "crossref",
-    wikidataProperty: { id: "P356", label: "DOI" },
-    url: (id) => `https://api.crossref.org/v1/works/${id}`,
-    path: "message.abstract",
-    format: "json",
-  },
-  {
-    name: "pmc", // PubMed Central
-    wikidataProperty: { id: "P932", label: "PMCID" },
-    url: (id) =>
-      `https://www.ebi.ac.uk/europepmc/webservices/rest/article/PMC/PMC${id}?resultType=core&format=json`,
-    path: "result.abstractText",
-    format: "json",
-  },
-  {
-    name: "pubmed",
-    wikidataProperty: { id: "P698", label: "PMID" },
-    url: (id) =>
-      `https://www.ebi.ac.uk/europepmc/webservices/rest/article/MED/${id}?resultType=core&format=json`,
-    path: "result.abstractText",
-    format: "json",
-  },
-];
-
-/** Crossref works API, used for licence and publisher. */
-export const crossrefWorkUrl = (doi: string): string =>
-  `https://api.crossref.org/works/${encodeURIComponent(doi)}`;
+export async function applyConfigFromArgs(args: string[]): Promise<void> {
+  const { config, project } = parseArgs(args, {
+    string: ["config", "project"],
+    alias: { config: "c" },
+  });
+  if (config == null && project == null) return;
+  const file = config ?? DEFAULT_CONFIG_PATH.pathname;
+  applyConfig(await loadConfig(file), project);
+}
 
 // ##### Command line ##################################################################
 
@@ -159,6 +157,10 @@ export interface RunOptions {
   prune: boolean;
   /** Cron expression; run on that schedule instead of once. */
   cron: string;
+  /** Config file (.yaml, .yml, .json or .toml) to use instead of config/enkore.yaml. */
+  config: string | null;
+  /** Project setup within the config file; the file's default when null. */
+  project: string | null;
 }
 
 /**
@@ -169,7 +171,7 @@ export interface RunOptions {
  */
 export function parseOptions(args: string[]): RunOptions {
   const parsed = parseArgs(args, {
-    string: ["items", "file", "url", "cron"],
+    string: ["items", "file", "url", "cron", "config", "project"],
     boolean: ["pull", "prune"],
     negatable: ["pull", "prune"],
     alias: {
@@ -180,6 +182,7 @@ export function parseOptions(args: string[]): RunOptions {
       offset: "o",
       size: "s",
       delay: "d",
+      config: "c",
     },
     default: {
       pull: true,
@@ -188,6 +191,8 @@ export function parseOptions(args: string[]): RunOptions {
       items: null,
       file: null,
       cron: settings.schedule,
+      config: null,
+      project: null,
       offset: settings.processing.initialOffset,
       size: settings.processing.batchSize,
       delay: settings.processing.processingDelay,
@@ -206,5 +211,7 @@ export function parseOptions(args: string[]): RunOptions {
     delay: Number(parsed.delay),
     prune: Boolean(parsed.prune),
     cron: String(parsed.cron ?? ""),
+    config: parsed.config ?? null,
+    project: parsed.project ?? null,
   };
 }

@@ -1,0 +1,89 @@
+# Default config for the enKORE corpus processor (documented format: YAML; JSON and TOML also work).
+# One file can hold several project setups side by side under "projects"; pick one with --project.
+version: 1
+default: enkore
+
+projects:
+  enkore:
+    # Services the pipeline talks to. kind: sparql | rest | oai-pmh.
+    # For rest endpoints, {id} is replaced by the item's id ({id:encoded} URL-encodes it).
+    endpoints:
+      qlever:
+        kind: sparql
+        url: https://qlever.dev/api/wikidata
+      crossref-abstract:
+        kind: rest
+        url: https://api.crossref.org/v1/works/{id}
+      europepmc-pmc:
+        kind: rest
+        url: https://www.ebi.ac.uk/europepmc/webservices/rest/article/PMC/PMC{id}?resultType=core&format=json
+      europepmc-pubmed:
+        kind: rest
+        url: https://www.ebi.ac.uk/europepmc/webservices/rest/article/MED/{id}?resultType=core&format=json
+      crossref-work:
+        kind: rest
+        url: https://api.crossref.org/works/{id:encoded}
+
+    sources:
+      entries:
+        endpoint: qlever
+        # Edit and test it at https://qlever.dev/wikidata. Only ?item is used downstream.
+        query: |-
+          PREFIX wd: <http://www.wikidata.org/entity/>
+          PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+          SELECT DISTINCT ?item
+          WHERE {
+            ?item wdt:P6104 wd:Q56241615;
+                  wdt:P356 ?doi ;
+                  wdt:P921 ?topic .
+
+            {?topic wdt:P31 wd:Q41719 .}
+            UNION
+            {VALUES ?topic { wd:Q109467185 wd:Q112148709 wd:Q111525751 wd:Q113019190} }
+            UNION
+            {?item wdt:P275 ?license .
+            ?license wdt:P31*/wdt:P279* wd:Q30939938 .}
+          }
+        # A pull with fewer unique items than this share of the previous list stops the run.
+        minShare: 0.8
+        file: ./corpus/entries_log2.json
+      # Abstract services, tried in order.
+      abstracts:
+        - {
+            name: crossref,
+            endpoint: crossref-abstract,
+            property: { id: P356, label: DOI },
+            path: message.abstract,
+          }
+        - {
+            name: pmc,
+            endpoint: europepmc-pmc,
+            property: { id: P932, label: PMCID },
+            path: result.abstractText,
+          }
+        - {
+            name: pubmed,
+            endpoint: europepmc-pubmed,
+            property: { id: P698, label: PMID },
+            path: result.abstractText,
+          }
+      # Licence and publisher lookups.
+      licence: crossref-work
+
+    outputs:
+      processed: ./corpus/processed/
+      # A file with this content marks a deleted record; zero bytes when the file is missing.
+      deletedTemplate: ./corpus/Template_emptied_XML.txt
+      reducedEntries: ./corpus/reduced_entries.json
+      logs: ./logs/
+      # Copied here after a run when the folder exists (Toolforge).
+      publicReport: /data/project/enkore/public_html/report.html
+
+    processing:
+      initialOffset: 0
+      delay: 1000 # ms between batches
+      batchSize: 1
+
+    # Seconds-resolution cron. The first enabled schedule is used unless --cron is given.
+    schedules:
+      - { name: weekly, cron: "0 56 6 * * 1", enabled: false }
