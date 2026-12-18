@@ -164,7 +164,13 @@ export function cleanText(
 
   if (field === "dc:description") {
     // Crossref JATS abstracts often start with an "Abstract" heading.
-    text = text.replace(/^(?:abstract|summary)\s*[.:]?\s+(?=\p{Lu})/iu, "");
+    // Also when the heading is glued to the text ("AbstractBiological ..."), which is what
+    // stripping a <title> followed by a <p> used to leave. No "i" flag: it would make \p{Lu}
+    // match lower case and turn "Abstracts" into "s".
+    text = text.replace(
+      /^(?:[Aa]bstract|ABSTRACT|[Ss]ummary|SUMMARY)(?:\s*[.:]\s*|\s+|(?=\p{Lu}))(?=\p{Lu})/u,
+      "",
+    );
   }
 
   const issues = [

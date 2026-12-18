@@ -85,6 +85,12 @@ test("removes a leading Abstract heading only from descriptions", () => {
   assert.equal(clean("Abstract Management matters", "dc:description"), "Management matters");
   assert.equal(clean("Abstract. Management matters", "dc:title"), "Abstract. Management matters");
   assert.equal(clean("Abstracts of papers", "dc:description"), "Abstracts of papers");
+  // glued heading (issue #104)
+  assert.equal(clean("AbstractBiological invasions are rising", "dc:description"), "Biological invasions are rising");
+  assert.equal(clean("AbstractBACKGROUNDThe earwig", "dc:description"), "BACKGROUNDThe earwig");
+  assert.equal(clean("Abstract\nManagement matters", "dc:description"), "Management matters");
+  assert.equal(clean("Abstractly speaking", "dc:description"), "Abstractly speaking");
+  assert.equal(clean("AbstractBiological", "dc:title"), "AbstractBiological");
 });
 
 test("flags mojibake but does not guess a fix", () => {
