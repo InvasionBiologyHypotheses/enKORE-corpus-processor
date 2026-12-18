@@ -56,3 +56,13 @@ Anything that can't be fixed reliably (likely mojibake, unknown entities or mark
 Zero-byte files in `corpus/processed/` are deletion markers for the OAI-PMH server. Validation skips them and they are not flagged.
 
 Tests: `deno task test`. Schema check with xmllint: `scripts/xsd-validate.sh [files or directories]` (uses the local copies in `schemas/`).
+
+## Configuration
+
+Settings (sources, outputs, endpoints, schedules, processing) live in [`config/enkore.yaml`](config/enkore.yaml), validated by `@enkore/core` (`packages/core/config`). The file can hold several project setups under `projects:`. YAML is the documented format; `.json` and `.toml` files with the same structure work too.
+
+```
+deno task process --config my-setup.yaml --project other
+```
+
+Without `--config` the shipped default is used, which reproduces the previous built-in settings. Invalid files fail with every problem listed together with its path, e.g. `projects.enkore.sources.entries.minShare: expected a number between 0 and 1, got 5`.

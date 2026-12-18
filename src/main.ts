@@ -9,7 +9,7 @@
 
 import { load } from "@std/dotenv";
 
-import { parseOptions } from "./config.ts";
+import { applyConfigFromArgs, parseOptions } from "./config.ts";
 import { runPipeline } from "./controller.ts";
 import { getLogger, setupLogging } from "./logger.ts";
 import { runScheduled } from "./scheduler.ts";
@@ -32,8 +32,9 @@ async function main(): Promise<void> {
   });
   initWikidataSource(userAgent);
 
-  const options = parseOptions(Deno.args);
   try {
+    await applyConfigFromArgs(Deno.args);
+    const options = parseOptions(Deno.args);
     await runScheduled(async () => {
       await runPipeline(options);
     }, options.cron);
