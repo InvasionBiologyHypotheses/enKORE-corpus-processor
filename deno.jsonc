@@ -3,6 +3,11 @@
   // ##### Note: "import_map.json" will provide additional modules for (deno) and (citation.js)
 
   "importMap": "import_map.json",
+
+  // ##### Note: lint skips the legacy cron scripts (dead code, kept for reference) and generated output
+  "lint": {
+    "exclude": ["cron_gitpull_deno.js", "cron_gitpull_node.js", "corpus/", "logs/"]
+  },
   
   // ##### Note: Deno 2. Runs use explicit permissions instead of -A and the unstable flag (issue #87):
   // ##### read/write for corpus/ and logs/ (and report.html on Toolforge), net for Wikidata and
@@ -12,6 +17,7 @@
     // ##### Note: tests for the modules (issues #23, #88); "check" type-checks the code
     "test": "deno test --allow-read --allow-write --allow-env tests/",
     "check": "deno check src/main.ts tests/",
+    "lint": "deno lint",
     "validate-xsd": "scripts/xsd-validate.sh corpus/processed",
 
     // #####
