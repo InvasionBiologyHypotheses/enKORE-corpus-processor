@@ -75,8 +75,8 @@ Checked three ways on 2026-12-18:
   WDQS main showed their old datestamps (its update marker said 14:53:36Z, about two hours behind).
   The scholarly endpoint's marker said 16:53:33Z.
 - For 34 corpus items (the 15 most recently modified and every 700th after that), `dateModified` from
-  QLever equalled the latest revision timestamp from the MediaWiki API for 33. The 34th is a title
-  mismatch in my test harness, not a data mismatch; I did not chase it.
+  QLever equalled the latest revision timestamp from the MediaWiki API for 33. For the 34th the API
+  returned no revision in my harness, so it was not compared (no mismatch was seen; cause not chased).
 
 WDQS lag varies, and it returned a 502 on one of my probes, so treat its numbers as a snapshot.
 
