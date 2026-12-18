@@ -17,7 +17,7 @@ jobs:
       - name: Type check
         run: deno task check
       - name: Unit and regression tests
-        run: deno test --allow-read --allow-write --allow-env tests/
+        run: deno task test
       - name: Install xmllint
         run: sudo apt-get update && sudo apt-get install -y libxml2-utils
       - name: Schema check of the hand-fixed fixtures
