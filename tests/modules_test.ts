@@ -52,6 +52,18 @@ Deno.test("abstracts are only given for openly licensed works", () => {
   assertEquals(buildMetadata({ wikidataItem: item, crossrefItem: CC, abstract: null }).description, "");
 });
 
+Deno.test("rights state any licence URL, but only Creative Commons gives the abstract (issue #105)", () => {
+  const item: WikidataItem = { id: "Q1" };
+  const tdm = { license: [{ URL: "https://www.elsevier.com/tdm/userlicense/1.0/" }] };
+  const meta = buildMetadata({ wikidataItem: item, crossrefItem: tdm, abstract: "text" });
+  assertEquals(meta.rights, "https://www.elsevier.com/tdm/userlicense/1.0/");
+  assertEquals(meta.openAccess, false);
+  assertEquals(meta.description, "");
+  assertEquals(buildMetadata({ wikidataItem: item, crossrefItem: { license: [{}] } }).rights, "");
+  assertEquals(buildMetadata({ wikidataItem: item, crossrefItem: { license: [{ URL: "not a url" }] } }).rights, "");
+  assertEquals(buildMetadata({ wikidataItem: item, crossrefItem: null }).rights, "");
+});
+
 Deno.test("an empty licence list does not throw", () => {
   const meta = buildMetadata({ wikidataItem: { id: "Q1" }, crossrefItem: { license: [] } });
   assertEquals(meta.rights, "");

@@ -135,3 +135,11 @@ test("editorial overrides are the ones the fixtures show", () => {
     );
   }
 });
+
+test("2023 exports of non-CC records carry the publisher licence as dc:rights (#105)", () => {
+  const rights = Object.values(manifest).flat()
+    .flatMap((qid) => parseFields(read(`${qid}.old.xml`)).filter((f) => f.name === "dc:rights"))
+    .map((f) => f.value);
+  assert.ok(rights.length > 0);
+  assert.ok(rights.every((r) => /^https?:\/\//.test(r)));
+});
