@@ -6,6 +6,7 @@ const root = new URL("../", import.meta.url);
 const sources: string[] = [];
 async function collect(dir: string) {
   for await (const e of Deno.readDir(new URL(dir, root))) {
+    if (e.isDirectory && ["node_modules", "build", ".svelte-kit"].includes(e.name)) continue; // the UI app and its output
     if (e.isDirectory) await collect(`${dir}${e.name}/`);
     else if (e.name.endsWith(".ts")) sources.push(`${dir}${e.name}`);
   }

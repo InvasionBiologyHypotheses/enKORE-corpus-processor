@@ -2,7 +2,8 @@
  * @module
  * @enkore/ui: Static PWA front end (read-only first), served by the server.
  *
- * Skeleton only. Nothing is implemented here yet; see the design in issue #89.
+ * The app is in `app/` (SvelteKit, adapter-static): `cd packages/ui/app && npm ci && npm run build`
+ * writes `app/build/`. It reads the management API (docs/management-api.md); see issue #89.
  */
 
 /** Package name, used by the workspace smoke test. */

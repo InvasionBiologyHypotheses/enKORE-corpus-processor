@@ -4,3 +4,6 @@ logs/*
 !logs/flags.json
 node_modules
 corpus/snapshot.sqlite*
+packages/ui/app/node_modules/
+packages/ui/app/build/
+packages/ui/app/.svelte-kit/
