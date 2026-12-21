@@ -17,3 +17,9 @@ files, default `outputs.processed`), `--base-url`, `--admin-email` (or `ADMIN_EM
 - One format, `oai_dc`. Sets are not supported (`noSetHierarchy`).
 - Layers: `@enkore/oai` is the protocol (pure, over an `OaiRepository`), `@enkore/server` adapts the snapshot and
   serves HTTP.
+
+## Management API and UI
+
+`deno task serve --ui packages/ui/app/build` also serves the read-only UI (build it with `npm ci && npm run build` in
+`packages/ui/app`) and the JSON API under `/api` (contract: `management-api.md`). A request with a `verb` parameter
+is always OAI-PMH, so the same address works as the OAI base URL.
