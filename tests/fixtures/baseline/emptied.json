@@ -1,0 +1,4533 @@
+{
+"checkedAt": "2026-12-19",
+"source": "qlever.dev/api/wikidata",
+"records": [
+{
+"qid": "Q100423247",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q100542418",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q100732795",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q100945393",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q101403888",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q103822673",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q104468310",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q104477011",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q104613046",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q104613420",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q104743013",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q104743125",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q106301935",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106584576",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106584636",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106584733",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106584876",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106584971",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106585149",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106585229",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q106585692",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110757747",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110757824",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q110759142",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q110759235",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110759269",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110809144",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110809146",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q110862091",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111137531",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111151615",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111153573",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111153870",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111154283",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111154353",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111320166",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111323122",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111323236",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q111325751",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q111845283",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q112494508",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q112503767",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q112767056",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q113095708",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q113237942",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q113695128",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q113696046",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q113696791",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q21089857",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q21093292",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q21131363",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q21131367",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q21559410",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q21559517",
+"inProject": false,
+"dois": 7,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q21559521",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q21562179",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q26775888",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q26864291",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27022445",
+"inProject": true,
+"dois": 2,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q27230016",
+"inProject": false,
+"dois": 11,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27230023",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27230072",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27230093",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27230103",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27304352",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27310757",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27313299",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27314798",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27315046",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27315996",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27316537",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27317304",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27317456",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27320169",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27321307",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27322808",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27323989",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q27333248",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27343152",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27678372",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q27972930",
+"inProject": false,
+"dois": 22,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q27974567",
+"inProject": false,
+"dois": 14,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28471832",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28472120",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28474820",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28477326",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28481657",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28482168",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28484183",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28485254",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28486004",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28487980",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28535338",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28539286",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28539983",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28540254",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28541251",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28544106",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28546428",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28547931",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28552446",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28553942",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28595820",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28680700",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28709988",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28727276",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28740857",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28741799",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28742887",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q28744146",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q28817019",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q28831426",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q30000297",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q30043024",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q30043132",
+"inProject": false,
+"dois": 15,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q30372980",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q30408581",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q30468280",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q30484719",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q30658099",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q30798462",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q30833376",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q30834974",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q30845059",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q30928036",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q31120454",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q31134521",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q31149815",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q31172548",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q31944929",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33293155",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33345242",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33379077",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33386007",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33393509",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33402457",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33406249",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33492284",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33495169",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33506608",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33523523",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33527403",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33541011",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33583717",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33585337",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33623808",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33638267",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33703255",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33749981",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33802815",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33817234",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33817443",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33840763",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33847343",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33847763",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33851271",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33851492",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33884117",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33903375",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q33914866",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33916615",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33921248",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q33955320",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q33988947",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34017680",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34031715",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34036214",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34038799",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34042648",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34109788",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34110849",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34131008",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34131196",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34133047",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34158642",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34168290",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34168838",
+"inProject": false,
+"dois": 8,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34218005",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34235616",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34285917",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34311559",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34374081",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34387922",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34428419",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34428497",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34450388",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34464648",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34490092",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34490444",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34510837",
+"inProject": true,
+"dois": 2,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34525693",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34539797",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34542621",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34552255",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34602992",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34606720",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34720671",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34760706",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34827195",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34847119",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34902760",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q34945368",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34973780",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q34984670",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q34996792",
+"inProject": true,
+"dois": 2,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35018882",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35018967",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35025275",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35034171",
+"inProject": false,
+"dois": 10,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35036077",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35068049",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35082650",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35084987",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35096801",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35118006",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35152152",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35154889",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35169242",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35169266",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35217194",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35265097",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35445595",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35533099",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35536710",
+"inProject": false,
+"dois": 7,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35553070",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35553554",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35606847",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35637165",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35671620",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35694036",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35716387",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35725493",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35738895",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35750799",
+"inProject": true,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35769169",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35789251",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35830577",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35830689",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35832291",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35833224",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35837709",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35840717",
+"inProject": false,
+"dois": 11,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35857822",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q35890262",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35890471",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35903434",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35940289",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q35942675",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q35958060",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36014601",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36077614",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36092431",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36117049",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36144855",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36170822",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36201007",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36201016",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36204032",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36218370",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36227228",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36236399",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36238637",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36248759",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36258858",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36267517",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36298467",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36320100",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q36364244",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36384456",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36390923",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36441468",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36518609",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36805595",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-09"
+},
+{
+"qid": "Q36853127",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q36874387",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36900517",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36913783",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q36980928",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q37007980",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37119117",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q37119160",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37124750",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37127392",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37208395",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37233262",
+"inProject": false,
+"dois": 8,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37263430",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37308710",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37313053",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37380367",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37383270",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q37466743",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37467093",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37480190",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37489226",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37548703",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q37556643",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37568763",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q37681172",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q37859397",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37925096",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q37993043",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38113617",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38114270",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38114272",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38253056",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q38318777",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38321747",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38531765",
+"inProject": false,
+"dois": 7,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38553440",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q38650817",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38679742",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38692544",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q38741961",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q38838634",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q38947132",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q39007424",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q39062930",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q39296212",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q39452128",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q39515040",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q39649203",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-09"
+},
+{
+"qid": "Q40102134",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q40109690",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q40207119",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q40250762",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q40365113",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q40535076",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q40721092",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q41088807",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q41488645",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q41508242",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q42216375",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q42317097",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q42423593",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q42431262",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q42432566",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q42544658",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q42789542",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q43224673",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q43982345",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q44590119",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q45798529",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q45908947",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-09"
+},
+{
+"qid": "Q45911722",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q45972558",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q45972724",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q46126337",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q46242950",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q46301638",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q46714480",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q46758158",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q46780912",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q46990904",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q47563885",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q47597104",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-09"
+},
+{
+"qid": "Q48013061",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q49425859",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q49613087",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q49679938",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q49787136",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q49803837",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q50000354",
+"inProject": true,
+"dois": 2,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q50055407",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q51148087",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q51171326",
+"inProject": true,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q51296190",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q51733874",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q52603623",
+"inProject": true,
+"dois": 1,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q52716913",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q52727587",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q52983619",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q53220585",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q54802859",
+"inProject": true,
+"dois": 4,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q55014642",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q55236860",
+"inProject": false,
+"dois": 14,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q55266647",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q55267857",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q55279252",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q55386096",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q55452678",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q56329666",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56331706",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56333521",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56336228",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56345699",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56355652",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56380435",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56395489",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56425491",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56428573",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56432849",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56433266",
+"inProject": true,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56437030",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56440532",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56441218",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56448584",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56449558",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56480950",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56480960",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56517460",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q56557217",
+"inProject": true,
+"dois": 11,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56669703",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q56765354",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-09"
+},
+{
+"qid": "Q56785459",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56837318",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q56892101",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56894490",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q56937299",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q57746331",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q57805338",
+"inProject": false,
+"dois": 6,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q57815626",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q58072135",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q58098461",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q58447207",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q58571980",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q58698200",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q58765727",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q58914577",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q59134735",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q59252837",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q59334797",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q59400613",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60046534",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60049324",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q60255616",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60310868",
+"inProject": false,
+"dois": 8,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q60329112",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60465238",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60487900",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60557322",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60916367",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q60917968",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q60922337",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q60932295",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q61448706",
+"inProject": false,
+"dois": 7,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q61800204",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q63388840",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q63938015",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q64087598",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q64099639",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q64227259",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q64228957",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q64229013",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q64246076",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q64936894",
+"inProject": false,
+"dois": 10,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q64943704",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q64973783",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q70202802",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q72951371",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q73113541",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q74346594",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q79649220",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q80387030",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q83059741",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q84456469",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q89575000",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q89678923",
+"inProject": true,
+"dois": 0,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q89896679",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q90176601",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90229137",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90562753",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90621838",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q90621857",
+"inProject": false,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q90621878",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q90694063",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90716689",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90719748",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q90736304",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q91252427",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q91517817",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q92016597",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92027586",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q92095524",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92115040",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92132535",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92282026",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q92489882",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q92562046",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q92563128",
+"inProject": false,
+"dois": 5,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92606133",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92618758",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q92643353",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q92650413",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92697532",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q92874881",
+"inProject": false,
+"dois": 3,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92943512",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q92983767",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q93005202",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q93012608",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q93122728",
+"inProject": false,
+"dois": 4,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q93207022",
+"inProject": true,
+"dois": 2,
+"hasTopic": true,
+"inQuery": true,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q94095386",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q94512380",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q94545349",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q95825807",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q95941795",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q96430226",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2024-02"
+},
+{
+"qid": "Q96437354",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q96641532",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q97415616",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q97432298",
+"inProject": false,
+"dois": 2,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-12"
+},
+{
+"qid": "Q98193567",
+"inProject": false,
+"dois": 1,
+"hasTopic": true,
+"inQuery": false,
+"inSep2023List": true,
+"firstEmptySnapshot": "2023-03"
+},
+{
+"qid": "Q98390216",
+"inProject": true,
+"dois": 1,
+"hasTopic": false,
+"inQuery": false,
+"inSep2023List": false,
+"firstEmptySnapshot": "2023-03"
+}
+]
+}

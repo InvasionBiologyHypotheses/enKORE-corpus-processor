@@ -20,7 +20,13 @@ deno run --allow-read --allow-write --allow-env --allow-run=git,tar scripts/base
 - **Markup**: 115 values are identical in both but would still be changed by the cleaner (escaped `<i>`, `<sub>`, entities, double spaces), mostly titles (94). 1,076 old descriptions carry JATS or HTML tags that the current pipeline strips (`restored-or-cleaned`); that is an intended pipeline change, not a loss.
 - **Other**: 1,002 values. The largest groups: descriptions that now start with a glued `Abstract` (`AbstractBiological ...`, 301 here, 576 in the whole current corpus; the cleaner only strips the heading when whitespace follows it), trailing dots added to or removed from titles and creators (upstream Wikidata edits), publisher or subject case changes, and `dc:rights` changes.
 - **Pipeline changes, not errors**: a `scholia` identifier added in about 7,100 records, extra `dc:subject` values, `dc:rights` dropped in 2,805 records and `dc:description` in 916. Both are intended: since 9 Feb 2023 (d07051a9) `dc:rights` and the abstract are only written for Creative Commons licenses, and none of the 2,805 had a CC license in the 2023 export (they were publisher TDM licenses such as Elsevier, Springer and Wiley). The glued `Abstract` heading is fixed in the cleaner (#104).
-- **Emptied since the baseline**: 503 records that had content in 2023 are zero-byte tombstones now (500 journal articles). None of them is in any `corpus/entries*.json`, so they left the entry set, and the cause was not checked (it is not the article type). Five were empty in 2023 as well.
+- **Emptied since the baseline** (#103): 503 records that had content in 2023 are zero-byte tombstones now (500 journal articles). Five were empty in 2023 as well. Not a pipeline fault: a run that pulls the entry list blanks every record whose item is not in it, and these items stopped matching the entry query because of edits on Wikidata. Checked against QLever on 2026-12-19 (`scripts/emptied-report.ts`, facts in `tests/fixtures/baseline/emptied.json`, classification in `src/quality/emptied.ts`):
+  - 371 left WikiProject Invasion Biology (P6104). Tombstone is right.
+  - 10 lost their DOI. Tombstone is right.
+  - 99 are still in the project but have no topic (P921) any more. Worth a look on Wikidata; if the topic was removed by mistake, adding it brings the record back.
+  - 4 have a DOI and a topic, but none the query accepts and no Creative Commons licence.
+  - 19 match the query again. The next real run writes them back, nothing to change in the code.
+  - 170 were already blank in March 2023, before the Sep 2023 entry list. The other 333 were in `corpus/reduced_entries.json` (Sep 2023), so the claim that none was in any entries file was wrong: they were emptied by the Dec 2023 and Jan/Feb 2024 runs, whose live pulls (not committed) no longer returned them.
 
 ## Numbers (generated)
 
