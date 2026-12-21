@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D2050738</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111147550</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111147550</dc:identifier>
-  <dc:identifier>doi:10.3390/D2050738</dc:identifier>
   <dc:title>From Points to Forecasts: Predicting Invasive Species Habitat Suitability in the Near Term</dc:title>
   <dc:creator>Holcombe, Tracy R.</dc:creator>
   <dc:creator>Stohlgren, Thomas J.</dc:creator>
@@ -10,9 +10,10 @@
   <dc:type>journal article</dc:type>
   <dc:date>2010-05-12</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>habitat suitability</dc:subject>
   <dc:subject>biological invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>We used near-term climate scenarios for the continental United States, to model 12 invasive plants species. We created three potential habitat suitability models for each species using maximum entropy modeling: (1) current; (2) 2020; and (3) 2035. Area under the curve values for the models ranged from 0.92 to 0.70, with 10 of the 12 being above 0.83 suggesting strong and predictable species-environment matching. Change in area between the current potential habitat and 2035 ranged from a potential habitat loss of about 217,000 km2, to a potential habitat gain of about 133,000 km2.</dc:description>
 </oai_dc:dc>

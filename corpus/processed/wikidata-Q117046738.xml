@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/LAND11112026</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117046738</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117046738</dc:identifier>
-  <dc:identifier>doi:10.3390/LAND11112026</dc:identifier>
   <dc:title>The Importance of Very-High-Resolution Imagery to Map Invasive Plant Species: Evidence from Galapagos</dc:title>
   <dc:creator>Carrión-Klier, Carolina</dc:creator>
   <dc:creator>Moity, Nicolas</dc:creator>
@@ -11,6 +11,7 @@
   <dc:creator>Jäger, Heinke</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-11-12</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>invasive plant</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

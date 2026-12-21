@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SU9020174</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56342008</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56342008</dc:identifier>
-  <dc:identifier>doi:10.3390/SU9020174</dc:identifier>
   <dc:title>Mapping and Monitoring the Akagera Wetland in Rwanda</dc:title>
   <dc:creator>Ndayisaba, Felix</dc:creator>
   <dc:creator>Nahayo, Lamek</dc:creator>
@@ -17,4 +17,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Rwanda</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Wetland maps are a prerequisite for wetland development planning, protection, and restoration. The present study aimed at mapping and monitoring Rwanda’s Akagera Complex Wetland by means of remote sensing and geographic information systems (GIS). Landsat data, spanning from 1987 to 2015, were acquired from different sensor instruments, considering a 5-year interval during the dry season and the shuttle radar topographic mission (SRTM) digital elevation model (30-m resolution) was used to delineate the wetland. The mapping and delineation results showed that the wetland narrowly extends along the Rwanda-Tanzania border from north to south, following the course of Akagera River and the total area can be estimated at 100,229.76 ha. After waterbodies that occupy 30% of the wetland’s surface area, hippo grass and Cyperus papyrus are also predominant, representing 29.8% and 29%, respectively. Floodplain and swamp forest have also been inventoried in smaller proportions. While the wetland extent has apparently remained stable, the inhabiting waterbodies have been subject to enormous instability due to invasive species. Lakes, such as Mihindi, Ihema, Hago and Kivumba have been shrinking in extent, while Lake Rwanyakizinga has experienced a certain degree of expansion. This study represents a consistent decision support tool for Akagera wetland management in Rwanda.</dc:description>
 </oai_dc:dc>

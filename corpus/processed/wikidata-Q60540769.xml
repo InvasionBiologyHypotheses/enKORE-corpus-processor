@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8070228</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60540769</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60540769</dc:identifier>
-  <dc:identifier>doi:10.3390/F8070228</dc:identifier>
   <dc:title>Dispersal and Propagule Pressure of Botryosphaeriaceae Species in a Declining Oak Stand is Affected by Insect Vectors</dc:title>
   <dc:creator>Panzavolta, Tiziana</dc:creator>
   <dc:creator>Panichi, Andrea</dc:creator>
@@ -20,5 +20,7 @@
   <dc:subject>Botryosphaeriaceae</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:subject>biological dispersal</dc:subject>
+  <dc:subject>plant dispersal</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Many biotic and abiotic factors contribute to the onset of oak decline. Among biotic agents, a variety of fungi and insects cause extensive disease and insect outbreaks in oak forests. To date, research on fungus-insect interactions in Mediterranean forest ecosystems is still scarce and fragmentary. In this study, we investigated the assemblage of endophytic mycobiota and insect pests occurring in a declining oak stand, with the aim to explore if, and to what extent, the insect species were active vectors of fungal propagules. It emerged that some known latent pathogens of the Botryosphaeriaceae family, namely Botryosphaeria dothidea, Diplodia corticola, Diplodia seriata, Dothiorella sarmentorum, and Neofusicoccum parvum were isolated at high frequency from physiologically-impaired trees. In addition, propagules of these fungi were isolated from five insects, two of which (Cerambyx welensii and Coraebus fasciatus) are main oak pests. The life-history strategies of these fungi and those of wood-boring beetles were strikingly interconnected: both the fungi and beetles exploit drought-stressed trees and both occur at high frequency during hot, dry periods. This synchronicity increased their chance of co-occurrence and, consequently, their probability of jointly leading to oak decline. If these interactions would be confirmed by future studies, they could help to better understand the extensive decline/dieback of many Mediterranean forest ecosystems.</dc:description>
 </oai_dc:dc>

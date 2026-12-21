@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.14321/AEHM.024.02.07</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110758079</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110758079</dc:identifier>
-  <dc:identifier>doi:10.14321/AEHM.024.02.07</dc:identifier>
   <dc:title>Spatial assemblage and interference competition of introduced Brown Trout (Salmo trutta) in a Himalayan river network: Implications for native fish conservation</dc:title>
   <dc:creator>Sharma, Aashna</dc:creator>
   <dc:creator>Dubey, Vineet Kumar</dc:creator>
@@ -19,5 +19,5 @@
   <dc:subject>conservation management</dc:subject>
   <dc:subject>native fish</dc:subject>
   <dc:subject>river network</dc:subject>
-  <dc:publisher>Michigan State University Press</dc:publisher>
+  <dc:publisher>Aquatic Ecosystem Health &amp; Management Society</dc:publisher>
 </oai_dc:dc>

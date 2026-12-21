@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/W6010104</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56458923</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56458923</dc:identifier>
-  <dc:identifier>doi:10.3390/W6010104</dc:identifier>
   <dc:title>Leopold’s Arboretum Needs Upstream Water Treatment to Restore Wetlands Downstream</dc:title>
   <dc:creator>Zedler, Joy</dc:creator>
   <dc:creator>Doherty, James</dc:creator>
   <dc:creator>Rojas, Isabel</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2014-01-02</dc:date>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>wetland restoration</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>A case study has broad relevance for urban natural reserves. Aldo Leopold’s far-reaching vision to restore historical ecosystems at the UW-Madison Arboretum has been difficult to achieve despite ~80 years of restoration work. Wetlands (~1/4 of the 485-ha reserve) resist restoration, given urban watersheds and inflows of low quality water. Current conditions favor aggressive invasive plants (cattails, reed canary grass, and buckthorn)—species that do not fulfill the 1934 vision. Today, urban runoff flows into remnant natural wetlands, degraded wetlands, the iconic Curtis Prairie, and constructed wetlands. Regulations for total maximum daily loads (TMDLs) have led local municipalities to expand pre-existing sediment- and nutrient-trapping ponds from 5.67 ha (14 ac) of Arboretum land to 9.3 ha (23 ac) to protect downstream lakes. Both the runoff and the treatment facilities (with invasive plants) limit the Arboretum’s ability to achieve pre-settlement vegetation. Consistent with Leopold’s vision, we endorse Arboretum principles that urban runoff be restored to pre-settlement quality, and we recommend shifting efforts to reduce TMDLs to upstream lands in order to protect the Arboretum. Given that invasive species will persist, Leopold’s Arboretum should be rededicated to research, education, and restoration, plus sustainable management of its waters and wetlands.</dc:description>
 </oai_dc:dc>

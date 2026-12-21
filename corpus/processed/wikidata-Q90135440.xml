@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0222646</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q90135440</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q90135440</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0222646</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6748429</dc:identifier>
   <dc:title>Low genetic differentiation yet high phenotypic variation in the invasive populations of Spartina alterniflora in Guangxi, China</dc:title>
   <dc:creator>Li, Fei-Fei</dc:creator>
   <dc:creator>Gong, Lu</dc:creator>

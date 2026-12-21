@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D14110992</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q118143845</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q118143845</dc:identifier>
+  <dc:title>Effects of Invasive Plant Diversity on Soil Microbial Communities</dc:title>
+  <dc:creator>Wang, Xiaoyan</dc:creator>
+  <dc:creator>Wang, Xue</dc:creator>
+  <dc:creator>Wang, Wei</dc:creator>
+  <dc:creator>Wang, Jiang</dc:creator>
+  <dc:creator>Yu, Fei-hai</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-11-17</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>plant diversity</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>microbial community</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Native plant communities can be invaded by different numbers of alien plant species or by the same number of alien plant species with different levels of evenness. However, little is known about how alien invasive plant species richness and evenness affect soil microbial communities. We constructed native herbaceous plant communities invaded by exotic plants with different richness (1, 2, 4 and 8 species) and evenness (high and low) and analyzed soil physico-chemical properties and the diversity and composition of soil fungal and bacterial communities by high-throughput Illumina sequencing. Overall, the species richness and evenness of invasive plants had no significant effect on bacterial and fungal alpha diversity (OTUs, Shannon, Simpson, Chao1 and ACE) or the soil physico-chemical properties. However, invasive species richness had a significant impact on the relative abundance of the most dominant fungi, Ascomycota and Bipolaris, and the dominant bacteria, Actinobacteriota, which increased with increasing invasive species richness. The relative abundance of the dominant microbial groups was significantly correlated with the relative abundance of some specific invasive plants in the community. This study sheds new light on the effects of plant co-invasion on soil microbial communities, which may help us understand the underlying mechanisms of multiple alien plant invasion processes from the perspective of soil microorganisms.</dc:description>
+</oai_dc:dc>

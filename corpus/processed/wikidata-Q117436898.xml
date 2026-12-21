@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SOILSYSTEMS6010011</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117436898</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117436898</dc:identifier>
-  <dc:identifier>doi:10.3390/SOILSYSTEMS6010011</dc:identifier>
   <dc:title>Do the Invasive Earthworms Amynthas agrestis (Oligochaeta: Megascolecidae) and Lumbricus rubellus (Oligochaeta: Lumbricidae) Stimulate Oxalate-Based Browser Defenses in Jack-in-the-Pulpit (Arisaema triphyllum) by Their Presence or Their Soil Biogeochemical Activity?</dc:title>
   <dc:creator>Melnichuk, Ryan D. S.</dc:creator>
   <dc:creator>Tecimen, Hüseyin Barış</dc:creator>
   <dc:creator>Gorres, Josef</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-01-18</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>jack-in-the-pulpit</dc:subject>
   <dc:subject>Amynthas agrestis</dc:subject>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/07929978.2016.1275362</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111248057</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111248057</dc:identifier>
-  <dc:identifier>doi:10.1080/07929978.2016.1275362</dc:identifier>
   <dc:title>The impact of Acacia saligna invasion on the indigenous vegetation in various coastal habitats in Israel and its implication for nature conservation</dc:title>
   <dc:creator>Cohen, Oded</dc:creator>
   <dc:creator>(Kutiel), Pua Bar</dc:creator>
@@ -17,5 +17,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion impact</dc:subject>
   <dc:subject>coastal habitat</dc:subject>
-  <dc:publisher>Brill</dc:publisher>
+  <dc:publisher>Walter de Gruyter GmbH</dc:publisher>
 </oai_dc:dc>

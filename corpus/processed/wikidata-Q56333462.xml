@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8040121</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56333462</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56333462</dc:identifier>
-  <dc:identifier>doi:10.3390/F8040121</dc:identifier>
   <dc:title>Epidemiological History of Cypress Canker Disease in Source and Invasion Sites</dc:title>
   <dc:creator>Danti, Roberto</dc:creator>
   <dc:creator>Della Rocca, Gianni</dc:creator>
@@ -13,4 +13,5 @@
   <dc:subject>epidemiology</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Seiridium cardinale is a fungal pathogen responsible for pandemic cypress canker disease (CCD). The fungus has shown the ability to infect different hosts in many areas throughout the globe, but its spread and impact were favored by conducive environmental conditions. The most severe epidemics were reported in California and the Mediterranean, the former considered the source area of the pathogen from which the Mediterranean infestation have originated. Here we reconstruct the epidemiological history of the disease in California and the Mediterranean. Evolution of the disease in the two contrasting areas was weighed in relation to differences between the two environments in terms of climate, landscape properties, and adopted management practices. In addition, differences emerged among the source and invasive populations in terms of genetic and phenotypic variability, structure, and mode of reproduction allow a few comments to be made about the environmental implications and related quarantine of new introductory events.</dc:description>
 </oai_dc:dc>

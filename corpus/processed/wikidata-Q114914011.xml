@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/ACA.4.E65045</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q114914011</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q114914011</dc:identifier>
+  <dc:title>Getting rid of rain and stars: mitigating inhibition effects in ddPCR assays, the case of the invasive crayfish Pacifastacus leniusculus in the streams of Luxembourg</dc:title>
+  <dc:creator>Porco, David</dc:creator>
+  <dc:creator>Hermant, Sylvie</dc:creator>
+  <dc:creator>Purnomo, Chanistya</dc:creator>
+  <dc:creator>Horn, Mario</dc:creator>
+  <dc:creator>Marson, Guy</dc:creator>
+  <dc:creator>Colling, Guy</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2021-03-04</dc:date>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>signal crayfish</dc:subject>
+  <dc:subject>invasive crayfish</dc:subject>
+  <dc:publisher>Pensoft Publishers</dc:publisher>
+  <dc:description>ddPCR is getting more and more popular in the field of eDNA-based aquatic monitoring. Even if emulsion PCR used in ddPCR confers a partial resistance to inhibition due to the high number of reactions for the same sample (between 10K and 20K), it is not impervious to it. Inhibition impacts the fluorescence amplitude of positive droplets, affecting both their dispersion and their position relatively to the negative droplets cloud. This fluctuation could jeopardize the use of a shared threshold among several samples and thus the objective assignation of the positive droplets. This is even more critical for low concentration samples such as eDNA samples: the positive droplets are scarce and it is thus crucial to objectively discriminate if they can be counted as positive by establishing an appropriate threshold. Another issue is the artifactual generation of high fluorescence droplets that could be counted as positive with a single threshold solution. Here we propose a double threshold method to take both high fluorescence droplets and PCR inhibition impact into account allowing for an objective sorting of the positive and negative droplets in ddPCR assays.</dc:description>
+</oai_dc:dc>

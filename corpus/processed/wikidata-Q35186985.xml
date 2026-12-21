@@ -1,22 +1,28 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1017/S0007485314000418</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q35186985</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q35186985</dc:identifier>
-  <dc:identifier>doi:10.1017/S0007485314000418</dc:identifier>
-  <dc:title>Classical biological control of an invasive forest pest: a world perspective of the management of Sirex noctilio using the parasitoid Ibalia leucospoides (Hymenoptera: Ibaliidae).</dc:title>
+  <dc:identifier>https://ri.conicet.gov.ar/bitstream/11336/38170/2/CONICET_Digital_Nro.5f8994a5-0c67-47a3-b588-b364cec07c1d_A.pdf</dc:identifier>
+  <dc:title>Classical biological control of an invasive forest pest: a world perspective of the management ofSirex noctiliousing the parasitoidIbalia leucospoides(Hymenoptera: Ibaliidae)</dc:title>
   <dc:creator>Fischbein, Deborah</dc:creator>
   <dc:creator>Corley, Juan</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2014-06-13</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>https://www.cambridge.org/core/terms</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
-  <dc:subject>Hymenoptera</dc:subject>
   <dc:subject>Ibalia leucospoides</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Sirex noctilio</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>Ibaliidae</dc:subject>
   <dc:subject>forest invasion</dc:subject>
+  <dc:subject>selection criteria</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>dispersal capacity</dc:subject>
+  <dc:subject>biological pest control</dc:subject>
+  <dc:subject>introduced species</dc:subject>
   <dc:publisher>Cambridge University Press (CUP)</dc:publisher>
 </oai_dc:dc>

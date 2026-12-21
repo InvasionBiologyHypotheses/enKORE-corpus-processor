@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S11252-015-0488-Y</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56417617</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56417617</dc:identifier>
-  <dc:identifier>doi:10.1007/S11252-015-0488-Y</dc:identifier>
   <dc:title>BIMBY’s first steps: a pilot study on the contribution of residential front-yards in Phoenix and Maastricht to biodiversity, ecosystem services and urban sustainability</dc:title>
   <dc:creator>Beumer, Carijn</dc:creator>
   <dc:creator>Martens, Pim</dc:creator>
@@ -15,7 +15,7 @@
   <dc:subject>urban studies</dc:subject>
   <dc:subject>biodiversity</dc:subject>
   <dc:subject>ecosystem</dc:subject>
-  <dc:subject>ecosystem services</dc:subject>
+  <dc:subject>ecosystem service</dc:subject>
   <dc:subject>urban ecology</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>urban invasion</dc:subject>

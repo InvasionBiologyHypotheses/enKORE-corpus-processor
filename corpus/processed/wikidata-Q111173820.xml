@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.14321/AEHM.024.02.06</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111173820</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111173820</dc:identifier>
-  <dc:identifier>doi:10.14321/AEHM.024.02.06</dc:identifier>
   <dc:title>Changing foodwebs of Indian aquatic ecosystems under the threats of invasive species: An overview</dc:title>
   <dc:creator>Panikkar, Preetha</dc:creator>
   <dc:creator>Khan, M. Feroz</dc:creator>
@@ -16,5 +16,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>aquatic ecosystem</dc:subject>
   <dc:subject>invasion management</dc:subject>
-  <dc:publisher>Michigan State University Press</dc:publisher>
+  <dc:publisher>Aquatic Ecosystem Health &amp; Management Society</dc:publisher>
 </oai_dc:dc>

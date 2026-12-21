@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/LAND11071105</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q113695418</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q113695418</dc:identifier>
-  <dc:identifier>doi:10.3390/LAND11071105</dc:identifier>
   <dc:title>Landscape and Vegetation Patterns Zoning Is a Methodological Tool for Management Costs Implications Due to Xylella fastidiosa Invasion</dc:title>
   <dc:creator>Bozzo, Francesco</dc:creator>
   <dc:creator>Frem, Michel</dc:creator>
@@ -13,6 +13,7 @@
   <dc:creator>Petrontino, Alessandro</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-07-19</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>

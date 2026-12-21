@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/J.1472-4642.2007.00360.X</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56777122</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56777122</dc:identifier>
-  <dc:identifier>doi:10.1111/J.1472-4642.2007.00360.X</dc:identifier>
   <dc:title>Can more K-selected species be better invaders? A case study of fruit flies in La Réunion</dc:title>
   <dc:creator>Duyck, Pierre-François</dc:creator>
   <dc:creator>David, Patrice</dc:creator>
@@ -10,9 +10,10 @@
   <dc:type>journal article</dc:type>
   <dc:date>2007-04-16</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
   <dc:subject>theme:invasion success</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
-  <dc:subject>K selection</dc:subject>
+  <dc:subject>K-selection</dc:subject>
   <dc:subject>invasion success</dc:subject>
   <dc:subject>Réunion</dc:subject>
   <dc:subject>Ceratitis catoirii</dc:subject>

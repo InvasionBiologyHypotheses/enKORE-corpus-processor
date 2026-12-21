@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S00267-008-9257-5</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q33410144</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q33410144</dc:identifier>
-  <dc:identifier>doi:10.1007/S00267-008-9257-5</dc:identifier>
   <dc:title>Protected area safeguard tree and shrub communities from degradation and invasion: a case study in eastern Madagascar</dc:title>
   <dc:creator>Brown, Kerry A</dc:creator>
   <dc:creator>Ingram, J Carter</dc:creator>
@@ -12,6 +12,7 @@
   <dc:type>journal article</dc:type>
   <dc:date>2009-02-18</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>Madagascar</dc:subject>

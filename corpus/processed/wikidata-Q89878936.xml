@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS9020283</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q89878936</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q89878936</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7076469</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS9020283</dc:identifier>
   <dc:title>Natural Variation in Volatile Emissions of the Invasive Weed Calluna vulgaris in New Zealand</dc:title>
   <dc:creator>Effah, Evans</dc:creator>
   <dc:creator>Barrett, D Paul</dc:creator>
   <dc:creator>Peterson, Paul G</dc:creator>
-  <dc:creator>Godfrey, A Jonathan R</dc:creator>
+  <dc:creator>Godfrey, Jonathan</dc:creator>
   <dc:creator>Potter, Murray A</dc:creator>
   <dc:creator>Holopainen, Jarmo K</dc:creator>
   <dc:creator>McCormick, Andrea Clavijo</dc:creator>

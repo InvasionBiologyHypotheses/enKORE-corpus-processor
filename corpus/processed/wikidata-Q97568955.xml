@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41598-020-68387-3</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q97568955</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q97568955</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7363869</dc:identifier>
+  <dc:title>Identifying hotspots of invasive alien terrestrial vertebrates in Europe to assist transboundary prevention and control</dc:title>
+  <dc:creator>Polaina, Ester</dc:creator>
+  <dc:creator>Pärt, Tomas</dc:creator>
+  <dc:creator>Recio, Mariano R</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2020-07-15</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion prevention</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>This study aims to identify environmentally suitable areas for 15 of the most harmful invasive alien terrestrial vertebrates (IATV) in Europe in a transparent and replicable way. We used species distribution models and publicly-available data from GBIF to predict environmental suitability and to identify hotspots of IATV accounting for knowledge gaps in their distributions. To deal with the ecological particularities of invasive species, we followed a hierarchical approach to estimate the global climatic suitability for each species and incorporated this information into refined environmental suitability models within Europe. Combined predictions on environmental suitability identified potential areas of IATV concentrations or hotspots. Uncertainty of predictions identified regions requiring further survey efforts for species detection. Around 14% of Europe comprised potential hotspots of IATV richness, mainly located in northern France, UK, Belgium and the Netherlands. IATV coldspots covered ~ 9% of Europe, including southern Sweden and Finland, and northern Germany. Most of Europe (~ 77% area) comprised uncertain suitability predictions, likely caused by a lack of data. Priorities on prevention and control should focus on potential hotspots where harmful impacts might concentrate. Promoting the collection of presence data within data-deficient areas is encouraged as a core strategy against IATVs.</dc:description>
+</oai_dc:dc>

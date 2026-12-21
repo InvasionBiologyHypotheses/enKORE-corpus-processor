@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RESOURCES5020018</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110809283</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110809283</dc:identifier>
-  <dc:identifier>doi:10.3390/RESOURCES5020018</dc:identifier>
   <dc:title>Forest Health Management and Detection of Invasive Forest Insects</dc:title>
   <dc:creator>Finley, Kaelyn</dc:creator>
   <dc:creator>Chhin, Sophan</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>forest invasion</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The objectives of this review paper are to provide an overview of issues related to forest health and forest entomology, explain existing methods for forest insect pest detection, and provide background information on a case study of emerald ash borer. Early detection of potentially invasive insect species is a key aspect of preventing these species from causing damage. Invasion management efforts are typically more feasible and efficient if they are applied as early as possible. Two proposed approaches for detection are highlighted and include dendroentomology and near infrared spectroscopy (NIR). Dendroentomology utilizes tree ring principles to identify the years of outbreak and the dynamics of past insect herbivory on trees. NIR has been successfully used for assessing various forest health concerns (primarily hyperspectral imaging) and decay in trees. Emerald ash borer (EAB) (Agrilus planipennis), is a non-native beetle responsible for widespread mortality of several North American ash species (Fraxinus sp.). Current non-destructive methods for early detection of EAB in specific trees are limited, which restricts the effectiveness of management efforts. Ongoing research efforts are focused on developing methods for early detection of emerald ash borer.</dc:description>
 </oai_dc:dc>

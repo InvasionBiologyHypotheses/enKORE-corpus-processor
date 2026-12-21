@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F3020190</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56557915</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56557915</dc:identifier>
-  <dc:identifier>doi:10.3390/F3020190</dc:identifier>
   <dc:title>A Comparison of Invasive Acer platanoides and Native A. saccharum First-Year Seedlings: Growth, Biomass Distribution and the Influence of Ecological Factors in a Forest Understory</dc:title>
   <dc:creator>Lapointe, Marie</dc:creator>
   <dc:creator>Brisson, Jacques</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2012-05-03</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>understory</dc:subject>
-  <dc:subject>Acer platanoides</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:subject>Acer saccharum</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive shade tolerant species can have profound and long-lasting detrimental effects even on previously undisturbed forests. In North American forests, the invasive Acer platanoides is capable of dominating the understory where it could displace the native Acer saccharum. To understand the relative importance of various ecological factors in a forest understory on their establishment, we transplanted A. platanoides and A. saccharum seedlings in an urban sugar maple forest understory and their growth and survival were compared over a growing season. Seedlings did not differ in height, but biomass growth and assimilation rates were twice as high for the invasive species. Ecological variables accounted for only 23–24% of variation in growth. Seedlings of A. platanoides appeared to capture light more efficiently, with over 150% greater foliage biomass and surface area. A. saccharum seedlings were more negatively affected by herbivory. The more robust A. platanoides seedlings presented characteristics that could allow them to better grow and survive in shaded understories than their native congeners.</dc:description>
 </oai_dc:dc>

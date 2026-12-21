@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS13090790</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q113695559</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q113695559</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS13090790</dc:identifier>
   <dc:title>Competitive Plant-Mediated and Intraguild Predation Interactions of the Invasive Spodoptera frugiperda and Resident Stemborers Busseola fusca and Chilo partellus in Maize Cropping Systems in Kenya</dc:title>
   <dc:creator>Mutua, Johnstone Mutiso</dc:creator>
   <dc:creator>Mutyambai, Daniel Munyao</dc:creator>
@@ -12,10 +12,11 @@
   <dc:creator>Jalloh, Abdul A.</dc:creator>
   <dc:creator>Salifu, Daisy</dc:creator>
   <dc:creator>O. Magara, Henlay J.</dc:creator>
-  <dc:creator>Calatayud, Paul-Andre</dc:creator>
+  <dc:creator>Calatayud, Paul-André</dc:creator>
   <dc:creator>Sevgan, Subramanian</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-08-31</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Spodoptera frugiperda</dc:subject>
   <dc:subject>predation</dc:subject>

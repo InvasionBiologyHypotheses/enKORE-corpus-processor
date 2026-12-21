@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10265-018-1009-X</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q50126266</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q50126266</dc:identifier>
-  <dc:identifier>doi:10.1007/S10265-018-1009-X</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5916994</dc:identifier>
   <dc:title>Light energy partitioning, photosynthetic efficiency and biomass allocation in invasive Prunus serotina and native Quercus petraea in relation to light environment, competition and allelopathy</dc:title>
   <dc:creator>Robakowski, Piotr</dc:creator>
   <dc:creator>Bielinis, Ernest</dc:creator>
@@ -12,7 +13,7 @@
   <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0</dc:rights>
   <dc:subject>photosynthesis</dc:subject>
-  <dc:subject>Quercus petraea</dc:subject>
+  <dc:subject>sessile oak</dc:subject>
   <dc:subject>Prunus serotina</dc:subject>
   <dc:subject>allelopathy</dc:subject>
   <dc:subject>invasive species</dc:subject>

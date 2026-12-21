@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/E19120674</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111153812</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111153812</dc:identifier>
-  <dc:identifier>doi:10.3390/E19120674</dc:identifier>
   <dc:title>On the Statistical Mechanics of Alien Species Distribution</dc:title>
   <dc:creator>Bowler, Michael</dc:creator>
   <dc:creator>Kelly, Colleen</dc:creator>
@@ -13,4 +13,5 @@
   <dc:subject>species distribution</dc:subject>
   <dc:subject>introduced species</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Many species of plants are found in regions to which they are alien. Their global distributions are characterised by a family of exponential functions of the kind that arise in elementary statistical mechanics (an example in ecology is MacArthur’s broken stick). We show here that all these functions are quantitatively reproduced by a model containing a single parameter—some global resource partitioned at random on the two axes of species number and site number. A dynamical model generating this equilibrium is a two-fold stochastic process and suggests a curious and interesting biological interpretation in terms of niche structures fluctuating with time and productivity, with sites and species highly idiosyncratic. Idiosyncrasy implies that attempts to identify a priori those species likely to become naturalised are unlikely to be successful. Although this paper is primarily concerned with a particular problem in population biology, the two-fold stochastic process may be of more general interest.</dc:description>
 </oai_dc:dc>

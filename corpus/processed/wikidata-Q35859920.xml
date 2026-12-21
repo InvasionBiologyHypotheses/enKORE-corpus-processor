@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/COBI.12665</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q35859920</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q35859920</dc:identifier>
+  <dc:title>Controlling range expansion in habitat networks by adaptively targeting source populations</dc:title>
+  <dc:creator>Hock, Karlo</dc:creator>
+  <dc:creator>Wolff, Nicholas H.</dc:creator>
+  <dc:creator>Beeden, Roger</dc:creator>
+  <dc:creator>Hoey, Jessica</dc:creator>
+  <dc:creator>Condie, Scott A</dc:creator>
+  <dc:creator>Anthony, Kenneth R. N.</dc:creator>
+  <dc:creator>Possingham, Hugh P.</dc:creator>
+  <dc:creator>Mumby, Peter J.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2016-02-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>habitat</dc:subject>
+  <dc:subject>range expansion</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

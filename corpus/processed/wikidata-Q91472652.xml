@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1073/PNAS.1917767116</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q91472652</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q91472652</dc:identifier>
-  <dc:identifier>doi:10.1073/PNAS.1917767116</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6911171</dc:identifier>
   <dc:title>Reply to Brian and Walker-Hale: Support for the island rule does not hide morphological disparity in insular plants</dc:title>
   <dc:creator>Biddick, Matthew</dc:creator>
   <dc:creator>Burns, K C</dc:creator>
@@ -11,5 +12,5 @@
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Foster's rule</dc:subject>
-  <dc:publisher>Proceedings of the National Academy of Sciences</dc:publisher>
+  <dc:publisher>National Academy of Sciences</dc:publisher>
 </oai_dc:dc>

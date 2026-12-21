@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS12040855</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q118138153</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q118138153</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS12040855</dc:identifier>
   <dc:title>Applicability of Point- and Polygon-Based Vegetation Monitoring Data to Identify Soil, Hydrological and Climatic Driving Forces of Biological Invasions—A Case Study of Ailanthus altissima, Elaeagnus angustifolia and Robinia pseudoacacia</dc:title>
   <dc:creator>Visztra, Georgina Veronika</dc:creator>
   <dc:creator>Frei, Kata</dc:creator>
@@ -12,13 +12,13 @@
   <dc:creator>Laborczi, Annamária</dc:creator>
   <dc:creator>Csikós, Nándor</dc:creator>
   <dc:creator>Szatmári, Gábor</dc:creator>
-  <dc:creator>Szilassi, Peter</dc:creator>
+  <dc:creator>Szilassi, Péter</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2023-02-14</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Ailanthus altissima</dc:subject>
   <dc:subject>Elaeagnus angustifolia</dc:subject>
-  <dc:subject>Robinia pseudoacacia</dc:subject>
   <dc:subject>biological invasion</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

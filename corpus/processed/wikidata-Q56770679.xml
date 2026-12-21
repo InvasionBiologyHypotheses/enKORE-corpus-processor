@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS1030318</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56770679</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56770679</dc:identifier>
-  <dc:identifier>doi:10.3390/RS1030318</dc:identifier>
   <dc:title>Remote Sensing and Mapping of Tamarisk along the Colorado River, USA: A Comparative Use of Summer-Acquired Hyperion, Thematic Mapper and QuickBird Data</dc:title>
   <dc:creator>Carter, Gregory</dc:creator>
   <dc:creator>Lucas, Kelly</dc:creator>
@@ -16,8 +16,9 @@
   <dc:type>journal article</dc:type>
   <dc:date>2009-07-31</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>remote sensing</dc:subject>
   <dc:subject>Thematic Mapper</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Tamarisk (Tamarix spp., saltcedar) is a well-known invasive phreatophyte introduced from Asia to North America in the 1800s. This report compares the efficacy of Landsat 5 Thematic Mapper (TM5), QuickBird (QB) and EO-1 Hyperion data in discriminating tamarisk populations near De Beque, Colorado, USA. As a result of highly correlated reflectance among the spectral bands provided by each sensor, relatively standard image analysis methods were employed. Multispectral data at high spatial resolution (QB, 2.5 m Ground Spatial Distance or GSD) proved more effective in tamarisk delineation than either multispectral (TM5) or hyperspectral (Hyperion) data at moderate spatial resolution (30 m GSD).</dc:description>
 </oai_dc:dc>

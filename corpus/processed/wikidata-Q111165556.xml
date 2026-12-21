@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1017/INP.2019.15</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111165556</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111165556</dc:identifier>
-  <dc:identifier>doi:10.1017/INP.2019.15</dc:identifier>
   <dc:title>Using invaded-range species distribution modeling to estimate the potential distribution of Linaria species and their hybrids in the U.S. northern Rockies</dc:title>
   <dc:creator>McCartney, Kevin R.</dc:creator>
   <dc:creator>Kumar, Sunil</dc:creator>
@@ -19,5 +19,7 @@
   <dc:subject>Rocky Mountains</dc:subject>
   <dc:subject>plant invasion</dc:subject>
   <dc:subject>invasion management</dc:subject>
+  <dc:subject>species distribution modelling</dc:subject>
+  <dc:subject>Linaria</dc:subject>
   <dc:publisher>Cambridge University Press (CUP)</dc:publisher>
 </oai_dc:dc>

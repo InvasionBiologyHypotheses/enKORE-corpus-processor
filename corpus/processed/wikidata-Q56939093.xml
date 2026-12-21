@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.2989/16085914.2014.976169</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56939093</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56939093</dc:identifier>
-  <dc:identifier>doi:10.2989/16085914.2014.976169</dc:identifier>
   <dc:title>Species-specific impact of introduced largemouth bassMicropterus salmoidesin the Groot Marico Freshwater Ecosystem Priority Area, South Africa</dc:title>
   <dc:creator>Kimberg, PK</dc:creator>
   <dc:creator>Woodford, DJ</dc:creator>
@@ -17,5 +17,6 @@
   <dc:subject>fresh water</dc:subject>
   <dc:subject>freshwater ecology</dc:subject>
   <dc:subject>invasion impact</dc:subject>
+  <dc:subject>freshwater ecosystem</dc:subject>
   <dc:publisher>National Inquiry Services Center (NISC)</dc:publisher>
 </oai_dc:dc>

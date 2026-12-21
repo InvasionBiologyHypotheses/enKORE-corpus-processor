@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.14321/AEHM.024.02.08</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110758080</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110758080</dc:identifier>
-  <dc:identifier>doi:10.14321/AEHM.024.02.08</dc:identifier>
   <dc:title>MaxEnt distribution modeling for predicting Oreochromis niloticus invasion into the Ganga river system, India and conservation concern of native fish biodiversity</dc:title>
   <dc:creator>Singh, Atul K.</dc:creator>
   <dc:creator>Srivastava, Sharad C.</dc:creator>
@@ -22,5 +22,7 @@
   <dc:subject>freshwater biodiversity</dc:subject>
   <dc:subject>invasion prediction</dc:subject>
   <dc:subject>invasion management</dc:subject>
-  <dc:publisher>Michigan State University Press</dc:publisher>
+  <dc:subject>Maxent</dc:subject>
+  <dc:subject>India</dc:subject>
+  <dc:publisher>Aquatic Ecosystem Health &amp; Management Society</dc:publisher>
 </oai_dc:dc>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/MEC.12515</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q46985868</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q46985868</dc:identifier>
+  <dc:identifier>https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fmec.12515</dc:identifier>
+  <dc:title>A molecular diagnostic tool for the preliminary assessment of host-parasitoid associations in biological control programmes for a new invasive pest</dc:title>
+  <dc:creator>Gariepy, T. D.</dc:creator>
+  <dc:creator>Haye, T.</dc:creator>
+  <dc:creator>Zhang, J.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2013-10-22</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive pest</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>DNA barcoding</dc:subject>
+  <dc:subject>biological interaction</dc:subject>
+  <dc:subject>host-parasite interaction</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S00267-014-0397-5</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q30867609</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q30867609</dc:identifier>
-  <dc:identifier>doi:10.1007/S00267-014-0397-5</dc:identifier>
   <dc:title>Using scenario planning to evaluate the impacts of climate change on wildlife populations and communities in the Florida Everglades</dc:title>
   <dc:creator>Catano, Christopher P</dc:creator>
   <dc:creator>Romañach, Stephanie S</dc:creator>
@@ -15,6 +15,7 @@
   <dc:type>journal article</dc:type>
   <dc:date>2014-11-05</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
   <dc:subject>theme:invasion impact</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q112148709</dc:subject>
   <dc:subject>theme:invasion management</dc:subject>

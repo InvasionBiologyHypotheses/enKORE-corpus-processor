@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1073/PNAS.100110397</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q35755437</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q35755437</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC18539</dc:identifier>
-  <dc:identifier>doi:10.1073/PNAS.100110397</dc:identifier>
   <dc:title>Reduced genetic variation and the success of an invasive species</dc:title>
   <dc:creator>Tsutsui, N D</dc:creator>
   <dc:creator>Suarez, A V</dc:creator>
@@ -18,5 +18,6 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion genetics</dc:subject>
   <dc:subject>invasion success</dc:subject>
-  <dc:publisher>Proceedings of the National Academy of Sciences</dc:publisher>
+  <dc:subject>genetic variation</dc:subject>
+  <dc:publisher>National Academy of Sciences</dc:publisher>
 </oai_dc:dc>

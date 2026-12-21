@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/BIOLOGY10030203</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111323426</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111323426</dc:identifier>
-  <dc:identifier>doi:10.3390/BIOLOGY10030203</dc:identifier>
-  <dc:title>Global Invasion Risk Assessment of &lt;i&gt;Prosopis juliflora&lt;/i&gt; at Biome Level: Does Soil Matter?</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7999975</dc:identifier>
+  <dc:title>Global Invasion Risk Assessment of Prosopis juliflora at Biome Level: Does Soil Matter?</dc:title>
   <dc:creator>Dakhil, Mohammed A</dc:creator>
   <dc:creator>El-Keblawy, Ali</dc:creator>
   <dc:creator>El-Sheikh, Mohamed A</dc:creator>

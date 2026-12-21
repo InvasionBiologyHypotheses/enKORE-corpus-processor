@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/POLYM14020355</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111321674</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111321674</dc:identifier>
-  <dc:identifier>doi:10.3390/POLYM14020355</dc:identifier>
-  <dc:title>Processing and Characterization of Bioplastics from the Invasive Seaweed &lt;i&gt;Rugulopteryx okamurae&lt;/i&gt;</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8779417</dc:identifier>
+  <dc:title>Processing and Characterization of Bioplastics from the Invasive Seaweed Rugulopteryx okamurae</dc:title>
   <dc:creator>Santana, Ismael</dc:creator>
   <dc:creator>Felix, Manuel</dc:creator>
   <dc:creator>Guerrero, Antonio</dc:creator>

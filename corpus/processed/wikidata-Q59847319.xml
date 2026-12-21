@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1016/J.JGLR.2018.05.010</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q59847319</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q59847319</dc:identifier>
-  <dc:identifier>doi:10.1016/J.JGLR.2018.05.010</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262842</dc:identifier>
   <dc:title>Life after : The decline of exotic suspension feeder may have significant impacts on lake ecosystems</dc:title>
   <dc:creator>Karatayev, Alexander Y</dc:creator>
   <dc:creator>Burlakova, Lyubov E</dc:creator>
@@ -15,10 +16,12 @@
   <dc:type>journal article</dc:type>
   <dc:date>2018-08</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>https://www.elsevier.com/tdm/userlicense/1.0/</dc:rights>
   <dc:subject>theme:invasion impact</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q112148709</dc:subject>
   <dc:subject>aquatic science</dc:subject>
   <dc:subject>freshwater ecology</dc:subject>
   <dc:subject>invasion impact</dc:subject>
+  <dc:subject>lake ecosystem</dc:subject>
   <dc:publisher>Elsevier BV</dc:publisher>
 </oai_dc:dc>

@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F3030840</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56546605</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56546605</dc:identifier>
-  <dc:identifier>doi:10.3390/F3030840</dc:identifier>
   <dc:title>Relationship between Invasive Plant Species and Forest Fauna in Eastern North America</dc:title>
   <dc:creator>Hayes, Stephanie J.</dc:creator>
   <dc:creator>Holzmueller, Eric J.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2012-09-12</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasive plant</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive plant species have long been known to cause extensive damage, both economically and ecologically, to native ecosystems. They have historically been introduced by the public, both intentional and not, for a variety of reasons. Many of the woody shrubs, such as Lonicera maackii and Rosa multiflora were introduced for wildlife cover, forage, and ornamental value. These invasives have quickly out-competed native flora, in many cases drastically impacting and changing the environment they inhabit. In this review, chosen species characteristics have been described, their pathway to invasion explained, and their impacts to native wildlife highlighted. Based on a review of the scientific literature, we determined that not all effects by invasive plants are negative. Many positive impacts can be seen throughout the literature, such as native frogs utilizing Microstegium vimineum for cover and nesting habitat. However, some important invasive plant species were not included in this review due to a lack of literature on the subject of the effects on fauna. While much is known about their economic impact and the impact on native plant species, additional work needs to be done in the field of wildlife research to determine current impacts and future implications of non-native, invasive plants on native fauna.</dc:description>
 </oai_dc:dc>

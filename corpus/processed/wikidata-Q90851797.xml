@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS8100424</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q90851797</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q90851797</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS8100424</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6843849</dc:identifier>
   <dc:title>Climatic Niche Shift during Azolla filiculoides Invasion and Its Potential Distribution under Future Scenarios</dc:title>
   <dc:creator>Rodríguez-Merino, Argantonio</dc:creator>
   <dc:creator>Fernández-Zamudio, Rocío</dc:creator>

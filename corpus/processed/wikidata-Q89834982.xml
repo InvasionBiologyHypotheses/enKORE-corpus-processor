@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS9020269</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q89834982</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q89834982</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS9020269</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7076424</dc:identifier>
   <dc:title>Combined Effects of UV-B and Drought on Native and Exotic Populations of Verbascum thapsus L</dc:title>
   <dc:creator>Hock, Maria</dc:creator>
   <dc:creator>Plos, Carolin</dc:creator>

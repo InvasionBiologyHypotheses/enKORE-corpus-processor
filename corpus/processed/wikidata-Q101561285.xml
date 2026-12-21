@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS11110764</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q101561285</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q101561285</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694550</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS11110764</dc:identifier>
   <dc:title>Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae) on the "Offensive" in Africa: Prospects for Integrated Management Initiatives</dc:title>
   <dc:creator>Tarusikirwa, Vimbai L</dc:creator>
   <dc:creator>Machekano, Honest</dc:creator>
@@ -17,9 +17,7 @@
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Liabilities</dc:subject>
   <dc:subject>Tuta absoluta</dc:subject>
-  <dc:subject>Lepidoptera</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>Gelechiidae</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

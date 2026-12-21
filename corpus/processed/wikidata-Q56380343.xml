@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SU8100998</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56380343</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56380343</dc:identifier>
-  <dc:identifier>doi:10.3390/SU8100998</dc:identifier>
   <dc:title>The Effect of the Invasive Plant Species Lupinus polyphyllus Lindl. on Energy Recovery Parameters of Semi-Natural Grassland Biomass</dc:title>
   <dc:creator>Hensgen, Frank</dc:creator>
   <dc:creator>Wachendorf, Michael</dc:creator>
@@ -15,5 +15,7 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Lupinus polyphyllus</dc:subject>
   <dc:subject>invasive plant</dc:subject>
+  <dc:subject>grassland invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Biodiversity of semi-natural grasslands is increasingly endangered by successful invasive plant species such as the legume Lupinus polyphyllus Lindl. In order to contain the propagation of this plant species, early and regular harvesting needs to be applied. Therefore, a form of utilization for the harvested biomass has to be developed. One opportunity could be the use of the biomass as a feedstock for biogas and solid fuel production. This study investigates the effect of L. polyphyllus on the nutrient and mineral composition in a mixture series with semi-natural grassland biomass and examines the changes in nutrient and mineral content through hydrothermal conditioning and mechanical dewatering of silage. Untreated lupine-invaded biomass has higher N and Mg concentrations, but lower Cl, K and S concentrations compared to the semi-natural grassland biomass. The mineral concentrations in the biomass exceeded recommendations for combustion. However, with the proposed pre-treatment of hydrothermal conditioning and subsequent dewatering, both lupine-containing and lupine-free semi-natural grassland biomass could achieve adequate values for combustion, given that a state-of-the-art combustion technique is used, including measures to reduce emissions of NOx and particulate matter. Thus, solid fuel production through hydrothermal conditioning and mechanical separation may offer a practical solution for the containment of lupine or other invasive species in semi-natural grasslands and may constitute an important element for sustainable bioenergy production.</dc:description>
 </oai_dc:dc>

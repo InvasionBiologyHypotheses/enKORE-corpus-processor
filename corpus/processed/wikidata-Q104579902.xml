@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/23802359.2019.1688719</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q104579902</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q104579902</dc:identifier>
+  <dc:title>The complete mitogenome of the invasive Japanese mud snail Batillaria attramentaria (Gastropoda: Batillariidae) from Elkhorn Slough, California, USA</dc:title>
+  <dc:creator>Group, Hartnell College Genomics</dc:creator>
+  <dc:creator>Andrade, Paulina</dc:creator>
+  <dc:creator>Arreola, Lisbeth</dc:creator>
+  <dc:creator>Belnas, Melissa</dc:creator>
+  <dc:creator>Bland, Estefania</dc:creator>
+  <dc:creator>Castillo, Araceli</dc:creator>
+  <dc:creator>Cisneros, Omar</dc:creator>
+  <dc:creator>Contreras, Valentin</dc:creator>
+  <dc:creator>Diaz, Celeste</dc:creator>
+  <dc:creator>T, Kevin</dc:creator>
+  <dc:creator>Donate, Carlos</dc:creator>
+  <dc:creator>Espinoza, Estevan</dc:creator>
+  <dc:creator>Frater, Nathan</dc:creator>
+  <dc:creator>Gabriel, Garry G</dc:creator>
+  <dc:creator>Gomez, Eric A</dc:creator>
+  <dc:creator>Gonzalez, Gino F</dc:creator>
+  <dc:creator>Gonzalez, Myrka</dc:creator>
+  <dc:creator>Guido, Paola</dc:creator>
+  <dc:creator>Guidotti, Dylan</dc:creator>
+  <dc:creator>Espinoza, Mishell Guzman</dc:creator>
+  <dc:creator>Haro, Ivan</dc:creator>
+  <dc:creator>Lopez, Javier Hernandez</dc:creator>
+  <dc:creator>Hernandez, Caden E</dc:creator>
+  <dc:creator>Hernandez, Karina</dc:creator>
+  <dc:creator>Hernandez-Salazar, Jazmin A</dc:creator>
+  <dc:creator>Hughey, Jeffery R</dc:creator>
+  <dc:creator>Jácome-Sáenz, Héctor</dc:creator>
+  <dc:creator>Jimenez, Luis A</dc:creator>
+  <dc:creator>Kallison, Eli R</dc:creator>
+  <dc:creator>King, Mylisa S</dc:creator>
+  <dc:creator>Lazaro, Luis J</dc:creator>
+  <dc:creator>Lorenzo, Feifei Zhai</dc:creator>
+  <dc:creator>Madrigal, Isaac</dc:creator>
+  <dc:creator>Madruga, Savannah</dc:creator>
+  <dc:creator>Maldonado, Adrian J</dc:creator>
+  <dc:creator>Medina, Alexander M</dc:creator>
+  <dc:creator>Mendez-Molina, Marcela</dc:creator>
+  <dc:creator>Mendez, Ali</dc:creator>
+  <dc:creator>Martinez, David Murillo</dc:creator>
+  <dc:creator>Orozco, David</dc:creator>
+  <dc:creator>Orozco, Juan</dc:creator>
+  <dc:creator>Ortiz, Ulises</dc:creator>
+  <dc:creator>Pantoja, Jennifer M</dc:creator>
+  <dc:creator>Ponce, Alejandra N</dc:creator>
+  <dc:creator>Ramirez, Angel R</dc:creator>
+  <dc:creator>Rangel, Israel</dc:creator>
+  <dc:creator>Rojas, Eliza</dc:creator>
+  <dc:creator>Roque, Adriana</dc:creator>
+  <dc:creator>Rosas, Beatriz</dc:creator>
+  <dc:creator>Rubbo, Colt</dc:creator>
+  <dc:creator>Saldana, Justin A</dc:creator>
+  <dc:creator>Sanchez, Elian</dc:creator>
+  <dc:creator>Steinhardt, Alicia</dc:creator>
+  <dc:creator>O Taveras Dina, Maria</dc:creator>
+  <dc:creator>Torres, Judith</dc:creator>
+  <dc:creator>Valdez-Mata, Silvestre</dc:creator>
+  <dc:creator>Vargas, Valeria</dc:creator>
+  <dc:creator>Vazquez, Paola</dc:creator>
+  <dc:creator>Vazquez, Michelle M</dc:creator>
+  <dc:creator>Vidales, Irene</dc:creator>
+  <dc:creator>Wong, Frances L</dc:creator>
+  <dc:creator>Zagal, Christian S</dc:creator>
+  <dc:creator>Zamora, Santiago</dc:creator>
+  <dc:creator>Amador, Jesus Zepeda</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2019-11-13</dc:date>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>California</dc:subject>
+  <dc:subject>Batillariidae</dc:subject>
+  <dc:subject>mitochondrial DNA</dc:subject>
+  <dc:subject>Batillaria attramentaria</dc:subject>
+  <dc:publisher>Informa UK Limited</dc:publisher>
+  <dc:description>Genomic analysis of the invasive marine snail Batillaria attramentaria from Elkhorn Slough, Moss Landing, California, USA using 150 bp paired-end Illumina sequences resulted in the assembly of its complete mitogenome. The mitogenome is 16,095 bp in length and contains 2 rRNA, 13 protein-coding, and 22 tRNA genes (GenBank Accession MN557850). Gene content and organization of B. attramentaria are identical to the Turritellidae and Pachychilidae. The phylogenetic analysis of B. attramentaria resolves it in a fully supported clade with these same two families in the superfamily Cerithioidea. Nucleotide BLAST searches of the Elkhorn Slough cox1 gene of B. attramentaria yielded identical sequences from invasive populations from California and British Columbia, and native populations from northeastern and central Japan. These data show that mitogenome sequencing is a useful tool for studying the classification and phylogenetic history Cerithioidea.</dc:description>
+</oai_dc:dc>

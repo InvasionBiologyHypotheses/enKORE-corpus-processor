@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3389/FGENE.2019.00838</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q90681429</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q90681429</dc:identifier>
-  <dc:identifier>doi:10.3389/FGENE.2019.00838</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6758599</dc:identifier>
   <dc:title>Genetic Diversity and Wolbachia Infection Patterns in a Globally Distributed Invasive Ant</dc:title>
   <dc:creator>Tseng, Shu-Ping</dc:creator>
   <dc:creator>Wetterer, James K</dc:creator>

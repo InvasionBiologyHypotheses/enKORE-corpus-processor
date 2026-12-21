@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SU8090940</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56382833</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56382833</dc:identifier>
-  <dc:identifier>doi:10.3390/SU8090940</dc:identifier>
   <dc:title>Impact and Mitigation of Nutrient Pollution and Overland Water Flow Change on the Florida Everglades, USA</dc:title>
   <dc:creator>Schade-Poole, Kristin</dc:creator>
   <dc:creator>Möller, Gregory</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>invasion impact</dc:subject>
   <dc:subject>flow of water</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>A subtropical watershed and wetland covering nearly 47,000 km2 in the southeastern United States, the Florida Everglades is a degraded, human-dominated environment. As a unique and important ecosystem, the Everglades provide a variety of important environmental services for society and nature. Over the past century and a half, anthropogenic actions have severely impacted the Everglades by disrupting the natural water flow and causing water pollution. As a result, the native flora and fauna have been displaced, important habitats have been lost, invasive species have become prevalent, and water contaminant concentrations have increased. Accelerating efforts are being made towards preserving the Everglades ecosystem by restoring water flow and improving water quality. To explore this complex and important aquatic ecosystem, we critically review the relevant environmental history, major terrestrial and aquatic characteristics and dynamics, engineered changes to water flow, major sources and impacts of nutrient pollution, trends in system response to pollution and mitigation actions, and recent regulatory efforts driving restoration.</dc:description>
 </oai_dc:dc>

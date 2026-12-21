@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/CONL.12236</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q56358030</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q56358030</dc:identifier>
+  <dc:title>Target the Source: Optimal Spatiotemporal Resource Allocation for Invasive Species Control</dc:title>
+  <dc:creator>Baker, Christopher M.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2016-04-21</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Determining how to cost‐effectively allocate resources for managing invasive species is a notoriously difficult problem. Invasive species control problems are always spatiotemporal, but much of the current theory about control strategies is either spatial or temporal. This article uses a deterministic spatiotemporal model of invasive species dynamics and identifies the optimal management strategy across a range of situations. The optimal solution points a principle of targeting the source of the population, which in many cases is the region of the landscape where the invader is most abundant. The analysis presented here is the first capable of solving for optimal strategies for invasive species over large and irregular environments. Thus, it is an important step forward for both the understanding of control strategies and the application to management scenarios.</dc:description>
+</oai_dc:dc>

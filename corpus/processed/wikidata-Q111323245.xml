@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS10030596</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111323245</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111323245</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS10030596</dc:identifier>
-  <dc:title>Non-Native &lt;i&gt;Eragrostis curvula&lt;/i&gt; Impacts Diversity of Pastures in South-Eastern Australia Even When Native &lt;i&gt;Themeda triandra&lt;/i&gt; Remains Co-Dominant</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005164</dc:identifier>
+  <dc:title>Non-Native Eragrostis curvula Impacts Diversity of Pastures in South-Eastern Australia Even When Native Themeda triandra Remains Co-Dominant</dc:title>
   <dc:creator>Schlierenzauer, Corinne</dc:creator>
   <dc:creator>Risch, Anita C</dc:creator>
   <dc:creator>Schütz, Martin</dc:creator>

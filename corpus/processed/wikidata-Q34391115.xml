@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0042906</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q34391115</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q34391115</dc:identifier>
+  <dc:identifier>https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0042906&amp;type=printable</dc:identifier>
+  <dc:title>Life form and life history explain variation in population processes in a grassland community invaded by exotic plants and mammals</dc:title>
+  <dc:creator>Nelis, Lisa Castillo</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2012-08-20</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>grassland</dc:subject>
+  <dc:subject>grassland invasion</dc:subject>
+  <dc:publisher>Public Library of Science (PLoS)</dc:publisher>
+  <dc:description>The existence of general characteristics of plant invasiveness is still debated. One reason we may not have found these characteristics is because we do not yet understand how processes underlying population dynamics contribute to community composition in invaded communities. Here I modify Ricker stock-recruitment models to parameterize processes important to community dynamics in an invaded grassland community: immigration, maximum intrinsic growth rate, self-regulation, and limitation by other species. I then used the parameterized models in a multi-species stochastic simulation to determine how processes affected long-term community dynamics. By parameterizing the models using the frequency of the 18 most common species in the grassland, I determined that life history and life form are stronger predictors of underlying processes than is native status. Immigration maintains exotic annual grasses and the dominant native perennial grass in the community. Growth rate maintains other perennial species. While the model mirrors the frequency of native species well, exotic species have lower observed than parameterized frequencies, suggesting that they are not reaching their potential frequency. These results, combined with results from past research, suggest that disturbance may be key to maintaining exotic species in the community. Here I showed that a continuous modified Ricker model fit discrete grassland frequency data well. This allowed me to model the dominant species in the community simultaneously and gain insight into the processes that determine community composition.</dc:description>
+</oai_dc:dc>

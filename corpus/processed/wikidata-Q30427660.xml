@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0110036</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q30427660</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q30427660</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4206286</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0110036</dc:identifier>
   <dc:title>Geographic population structure of the sugarcane borer, Diatraea saccharalis (F.) (Lepidoptera: Crambidae), in the southern United States</dc:title>
   <dc:creator>Joyce, Andrea L</dc:creator>
   <dc:creator>White, William H</dc:creator>
@@ -16,7 +16,6 @@
   <dc:date>2014-10-22</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/publicdomain/zero/1.0/</dc:rights>
-  <dc:subject>Lepidoptera</dc:subject>
   <dc:subject>Diatraea saccharalis</dc:subject>
   <dc:subject>population structure</dc:subject>
   <dc:subject>Crambidae</dc:subject>

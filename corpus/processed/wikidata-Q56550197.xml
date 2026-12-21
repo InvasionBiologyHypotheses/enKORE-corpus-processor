@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SU4092334</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56550197</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56550197</dc:identifier>
-  <dc:identifier>doi:10.3390/SU4092334</dc:identifier>
   <dc:title>Riparian Forest Restoration: Conflicting Goals, Trade-Offs, and Measures of Success</dc:title>
   <dc:creator>Bateman, Heather L.</dc:creator>
   <dc:creator>Merritt, David M.</dc:creator>
@@ -10,11 +10,10 @@
   <dc:type>journal article</dc:type>
   <dc:date>2012-09-19</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>theme:invasion pathway</dc:subject>
-  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>forest restoration</dc:subject>
   <dc:subject>forest invasion</dc:subject>
-  <dc:subject>invasion pathway</dc:subject>
+  <dc:subject>introduction pathway</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Restoration projects can have varying goals, depending on the specific focus, rationale, and aims for restoration. When restoration projects use project-specific goals to define activities and gauge success without considering broader ecological context, determination of project implications and success can be confounding. We used case studies from the Middle Rio Grande (MRG), southwest USA, to demonstrate how restoration outcomes can rank inconsistently when narrowly-based goals are used. Resource managers have chosen MRG for restoration due to impacts to the natural flood regime, reduced native tree recruitment, and establishment of non-native plants. We show restoration “success” ranks differently based upon three goals: increasing biodiversity, increasing specific ecosystem functions, or restoring native communities. We monitored 12 restored and control sites for seven years. Treatments ranked higher in reducing exotic woody populations, and increasing proportions of native plants and groundwater salvage, but generally worse at removing fuels, and increasing species and habitat structural diversity. Managers cannot rely on the term “restoration” to sufficiently describe a project’s aim. Specific desired outcomes must be defined and monitored. Long-term planning should include flexibility to incorporate provisions for adaptive management to refine treatments to avoid unintended ecological consequences.</dc:description>
 </oai_dc:dc>

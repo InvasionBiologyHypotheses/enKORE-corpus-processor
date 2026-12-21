@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F3030573</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56546508</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56546508</dc:identifier>
-  <dc:identifier>doi:10.3390/F3030573</dc:identifier>
   <dc:title>Potential Range Expansion of Japanese Honeysuckle (Lonicera japonica Thunb.) in Southern U.S. Forestlands</dc:title>
   <dc:creator>Wang, Hsiao-Hsuan</dc:creator>
   <dc:creator>Wonkka, Carissa L.</dc:creator>
@@ -11,8 +11,9 @@
   <dc:type>journal article</dc:type>
   <dc:date>2012-07-27</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>range expansion</dc:subject>
   <dc:subject>Lonicera japonica</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Japanese honeysuckle is one of the most aggressive invasive vines in forestlands of the southern United States. We analyzed field data collected by the U.S. Forest Service to identify potential determinants of invasion and to predict likelihood of further invasion under a variety of possible management strategies. Results of logistic regression, which classified 74% of the field plots correctly with regard to species presence and absence, indicated probability of invasion is correlated positively with adjacency to water bodies, temperature, site productivity, species diversity, and private land ownership, and is correlated negatively with slope, stand age, artificial regeneration, distance to the nearest road, and fire disturbance. Habitats most at risk to further invasion under current conditions occur throughout Mississippi, stretching northward across western Tennessee and western Kentucky, westward across southern Arkansas, eastward across north-central Alabama, and also occur in several counties scattered within Virginia. Invasion likelihoods could be increased by global climate change and reduced most by conversion to public land ownership, followed by artificial regeneration, and fire disturbance. While conversion of land ownership may not be feasible, this result suggests the opportunity for decreasing the likelihood of invasions on private lands via using selected management practices.</dc:description>
 </oai_dc:dc>

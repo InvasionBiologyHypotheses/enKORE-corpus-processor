@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1093/CONPHYS/COAC031</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q112342145</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q112342145</dc:identifier>
+  <dc:title>Physiological performance of native and invasive crayfish species in a changing environment: insights from Dynamic Energy Budget models</dc:title>
+  <dc:creator>Marn, Nina</dc:creator>
+  <dc:creator>Hudina, Sandra</dc:creator>
+  <dc:creator>Haberle, Ines</dc:creator>
+  <dc:creator>Dobrović, Ana</dc:creator>
+  <dc:creator>Klanjšček, Tin</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-04-14</dc:date>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>invasive crayfish</dc:subject>
+  <dc:publisher>Oxford University Press (OUP)</dc:publisher>
+  <dc:description>Crayfish are keystone species important for maintaining healthy freshwater ecosystems. Crayfish species native to Europe, such as Astacus astacus and Austropotamobius torrentium, are facing decline and are increasingly endangered by changing climate and invasions of non-native crayfish, such as Pacifastacus leniusculus and Procambarus virginalis. The success of these invasions largely depends on differences in ontogeny between the native species and the invaders and how changes in the environment will affect the ontogeny. Dynamic Energy Budget (DEB) models can be used to investigate such differences because the models capture dependence of metabolism, and therefore ontogeny, on environmental conditions. We develop DEB models for all four species and investigate key elements of ontogeny and metabolism affecting interspecific competition. We then use the DEB models to predict individual growth and reproduction in current and new conditions that are expected to arise from climate change. Although observations suggest that P. leniusculus poses the major threat to native species, our analysis identifies P. virginalis, in spite of its smaller size, as the superior competitor by a large margin—at least when considering metabolism and ontogeny. Our simulations show that climate change is set to increase the competitive edge of P. virginalis even further. Given the prospects of P. virginalis dominance, especially when considering that it is able to withstand and spread at least some crayfish plague strains that severely affect native species, additional research into P. virginalis is necessary.</dc:description>
+</oai_dc:dc>

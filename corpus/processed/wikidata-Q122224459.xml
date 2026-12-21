@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.5281/ZENODO.8314303</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q122224459</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q122224459</dc:identifier>
+  <dc:identifier>https://zenodo.org/record/8314303</dc:identifier>
+  <dc:title>IPBES Invasive Alien Species Assessment: Summary for Policymakers</dc:title>
+  <dc:creator>Roy, Helen E.</dc:creator>
+  <dc:creator>Pauchard, Aníbal</dc:creator>
+  <dc:creator>Stoett, Peter</dc:creator>
+  <dc:creator>Truong, Tanara Renard</dc:creator>
+  <dc:creator>Bacher, Sven</dc:creator>
+  <dc:creator>Galil, Bella S.</dc:creator>
+  <dc:creator>Hulme, Philip E.</dc:creator>
+  <dc:creator>Ikeda, Tohru</dc:creator>
+  <dc:creator>Sankaran, Kavileveettil V.</dc:creator>
+  <dc:creator>McGeoch, Melodie A.</dc:creator>
+  <dc:creator>Meyerson, Laura A.</dc:creator>
+  <dc:creator>Nuñez, Martin A.</dc:creator>
+  <dc:creator>Ordonez, Alejandro</dc:creator>
+  <dc:creator>Rahlao, Sebataolo J.</dc:creator>
+  <dc:creator>Schwindt, Evangelina</dc:creator>
+  <dc:creator>Seebens, Hanno</dc:creator>
+  <dc:creator>Sheppard, Andy W.</dc:creator>
+  <dc:creator>Vandvik, Vigdis</dc:creator>
+  <dc:type>text</dc:type>
+  <dc:date>2023-09-04</dc:date>
+  <dc:language>en</dc:language>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>introduced species</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:subject>introduction pathway</dc:subject>
+</oai_dc:dc>

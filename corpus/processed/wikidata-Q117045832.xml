@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.15421/022242</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117045832</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117045832</dc:identifier>
-  <dc:identifier>doi:10.15421/022242</dc:identifier>
   <dc:title>Impact of invasive species Parectopa robiniella (Gracillariidae) on fluorescence parameters of Robinia pseudoacacia in the conditions of the steppe zone of Ukraine</dc:title>
   <dc:creator>Holoborodko, K. K.</dc:creator>
   <dc:creator>Sytnyk, S. A.</dc:creator>
@@ -15,7 +15,6 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
   <dc:subject>theme:invasion impact</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q112148709</dc:subject>
-  <dc:subject>Robinia pseudoacacia</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Gracillariidae</dc:subject>
   <dc:subject>Ukraine</dc:subject>

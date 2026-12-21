@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1073/PNAS.0801269105</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q36657460</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q36657460</dc:identifier>
-  <dc:identifier>doi:10.1073/PNAS.0801269105</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2383934</dc:identifier>
   <dc:title>Host and invader impact of transfer of the clc genomic island into Pseudomonas aeruginosa PAO1.</dc:title>
   <dc:creator>Gaillard, Muriel</dc:creator>
   <dc:creator>Pernet, Nataskha</dc:creator>
@@ -18,5 +19,5 @@
   <dc:subject>Pseudomonas aeruginosa</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion impact</dc:subject>
-  <dc:publisher>Proceedings of the National Academy of Sciences</dc:publisher>
+  <dc:publisher>National Academy of Sciences</dc:publisher>
 </oai_dc:dc>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.7717/PEERJ.7636</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q90171520</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q90171520</dc:identifier>
-  <dc:identifier>doi:10.7717/PEERJ.7636</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6730534</dc:identifier>
   <dc:title>Identification and evaluation of Lonicera japonica flos introduced to the Hailuogou area based on ITS sequences and active compounds</dc:title>
   <dc:creator>He, Haiyan</dc:creator>
   <dc:creator>Zhang, Dan</dc:creator>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS3020319</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56764404</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56764404</dc:identifier>
-  <dc:identifier>doi:10.3390/RS3020319</dc:identifier>
   <dc:title>Object-Based Image Analysis for Detection of Japanese Knotweed s.l. taxa (Polygonaceae) in Wales (UK)</dc:title>
   <dc:creator>Jones, Daniel</dc:creator>
   <dc:creator>Pike, Stephen</dc:creator>
@@ -11,10 +11,11 @@
   <dc:type>journal article</dc:type>
   <dc:date>2011-02-16</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>image analysis</dc:subject>
   <dc:subject>Polygonaceae</dc:subject>
   <dc:subject>invasive plant</dc:subject>
   <dc:subject>invasion detection</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Japanese Knotweed s.l. taxa are amongst the most aggressive vascular plant Invasive Alien Species (IAS) in the world. These taxa form dense, suppressive monocultures and are persistent, pervasive invaders throughout the more economically developed countries (MEDCs) of the world. The current paper utilises the Object-Based Image Analysis (OBIA) approach of Definiens Imaging Developer software, in combination with very high spatial resolution (VHSR) colour infra-red (CIR) and visible‑band (RGB) aerial photography in order to detect Japanese Knotweed s.l. taxa in Wales (UK). An algorithm was created using Definiens in order to detect these taxa, using variables found to effectively distinguish them from landscape and vegetation features. The results of the detection algorithm were accurate, as confirmed by field validation and desk‑based studies. Further, these results may be incorporated into Geographical Information Systems (GIS) research as they are readily transferable as vector polygons (shapefiles). The successful detection results developed within the Definiens software should enable greater management and control efficacy. Further to this, the basic principles of the detection process could enable detection of these taxa worldwide, given the (relatively) limited technical requirements necessary to conduct further analyses.</dc:description>
 </oai_dc:dc>

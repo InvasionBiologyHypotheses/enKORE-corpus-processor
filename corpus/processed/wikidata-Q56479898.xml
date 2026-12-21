@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1525/BIO.2013.63.10.7</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56479898</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56479898</dc:identifier>
-  <dc:identifier>doi:10.1525/BIO.2013.63.10.7</dc:identifier>
   <dc:title>Feral Cats and Biodiversity Conservation: The Urgent Prioritization of Island Management</dc:title>
   <dc:creator>Nogales, Manuel</dc:creator>
   <dc:creator>Vidal, Eric</dc:creator>
@@ -20,5 +20,6 @@
   <dc:subject>prioritization</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>conservation management</dc:subject>
+  <dc:subject>biodiversity conservation</dc:subject>
   <dc:publisher>Oxford University Press (OUP)</dc:publisher>
 </oai_dc:dc>

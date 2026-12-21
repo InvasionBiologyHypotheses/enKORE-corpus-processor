@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/CONSERVATION3010001</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117046395</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117046395</dc:identifier>
-  <dc:identifier>doi:10.3390/CONSERVATION3010001</dc:identifier>
   <dc:title>Previously Unrecorded Invasive Species and the Unsatisfying Knowledge of Turtle Communities in Northern Vietnam</dc:title>
   <dc:creator>Ducotterd, Charlotte</dc:creator>
   <dc:creator>Duc, Olivier Le</dc:creator>
@@ -17,6 +17,7 @@
   <dc:creator>Luiselli, Luca</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-12-26</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

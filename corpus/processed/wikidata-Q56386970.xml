@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S12600-016-0529-Y</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56386970</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56386970</dc:identifier>
-  <dc:identifier>doi:10.1007/S12600-016-0529-Y</dc:identifier>
   <dc:title>Pomegranate arthropod pests and their management in the Mediterranean area</dc:title>
   <dc:creator>Cocuzza, Giuseppe E. Massimino</dc:creator>
   <dc:creator>Mazzeo, Gaetana</dc:creator>
@@ -12,11 +12,12 @@
   <dc:type>journal article</dc:type>
   <dc:date>2016-07</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>Mediterranean Basin</dc:subject>
-  <dc:subject>Punica granatum</dc:subject>
+  <dc:subject>pomegranate</dc:subject>
   <dc:subject>plant pest</dc:subject>
   <dc:subject>Aphis punicae</dc:subject>
   <dc:subject>Aphis gossypii</dc:subject>

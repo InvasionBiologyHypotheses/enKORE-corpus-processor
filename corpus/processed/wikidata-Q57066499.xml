@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-015-0846-Y</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q57066499</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q57066499</dc:identifier>
+  <dc:title>Tracing historical introductions in the Mediterranean Basin: the success story of the common genet (Genetta genetta) in Europe</dc:title>
+  <dc:creator>Gaubert, Philippe</dc:creator>
+  <dc:creator>Del Cerro, Irene</dc:creator>
+  <dc:creator>Centeno-Cuadros, Alejandro</dc:creator>
+  <dc:creator>Palomares, Francisco</dc:creator>
+  <dc:creator>Fournier, Pascal</dc:creator>
+  <dc:creator>Fonseca, Carlos</dc:creator>
+  <dc:creator>Paillat, Jean-Paul</dc:creator>
+  <dc:creator>Godoy, José Antonio</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2015-02-06</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>common genet</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+</oai_dc:dc>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0152492</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q27207252</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q27207252</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4830453</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0152492</dc:identifier>
   <dc:title>Patterns of Genetic Variability in Island Populations of the Cane Toad (Rhinella marina) from the Mouth of the Amazon</dc:title>
   <dc:creator>Bessa-Silva, Adam Rick</dc:creator>
   <dc:creator>Vallinoto, Marcelo</dc:creator>
@@ -20,7 +20,7 @@
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>theme:invasion success</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
-  <dc:subject>Cane Toad (Rhinella marina)</dc:subject>
+  <dc:subject>Cane toad</dc:subject>
   <dc:subject>invasion genetics</dc:subject>
   <dc:subject>invasion success</dc:subject>
   <dc:publisher>Public Library of Science (PLoS)</dc:publisher>

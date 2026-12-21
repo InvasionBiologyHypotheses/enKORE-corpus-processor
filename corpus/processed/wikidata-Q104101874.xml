@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/BDJ.8.E57783</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q104101874</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q104101874</dc:identifier>
-  <dc:identifier>doi:10.3897/BDJ.8.E57783</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714772</dc:identifier>
   <dc:title>Updated distribution of the invasive Megachile sculpturalis (Hymenoptera: Megachilidae) in Italy and its first record on a Mediterranean island</dc:title>
   <dc:creator>Ruzzier, Enrico</dc:creator>
   <dc:creator>Menchetti, Mattia</dc:creator>
@@ -17,7 +18,6 @@
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>Sculptured resin bee</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Hymenoptera</dc:subject>
   <dc:subject>Megachilidae</dc:subject>
   <dc:subject>Italy</dc:subject>
   <dc:subject>island invasion</dc:subject>

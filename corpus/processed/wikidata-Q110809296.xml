@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS12110993</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110809296</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110809296</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS12110993</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8621322</dc:identifier>
   <dc:title>Condition-Specific Competitive Effects of the Invasive Mosquito on the Resident among Different Urban Container Habitats May Explain Their Coexistence in the Field</dc:title>
   <dc:creator>Leisnham, Paul T</dc:creator>
   <dc:creator>LaDeau, Shannon L</dc:creator>

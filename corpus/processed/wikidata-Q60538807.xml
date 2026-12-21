@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/21513732.2018.1450291</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60538807</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60538807</dc:identifier>
-  <dc:identifier>doi:10.1080/21513732.2018.1450291</dc:identifier>
   <dc:title>Alien tree invasion into a South African montane grassland ecosystem: impact of Acacia species on rangeland condition and livestock carrying capacity</dc:title>
   <dc:creator>Yapi, Thozamile Steve</dc:creator>
   <dc:creator>O’Farrell, Patrick J.</dc:creator>
@@ -23,5 +23,8 @@
   <dc:subject>rangeland</dc:subject>
   <dc:subject>carrying capacity</dc:subject>
   <dc:subject>invasion management</dc:subject>
+  <dc:subject>Acacia</dc:subject>
+  <dc:subject>grassland invasion</dc:subject>
+  <dc:subject>mountain biodiversity</dc:subject>
   <dc:publisher>Informa UK Limited</dc:publisher>
 </oai_dc:dc>

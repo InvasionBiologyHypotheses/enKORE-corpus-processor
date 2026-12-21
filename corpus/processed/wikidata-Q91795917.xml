@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/JOF5020036</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q91795917</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q91795917</dc:identifier>
-  <dc:identifier>doi:10.3390/JOF5020036</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6617154</dc:identifier>
   <dc:title>An Ecological Assessment of Isaria fumosorosea Applications Compared to a Neonicotinoid Treatment for Regulating Invasive Ficus Whitefly</dc:title>
   <dc:creator>Avery, Pasco B</dc:creator>
   <dc:creator>Kumar, Vivek</dc:creator>

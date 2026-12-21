@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/EPP.12379</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q110809110</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q110809110</dc:identifier>
+  <dc:title>HarmVect - a simulation-based tool for pathway risk maps of invasive arthropods in Belgium</dc:title>
+  <dc:creator>Berkvens, N.</dc:creator>
+  <dc:creator>Jansen, F.</dc:creator>
+  <dc:creator>Casteels, H.</dc:creator>
+  <dc:creator>Witters, J.</dc:creator>
+  <dc:creator>Van Damme, V.</dc:creator>
+  <dc:creator>Berkvens, D.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-05-23</dc:date>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>Belgium</dc:subject>
+  <dc:subject>invasive arthropod</dc:subject>
+  <dc:subject>introduction pathway</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

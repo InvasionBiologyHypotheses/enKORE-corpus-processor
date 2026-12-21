@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PATHOGENS10111478</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111322353</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111322353</dc:identifier>
-  <dc:identifier>doi:10.3390/PATHOGENS10111478</dc:identifier>
-  <dc:title>Zoonotic Genotypes of &lt;i&gt;Enterocytozoon bieneusi&lt;/i&gt; in Wild Living Invasive and Native Carnivores in Poland</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8619129</dc:identifier>
+  <dc:title>Zoonotic Genotypes of Enterocytozoon bieneusi in Wild Living Invasive and Native Carnivores in Poland</dc:title>
   <dc:creator>Perec-Matysiak, Agnieszka</dc:creator>
   <dc:creator>Leśniańska, Kinga</dc:creator>
   <dc:creator>Buńkowska-Gawlik, Katarzyna</dc:creator>

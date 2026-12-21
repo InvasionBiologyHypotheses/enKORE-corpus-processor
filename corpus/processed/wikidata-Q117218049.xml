@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS12061248</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q117218049</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q117218049</dc:identifier>
+  <dc:title>Plant Species’ Capacity for Range Shifts at the Habitat and Geographic Scales: A Trade-Off-Based Framework</dc:title>
+  <dc:creator>McNichol, Bailey H.</dc:creator>
+  <dc:creator>Russo, Sabrina E.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-03-09</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>range shift</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Climate change is causing rapid shifts in the abiotic and biotic environmental conditions experienced by plant populations, but we lack generalizable frameworks for predicting the consequences for species. These changes may cause individuals to become poorly matched to their environments, potentially inducing shifts in the distributions of populations and altering species’ habitat and geographic ranges. We present a trade-off-based framework for understanding and predicting whether plant species may undergo range shifts, based on ecological strategies defined by functional trait variation. We define a species’ capacity for undergoing range shifts as the product of its colonization ability and the ability to express a phenotype well-suited to the environment across life stages (phenotype–environment matching), which are both strongly influenced by a species’ ecological strategy and unavoidable trade-offs in function. While numerous strategies may be successful in an environment, severe phenotype–environment mismatches result in habitat filtering: propagules reach a site but cannot establish there. Operating within individuals and populations, these processes will affect species’ habitat ranges at small scales, and aggregated across populations, will determine whether species track climatic changes and undergo geographic range shifts. This trade-off-based framework can provide a conceptual basis for species distribution models that are generalizable across plant species, aiding in the prediction of shifts in plant species’ ranges in response to climate change.</dc:description>
+</oai_dc:dc>

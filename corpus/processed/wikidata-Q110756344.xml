@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PATHOGENS10101272</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110756344</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110756344</dc:identifier>
-  <dc:identifier>doi:10.3390/PATHOGENS10101272</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8539811</dc:identifier>
   <dc:title>Comparative Efficacy of State-of-the-Art and New Biological Stump Treatments in Forests Infested by the Native and the Alien Invasive Heterobasidion Species Present in Europe</dc:title>
   <dc:creator>Pellicciaro, Martina</dc:creator>
   <dc:creator>Lione, Guglielmo</dc:creator>

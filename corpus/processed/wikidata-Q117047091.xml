@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS15010212</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117047091</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117047091</dc:identifier>
-  <dc:identifier>doi:10.3390/RS15010212</dc:identifier>
   <dc:title>The Use of an Airborne Laser Scanner for Rapid Identification of Invasive Tree Species Acer negundo in Riparian Forests</dc:title>
   <dc:creator>Mielczarek, Dominik</dc:creator>
   <dc:creator>Sikorski, Piotr</dc:creator>
@@ -12,8 +12,8 @@
   <dc:creator>Chormański, Jarosław</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-12-30</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>Acer negundo</dc:subject>
   <dc:subject>invasive tree</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>forest invasion</dc:subject>

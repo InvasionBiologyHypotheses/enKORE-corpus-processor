@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0134032</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q35719299</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q35719299</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0134032</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517755</dc:identifier>
   <dc:title>Aerial Prefeeding Followed by Ground Based Toxic Baiting for More Efficient and Acceptable Poisoning of Invasive Small Mammalian Pests</dc:title>
   <dc:creator>Morgan, David</dc:creator>
   <dc:creator>Warburton, Bruce</dc:creator>

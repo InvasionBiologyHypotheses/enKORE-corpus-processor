@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1002/ECE3.2799</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q37740290</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q37740290</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5383480</dc:identifier>
+  <dc:title>Ecological application of biotic resistance to control the invasion of an invasive plant, Ageratina altissima</dc:title>
+  <dc:creator>Byun, Chaeho</dc:creator>
+  <dc:creator>Lee, Eun Ju</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-03-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>biotic resistance</dc:subject>
+  <dc:subject>Ageratina altissima</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>invasion resistance</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Biotic resistance is the ability of species in a community to limit the invasion of other species. However, biotic resistance is not widely used to control invasive plants. Experimental, functional, and modeling approaches were combined to investigate the processes of invasion by Ageratina altissima (white snakeroot) , a model invasive species in South Korea. We hypothesized that (1) functional group identity would be a good predictor of biotic resistance to A. altissima , whereas a species identity effect would be redundant within a functional group, and (2) mixtures of species would be more resistant to invasion than monocultures. We classified 37 species of native plants into three functional groups based on seven functional traits. The classification of functional groups was based primarily on differences in life longevity and woodiness. A competition experiment was conducted based on an additive competition design with A. altissima and monocultures or mixtures of resident plants. As an indicator of biotic resistance, we calculated a relative competition index ( RCI avg ) based on the average performance of A. altissima in a competition treatment compared with that of the control where only seeds of A. altissima were sown. To further explain the effect of diversity, we tested several diversity–interaction models. In monoculture treatments, RCI avg of resident plants was significantly different among functional groups but not within each functional group. Fast‐growing annuals ( FG 1) had the highest RCI avg , suggesting priority effects (niche pre‐emption). RCI avg of resident plants was significantly greater in a mixture than in a monoculture. According to the diversity–interaction models, species interaction patterns in mixtures were best described by interactions between functional groups, which implied niche partitioning. Functional group identity and diversity of resident plant communities were good indicators of biotic resistance to invasion by introduced A. altissima , with the underlying mechanisms likely niche pre‐emption and niche partitioning. This method has most potential in assisted restoration contexts, where there is a desire to reintroduce natives or boost their population size due to some previous level of degradation.</dc:description>
+</oai_dc:dc>

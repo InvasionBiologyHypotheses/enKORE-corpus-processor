@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8070246</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56330997</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56330997</dc:identifier>
-  <dc:identifier>doi:10.3390/F8070246</dc:identifier>
   <dc:title>Teams at Their Core: Implementing an “All LANDS Approach to Conservation” Requires Focusing on Relationships, Teamwork Process, and Communications</dc:title>
   <dc:creator>Jacobs, Kasey</dc:creator>
   <dc:type>journal article</dc:type>
@@ -11,4 +11,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>teamwork</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The U.S. Forest Service has found itself in an era of intense human activity, a changing climate; development and loss of open space; resource consumption; and problematic introduced species; and diversity in core beliefs and values. These challenges test our task-relevant maturity and the ability and willingness to meet the growing demands for services. The Forest Service is now on a transformative campaign to improve abilities and meet these challenges. The “All-Lands Approach to Conservation” brings agencies, organizations, landowners and stakeholders together across boundaries to decide on common goals for the landscapes they share. This approach is part of a larger transformation occurring in the American Conservation Movement where large-scale conservation partnerships possibly define the fourth or contemporary era. The intent of this communication is to present one perspective of what large-scale conservation partnerships should include, namely an emphasis on rethinking what leadership looks like in a collaborative context, relational governance, cooperative teamwork procedures, and communications.</dc:description>
 </oai_dc:dc>

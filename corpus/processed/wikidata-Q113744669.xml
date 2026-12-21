@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PSTR.0000027</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q113744669</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q113744669</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PSTR.0000027</dc:identifier>
   <dc:title>Realizing UN decade on ecosystem restoration through a nature-based approach: A case review of management of biological invasions in protected areas</dc:title>
   <dc:creator>Munishi, Linus</dc:creator>
   <dc:creator>Ngondya, Issakwisa B.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-08-18</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>disturbance hypothesis</dc:subject>
   <dc:subject>wikidata.org/entity/Q115794757</dc:subject>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1098/RSOS.180339</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q58804720</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q58804720</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124139</dc:identifier>
+  <dc:title>Resistance is futile: lack of predator switching and a preference for native prey predict the success of an invasive prey species</dc:title>
+  <dc:creator>Cuthbert, Ross N</dc:creator>
+  <dc:creator>Cuthbert, Ross N.</dc:creator>
+  <dc:creator>Dickey, James W E</dc:creator>
+  <dc:creator>Dickey, James W. E.</dc:creator>
+  <dc:creator>McMorrow, Clare</dc:creator>
+  <dc:creator>Laverty, Ciaran</dc:creator>
+  <dc:creator>Laverty, Ciaran</dc:creator>
+  <dc:creator>Dick, Jaimie T A</dc:creator>
+  <dc:creator>Dick, Jaimie T. A.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2018-08-01</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://royalsociety.org/journals/ethics-policies/data-sharing-mining/</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>predator–prey system</dc:subject>
+  <dc:subject>invasive prey</dc:subject>
+  <dc:subject>native prey</dc:subject>
+  <dc:subject>prey switching</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>The Royal Society</dc:publisher>
+</oai_dc:dc>

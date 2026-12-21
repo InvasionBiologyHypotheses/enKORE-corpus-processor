@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/11263504.2014.913730</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56419622</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56419622</dc:identifier>
-  <dc:identifier>doi:10.1080/11263504.2014.913730</dc:identifier>
   <dc:title>The impact of human pressure on landscape patterns and plant species richness in Mediterranean coastal dunes</dc:title>
   <dc:creator>Malavasi, M.</dc:creator>
   <dc:creator>Santoro, R.</dc:creator>
@@ -18,5 +18,6 @@
   <dc:subject>invasion impact</dc:subject>
   <dc:subject>coastal invasion</dc:subject>
   <dc:subject>landscape pattern</dc:subject>
-  <dc:publisher>Informa UK Limited</dc:publisher>
+  <dc:subject>coastal dune</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
 </oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS11090629</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q99548741</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q99548741</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS11090629</dc:identifier>
   <dc:title>Diapause Regulation in Newly Invaded Environments: Termination Timing Allows Matching Novel Climatic Constraints in the Box Tree Moth, Cydalima perspectalis (Lepidoptera: Crambidae)</dc:title>
   <dc:creator>Poitou, Laura</dc:creator>
   <dc:creator>Bras, Audrey</dc:creator>
@@ -17,7 +17,6 @@
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Cydalima perspectalis</dc:subject>
-  <dc:subject>Lepidoptera</dc:subject>
   <dc:subject>Crambidae</dc:subject>
   <dc:subject>diapause</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

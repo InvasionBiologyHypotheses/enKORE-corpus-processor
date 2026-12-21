@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8100369</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111153349</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111153349</dc:identifier>
-  <dc:identifier>doi:10.3390/F8100369</dc:identifier>
   <dc:title>Buying Time: Preliminary Assessment of Biocontrol in the Recovery of Native Forest Vegetation in the Aftermath of the Invasive Emerald Ash Borer</dc:title>
   <dc:creator>Margulies, Elan</dc:creator>
   <dc:creator>Bauer, Leah</dc:creator>
@@ -14,4 +14,5 @@
   <dc:subject>biocontrol</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Introduced forest pests have become one of the major threats to forests, and biological control is one of the few environmentally acceptable management practices. Assessing the impacts of a biocontrol program includes evaluating the establishment of biocontrol agents, the control of target pest, the impact on the affected organism, and the indirect impacts that the biocontrol agent may have on the whole community. We assessed the recovery of forest vegetation following the mortality of ash trees caused by the invasive emerald ash borer (EAB) pest in forest stands where biocontrol agents were released or not. We used a multilevel framework to evaluate potential indirect effects of the biocontrol agents on native forest seedlings. Our results showed a higher number of ash saplings where increasing numbers of the dominant EAB biocontrol agent were released, while the number of invasive and weedy saplings was negatively associated with the number of ash saplings, and the density of native seedlings was negatively associated with invasive and weedy saplings. The protection of ash saplings by the biocontrol agent may help native recruitment during forest transition by supporting the growth of native hardwood seedlings over invasive and weedy species. These results show that research on the efficacy of EAB biocontrol should include all ash size classes and the community dynamics of co-occurring species.</dc:description>
 </oai_dc:dc>

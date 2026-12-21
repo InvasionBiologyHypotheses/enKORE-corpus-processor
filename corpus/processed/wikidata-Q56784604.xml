@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/09670870400028326</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56784604</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56784604</dc:identifier>
-  <dc:identifier>doi:10.1080/09670870400028326</dc:identifier>
   <dc:title>Liriomyza sativae(Diptera: Agromyzidae), an invasive species in South-East Asia: Studies on its biology in northern Vietnam</dc:title>
   <dc:creator>Hofsvang, Trond</dc:creator>
   <dc:creator>Snøan, Berit</dc:creator>
@@ -17,7 +17,6 @@
   <dc:subject>Liriomyza sativae</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Vietnam</dc:subject>
-  <dc:subject>Diptera</dc:subject>
   <dc:subject>Agromyzidae</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>Informa UK Limited</dc:publisher>

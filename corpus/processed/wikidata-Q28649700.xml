@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1002/ECE3.1274</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q28649700</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q28649700</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4267865</dc:identifier>
+  <dc:title>A phylogenetic analysis of the British flora sheds light on the evolutionary and ecological factors driving plant invasions</dc:title>
+  <dc:creator>Lim, Junying</dc:creator>
+  <dc:creator>Crawley, Mick J.</dc:creator>
+  <dc:creator>De Vere, Natasha</dc:creator>
+  <dc:creator>Rich, Tim</dc:creator>
+  <dc:creator>Savolainen, Vincent</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2014-11</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/3.0/</dc:rights>
+  <dc:subject>Darwin's naturalization hypothesis</dc:subject>
+  <dc:subject>wikidata.org/entity/Q116193385</dc:subject>
+  <dc:subject>hypothesis:Darwin's naturalization hypothesis</dc:subject>
+  <dc:subject>hypothesis:wikidata.org/entity/Q116193385</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>phylogenetics</dc:subject>
+  <dc:subject>invasion genetics</dc:subject>
+  <dc:subject>plant invasion</dc:subject>
+  <dc:subject>molecular phylogenetics</dc:subject>
+  <dc:subject>functional trait</dc:subject>
+  <dc:subject>British flora</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Darwin's naturalization hypothesis predicts that invasive species should perform better in their novel range in the absence of close relatives in the native flora due to reduced competition. Evidence from recent taxonomic and phylogenetic‐based studies, however, is equivocal. We test Darwin's naturalization hypothesis at two different spatial scales using a fossil‐dated molecular phylogenetic tree of the British native and alien flora (ca. 1600 species) and extensive, fine‐scale survey data from the 1998 Countryside Survey. At both landscape and local scales, invasive species were neither significantly more nor less related to the native flora than their non‐invasive alien counterparts. Species invasiveness was instead correlated with higher nitrogen and moisture preference, but not other life history traits such as life‐form and height. We argue that invasive species spread in Britain is hence more likely determined by changes in land use and other anthropogenic factors, rather than evolutionary history.Synthesis. The transition from non‐invasive to invasive is not related to phylogenetic distinctiveness to the native community, but instead to their environmental preferences. Therefore, combating biological invasions in the Britain and other industrialized countries need entirely different strategies than in more natural environments.</dc:description>
+</oai_dc:dc>

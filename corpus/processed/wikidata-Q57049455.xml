@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F9030117</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q57049455</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q57049455</dc:identifier>
-  <dc:identifier>doi:10.3390/F9030117</dc:identifier>
   <dc:title>Pine Plantations and Invasion Alter Fuel Structure and Potential Fire Behavior in a Patagonian Forest-Steppe Ecotone</dc:title>
   <dc:creator>Paritsis, Juan</dc:creator>
   <dc:creator>Landesmann, Jennifer</dc:creator>
@@ -24,4 +24,5 @@
   <dc:subject>ecotone</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Planted and invading non-native plant species can alter fire regimes through changes in fuel loads and in the structure and continuity of fuels, potentially modifying the flammability of native plant communities. Such changes are not easily predicted and deserve system-specific studies. In several regions of the southern hemisphere, exotic pines have been extensively planted in native treeless areas for forestry purposes and have subsequently invaded the native environments. However, studies evaluating alterations in flammability caused by pines in Patagonia are scarce. In the forest-steppe ecotone of northwestern Patagonia, we evaluated fine fuels structure and simulated fire behavior in the native shrubby steppe, pine plantations, pine invasions, and mechanically removed invasions to establish the relative ecological vulnerability of these forestry and invasion scenarios to fire. We found that pine plantations and their subsequent invasion in the Patagonian shrubby steppe produced sharp changes in fine fuel amount and its vertical and horizontal continuity. These changes in fuel properties have the potential to affect fire behavior, increasing fire intensity by almost 30 times. Pruning of basal branches in plantations may substantially reduce fire hazard by lowering the probability of fire crowning, and mechanical removal of invasion seems effective in restoring original fuel structure in the native community. The current expansion of pine plantations and subsequent invasions acting synergistically with climate warming and increased human ignitions warrant a highly vulnerable landscape in the near future for northwestern Patagonia if no management actions are undertaken.</dc:description>
 </oai_dc:dc>

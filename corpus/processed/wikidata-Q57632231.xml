@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F9070381</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q57632231</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q57632231</dc:identifier>
-  <dc:identifier>doi:10.3390/F9070381</dc:identifier>
   <dc:title>Native and Invasive Woody Species Differentially Respond to Forest Edges and Forest Successional Age</dc:title>
   <dc:creator>Dillon, Whalen</dc:creator>
   <dc:creator>Lieurance, Deah</dc:creator>
@@ -16,4 +16,5 @@
   <dc:subject>forest invasion</dc:subject>
   <dc:subject>woodland edge</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Forest fragmentation can promote non-native plant invasions by increasing invasive plant seed dispersal and resource availability along edges. These effects can vary based on forest age and may be influenced by differences in traits of native and invasive plant species. To determine how native versus invasive plant species respond to forest edges and forest successional age, we experimentally evaluated germination, survival, and growth of three native and three invasive woody plant species in eastern USA forests. Across all species, increasing distance from the edge resulted in more germination and less seedling growth, but had no effect on seedling survival. Generally, seedling growth was greater in younger forests and invasive species outperformed native species; however, there were significant species-specific differences in performance. For example, among native species, spicebush had poor growth performance but high survival, while redbud had low germination but high growth performance and survival. By contrast, the invasive privet and autumn olive produced more biomass with high relative growth rates, and autumn olive had exceptionally high germination but the lowest survival. Overall, our results suggest that while there are some general characteristics of invasive species, species-specific traits may better inform management strategies and improve predictions about biological invasions along forest edges.</dc:description>
 </oai_dc:dc>

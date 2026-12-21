@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1093/BIOSCI/BIAE093</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q130735544</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q130735544</dc:identifier>
+  <dc:title>A conceptual classification scheme of invasion science</dc:title>
+  <dc:creator>Musseau, Camille L</dc:creator>
+  <dc:creator>Bernard-Verdier, Maud</dc:creator>
+  <dc:creator>Heger, Tina</dc:creator>
+  <dc:creator>Skopeteas, Leonidas H</dc:creator>
+  <dc:creator>Strasiewsky, David</dc:creator>
+  <dc:creator>Mietchen, Daniel</dc:creator>
+  <dc:creator>Jeschke, Jonathan M</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2024-10-26</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>theme:invasion impact</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q112148709</dc:subject>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:subject>invasion impact</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:subject>meta-invasion science</dc:subject>
+  <dc:subject>introduction pathway</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>biological invasion</dc:subject>
+  <dc:subject>invasion science</dc:subject>
+  <dc:publisher>Oxford University Press (OUP)</dc:publisher>
+  <dc:description>In the era of big data and global biodiversity decline, there is a pressing need to transform data and information into findable and actionable knowledge. We propose a conceptual classification scheme for invasion science that goes beyond hypothesis networks and allows to organize publications and data sets, guide research directions, and identify knowledge gaps. Combining expert knowledge with literature analysis, we identified five major research themes in this field: introduction pathways, invasion success and invasibility, impacts of invasion, managing biological invasions, and meta-invasion science. We divided these themes into 10 broader research questions and linked them to 39 major hypotheses forming the theoretical foundation of invasion science. As artificial intelligence advances, such classification schemes will become important references for organizing scientific information. Our approach can be extended to other research fields, fostering cross-disciplinary connections to leverage the scientific knowledge needed to address Anthropocene challenges.</dc:description>
+</oai_dc:dc>

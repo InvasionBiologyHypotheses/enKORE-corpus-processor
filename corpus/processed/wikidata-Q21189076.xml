@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/ZOOKEYS.412.6587</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q21189076</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q21189076</dc:identifier>
-  <dc:identifier>doi:10.3897/ZOOKEYS.412.6587</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042697</dc:identifier>
   <dc:title>The invasion history, distribution and colour pattern forms of the harlequin ladybird beetle Harmonia axyridis (Pall.) (Coleoptera, Coccinellidae) in Slovakia, Central Europe</dc:title>
   <dc:creator>Panigaj, Lubomír</dc:creator>
   <dc:creator>Zach, Peter</dc:creator>
@@ -17,11 +18,10 @@
   <dc:date>2014-05-29</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>beetles</dc:subject>
+  <dc:subject>beetle</dc:subject>
   <dc:subject>Harmonia axyridis</dc:subject>
   <dc:subject>Slovakia</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Coccinellidae</dc:subject>
   <dc:subject>biotic invasion pattern</dc:subject>
   <dc:subject>Central Europe</dc:subject>
   <dc:subject>invasion history</dc:subject>

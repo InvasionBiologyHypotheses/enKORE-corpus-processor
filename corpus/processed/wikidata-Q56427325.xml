@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F6093075</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56427325</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56427325</dc:identifier>
-  <dc:identifier>doi:10.3390/F6093075</dc:identifier>
   <dc:title>A High-Resolution Map of Emerald Ash Borer Invasion Risk for Southern Central Europe</dc:title>
   <dc:creator>Valenta, Viktoria</dc:creator>
   <dc:creator>Moser, Dietmar</dc:creator>
@@ -20,4 +20,5 @@
   <dc:subject>Central Europe</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Ash species (Fraxinus spp.) in Europe are threatened by the Emerald Ash Borer (Agrilus planipennis, EAB), an invasive wood boring beetle native to East Asia and currently spreading from European Russia westwards. Based on a high-resolution habitat distribution map (grid cell size: 25 × 25 m) and data on distribution and abundance of Common Ash (Fraxinus excelsior), the most widespread and highly susceptive host species of EAB in Europe, we assess the spatial distribution of EAB invasion risks for southern Central Europe (Austria, Switzerland, Liechtenstein, southern Germany, South Tyrol). We found highest F. excelsior abundance and thus invasion risks in extensive lowland floodplain forests, medium risks in zonal lowland forests and low risks in upper montane and subalpine forests. Based on average velocities of spread in Russia (13–31 km/year) and North America (2.5–80 km/year) from flight and human-assisted transport, EAB is likely to cover the distance (1500 km) between its current range edge in western Russia and the eastern border of the study region within few decades. However, secondary spread by infested wood products make earlier introductions likely. The high susceptibility and mortality of F. excelsior leave no doubt that this beetle will become a major forest pest once it reaches Central Europe. Therefore, developing and testing management approaches with the aim to halt or at least slow down the invasion of EAB in Europe have to be pursued with great urgency.</dc:description>
 </oai_dc:dc>

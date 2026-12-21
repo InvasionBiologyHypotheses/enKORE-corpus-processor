@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F6062109</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56433378</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56433378</dc:identifier>
-  <dc:identifier>doi:10.3390/F6062109</dc:identifier>
   <dc:title>Temporal Trends of Ecosystem Development on Different Site Types in Reclaimed Boreal Forests</dc:title>
   <dc:creator>Pinno, Bradley</dc:creator>
   <dc:creator>Hawkes, Virgil</dc:creator>
@@ -14,4 +14,5 @@
   <dc:subject>taiga</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Forest development after land reclamation in the oil sands mining region of northern Alberta, Canada was assessed using long-term monitoring plots from both reclaimed and natural forests. The metrics of ecosystem development analyzed included measures of plant community structure and composition and soil nutrient availability. Early seral reclamation plots were grouped by site type (dry and moist-rich) and age categories, and these were compared with mature natural forests. There were few significant differences in ecosystem metrics between reclamation site types, but natural stands showed numerous significant differences between site types. Over time, there were significant changes in most plant community metrics such as species richness and cover of plant community groups (e.g., forbs, shrubs, and non-native species), but these were still substantially different from mature forests 20 years after reclamation. Available soil nitrogen did not change over time or by reclamation site type but available soil phosphorus did, suggesting that phosphorus may be a more suitable indicator of ecosystem development. The significant temporal changes in these reclaimed ecosystems indicate that studies of ecosystem establishment and development on reclaimed areas should be conducted over the long-term, emphasizing the utility of monitoring using long-term plot networks.</dc:description>
 </oai_dc:dc>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.21203/RS.3.RS-4285615/V1</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q128158653</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q128158653</dc:identifier>
+  <dc:identifier>http://dx.doi.org/10.21203/rs.3.rs-4285615/v1</dc:identifier>
+  <dc:title>Stage dependence of Elton’s biotic resistance hypothesis of biological invasion</dc:title>
+  <dc:creator>Guo, Wen-Yong</dc:creator>
+  <dc:creator>Guo, Kun</dc:creator>
+  <dc:creator>Pyšek, Petr</dc:creator>
+  <dc:creator>Chytry, Milan</dc:creator>
+  <dc:creator>Divíšek, Jan</dc:creator>
+  <dc:creator>Sychrová, Martina</dc:creator>
+  <dc:creator>Lososová, Zdeňka</dc:creator>
+  <dc:creator>Kleunen, Mark</dc:creator>
+  <dc:creator>Pierce, Simon</dc:creator>
+  <dc:type>text</dc:type>
+  <dc:date>2024-04-26</dc:date>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>biotic resistance hypothesis</dc:subject>
+  <dc:subject>wikidata.org/entity/Q108374968</dc:subject>
+  <dc:subject>hypothesis:biotic resistance hypothesis</dc:subject>
+  <dc:subject>hypothesis:wikidata.org/entity/Q108374968</dc:subject>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Elton’s biotic resistance hypothesis posits that species-rich communities are more resistant to invasion. Yet, there is evidence that species richness alone may not fully explain community resistance, as phylogenetic and functional richness, along with environmental factors and human-induced disturbances, also play pivotal roles. Additionally, it remains unknown how these factors collectively affect plant invasion as alien species progress along the introduction-naturalization-invasion continuum. For 12,056 local plant communities of Central Europe, we investigate how these factors affect the presence and richness of alien species at different stages along the invasion continuum. Our study reveals varying effects of these factors on the presence and richness of alien species at different invasion stages, highlighting the complexity of the invasion process. Specifically, we demonstrate although species richness and functional richness of resident communities had mostly negative effects on alien species presence and richness, the strength and sometimes also direction of these effects varied along the continuum. By uncovering the stage-dependent effects of these factors, our study not only offers a more nuanced understanding of Elton’s biotic resistance hypothesis but also suggests that other invasion hypotheses should be carefully revisited given their potential stage-dependent nature.</dc:description>
+</oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS12061406</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q118138116</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q118138116</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS12061406</dc:identifier>
   <dc:title>Increased Leaf Bacterial Network Complexity along the Native Plant Diversity Gradient Facilitates Plant Invasion?</dc:title>
   <dc:creator>Du, Xiang-Deng</dc:creator>
   <dc:creator>Wang, Jiang</dc:creator>
@@ -14,6 +14,7 @@
   <dc:creator>Ge, Yuan</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2023-03-22</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>plant diversity</dc:subject>
   <dc:subject>plant invasion</dc:subject>

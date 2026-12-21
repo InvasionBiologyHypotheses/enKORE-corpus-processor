@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41559-018-0548-9</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q57616610</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q57616610</dc:identifier>
-  <dc:identifier>doi:10.1038/S41559-018-0548-9</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969572</dc:identifier>
   <dc:title>The ash dieback invasion of Europe was founded by two genetically divergent individuals</dc:title>
   <dc:creator>McMullan, Mark</dc:creator>
   <dc:creator>Rafiqi, Maryam</dc:creator>
@@ -43,5 +44,5 @@
   <dc:subject>dieback</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
-  <dc:description>AbstractAccelerating international trade and climate change make pathogen spread an increasing concern. Hymenoscyphus fraxineus, the causal agent of ash dieback, is a fungal pathogen that has been moving across continents and hosts from Asian to European ash. Most European common ash trees (Fraxinus excelsior) are highly susceptible to H._fraxineus, although a minority (~5%) have partial resistance to dieback. Here, we assemble and annotate a H._fraxineus draft genome, which approaches chromosome scale. Pathogen genetic diversity across Europe and in Japan, reveals a strong bottleneck in Europe, though a signal of adaptive diversity remains in key host interaction genes. We find that the European population was founded by two divergent haploid individuals. Divergence between these haplotypes represents the ancestral polymorphism within a large source population. Subsequent introduction from this source would greatly increase adaptive potential of the pathogen. Thus, further introgression of H._fraxineus into Europe represents a potential threat and Europe-wide biological security measures are needed to manage this disease.</dc:description>
+  <dc:description>Accelerating international trade and climate change make pathogen spread an increasing concern. Hymenoscyphus fraxineus , the causal agent of ash dieback, is a fungal pathogen that has been moving across continents and hosts from Asian to European ash. Most European common ash trees ( Fraxinus excelsior ) are highly susceptible to H. fraxineus , although a minority (~5%) have partial resistance to dieback. Here, we assemble and annotate a H. fraxineus draft genome, which approaches chromosome scale. Pathogen genetic diversity across Europe and in Japan, reveals a strong bottleneck in Europe, though a signal of adaptive diversity remains in key host interaction genes. We find that the European population was founded by two divergent haploid individuals. Divergence between these haplotypes represents the ancestral polymorphism within a large source population. Subsequent introduction from this source would greatly increase adaptive potential of the pathogen. Thus, further introgression of H. fraxineus into Europe represents a potential threat and Europe-wide biological security measures are needed to manage this disease.</dc:description>
 </oai_dc:dc>

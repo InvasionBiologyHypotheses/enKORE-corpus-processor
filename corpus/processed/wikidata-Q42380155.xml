@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41467-017-01067-5</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q42380155</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q42380155</dc:identifier>
-  <dc:identifier>doi:10.1038/S41467-017-01067-5</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5647321</dc:identifier>
   <dc:title>Echinochloa crus-galli genome analysis provides insight into its adaptation and invasiveness as a weed</dc:title>
   <dc:creator>Guo, Longbiao</dc:creator>
   <dc:creator>Qiu, Jie</dc:creator>
@@ -39,7 +40,7 @@
   <dc:creator>Okada, Kazunori</dc:creator>
   <dc:creator>Kim, Do-Soon</dc:creator>
   <dc:creator>Cai, Daguang</dc:creator>
-  <dc:creator>Zhang, Chu-Long</dc:creator>
+  <dc:creator>Zhang, Chu Long</dc:creator>
   <dc:creator>Lou, Yonggen</dc:creator>
   <dc:creator>Qian, Qian</dc:creator>
   <dc:creator>Yamaguchi, Hirofumi</dc:creator>
@@ -56,5 +57,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasiveness</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
-  <dc:description>AbstractBarnyardgrass (Echinochloa crus-galli) is a pernicious weed in agricultural fields worldwide. The molecular mechanisms underlying its success in the absence of human intervention are presently unknown. Here we report a draft genome sequence of the hexaploid species E. crus-galli, i.e., a 1.27_Gb assembly representing 90.7% of the predicted genome size. An extremely large repertoire of genes encoding cytochrome P450 monooxygenases and glutathione S-transferases associated with detoxification are found. Two gene clusters involved in the biosynthesis of an allelochemical 2,4-dihydroxy-7-methoxy-1,4-benzoxazin-3-one (DIMBOA) and a phytoalexin momilactone A are found in the E. crus-galli genome, respectively. The allelochemical DIMBOA gene cluster is activated in response to co-cultivation with rice, while the phytoalexin momilactone A gene cluster specifically to infection by pathogenic Pyricularia oryzae. Our results provide a new understanding of the molecular mechanisms underlying the extreme adaptation of the weed.</dc:description>
+  <dc:description>Barnyardgrass ( Echinochloa crus-galli ) is a pernicious weed in agricultural fields worldwide. The molecular mechanisms underlying its success in the absence of human intervention are presently unknown. Here we report a draft genome sequence of the hexaploid species E. crus-galli , i.e., a 1.27 Gb assembly representing 90.7% of the predicted genome size. An extremely large repertoire of genes encoding cytochrome P450 monooxygenases and glutathione S-transferases associated with detoxification are found. Two gene clusters involved in the biosynthesis of an allelochemical 2,4-dihydroxy-7-methoxy-1,4-benzoxazin-3-one (DIMBOA) and a phytoalexin momilactone A are found in the E. crus-galli genome, respectively. The allelochemical DIMBOA gene cluster is activated in response to co-cultivation with rice, while the phytoalexin momilactone A gene cluster specifically to infection by pathogenic Pyricularia oryzae . Our results provide a new understanding of the molecular mechanisms underlying the extreme adaptation of the weed.</dc:description>
 </oai_dc:dc>

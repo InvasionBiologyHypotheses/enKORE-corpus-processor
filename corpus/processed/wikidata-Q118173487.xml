@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3389/FMICB.2022.1064451</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q118173487</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q118173487</dc:identifier>
+  <dc:title>Modeling current geographic distribution and future range shifts of Sanghuangporus under multiple climate change scenarios in China</dc:title>
+  <dc:creator>Chen, Jia-He</dc:creator>
+  <dc:creator>Shen, Shan</dc:creator>
+  <dc:creator>Zhou, Li-Wei</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-12-01</dc:date>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>climate change</dc:subject>
+  <dc:subject>range shift</dc:subject>
+  <dc:publisher>Frontiers Media SA</dc:publisher>
+  <dc:description>The genus Sanghuangporus is well-known for its edible and medicinal values. In this study, the most comprehensive occurrence records of Sanghuangporus with accurate species identification are subjected to MaxEnt, to model the current geographic distribution and future range shifts under multiple climate change scenarios in China. The current potential distribution model of Sanghuangporus is excellently predicted as indicated by the value of Area Under Receiver Operator Characteristic Curve. The current potential distribution basically corresponds to the known occurrence records of Sanghuangporus , and provides clues to new suitable habitats. The critical environmental variables to the distribution are annual precipitation, host plant, annual mean temperature and elevation. Host plant is not the most critical contribution to the model, but it indeed plays a decisive role in restricting the distribution of Sanghuangporus . This role is further confirmed by the distribution area of the highly suitable habitat increasing by 155.468%, when excluding host plant from environmental variables. For future scenarios, generally the area of highly suitable habitat for Sanghuangporus extremely increases, but the locations do not change a lot. In conclusion, this study provides important ecological information for the utilization and conservation of the edible and medicinal fungus Sanghuangporus .</dc:description>
+</oai_dc:dc>

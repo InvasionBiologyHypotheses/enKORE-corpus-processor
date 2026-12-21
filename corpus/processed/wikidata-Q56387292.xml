@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS8070524</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56387292</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56387292</dc:identifier>
-  <dc:identifier>doi:10.3390/RS8070524</dc:identifier>
   <dc:title>Mapping Presence and Predicting Phenological Status of Invasive Buffelgrass in Southern Arizona Using MODIS, Climate and Citizen Science Observation Data</dc:title>
   <dc:creator>Wallace, Cynthia</dc:creator>
   <dc:creator>Walker, Jessica</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>citizen science</dc:subject>
   <dc:subject>phenology</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The increasing spread and abundance of an invasive perennial grass, buffelgrass (Pennisetum ciliare), represents a critical threat to the native vegetation communities of the Sonoran desert in southern Arizona, USA, where buffelgrass eradication is a high priority for resource managers. Herbicidal treatment of buffelgrass is most effective when the vegetation is actively growing, but the remoteness of infestations and the erratic timing and length of the species’ growth periods confound effective treatment. The goal of our research is to promote buffelgrass management by using remote sensing data to detect where the invasive plants are located and when they are photosynthetically active. We integrated citizen scientist observations of buffelgrass phenology in the Tucson, Arizona area with PRISM precipitation data, eight-day composites of 250-m Moderate-resolution Imaging Spectroradiometer (MODIS) satellite imagery, and aerially-mapped polygons of buffelgrass presence to understand dynamics and relationships between precipitation and the timing and amount of buffelgrass greenness from 2011 to 2013. Our results show that buffelgrass responds quickly to antecedent rainfall: in pixels containing buffelgrass, higher correlations (R2 &gt; 0.5) typically occur after two cumulative eight-day periods of rain, whereas in pixels dominated by native vegetation, four prior 8-day periods are required to reach that threshold. Using the new suite of phenometrics introduced here—Climate Landscape Response metrics—we accurately predicted the location of 49% to 55% of buffelgrass patches in Saguaro National Park. These metrics and the suggested guidelines for their use can be employed by resource managers to treat buffelgrass during optimal time periods.</dc:description>
 </oai_dc:dc>

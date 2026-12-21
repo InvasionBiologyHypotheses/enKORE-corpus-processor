@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F13020273</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q113205978</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q113205978</dc:identifier>
-  <dc:identifier>doi:10.3390/F13020273</dc:identifier>
   <dc:title>Non-Native Forest Tree Species in Europe: The Question of Seed Origin in Afforestation</dc:title>
   <dc:creator>Alizoti, Paraskevi</dc:creator>
   <dc:creator>Bastien, Jean-Charles</dc:creator>
@@ -23,7 +23,7 @@
   <dc:creator>Fernández, Manuel</dc:creator>
   <dc:creator>Frýdl, Josef</dc:creator>
   <dc:creator>Karlsson, Bo</dc:creator>
-  <dc:creator>Keser_, Zsolt</dc:creator>
+  <dc:creator>Keserű, Zsolt</dc:creator>
   <dc:creator>Kormutak, Andrej</dc:creator>
   <dc:creator>Lavnyy, Vasyl</dc:creator>
   <dc:creator>Maaten, Tiit</dc:creator>
@@ -34,7 +34,7 @@
   <dc:creator>Petkova, Krasimira</dc:creator>
   <dc:creator>Popov, Emil Borissov</dc:creator>
   <dc:creator>Rousi, Matti</dc:creator>
-  <dc:creator>Stojnić, Sr_an Milenko</dc:creator>
+  <dc:creator>Stojnić, Srđan Milenko</dc:creator>
   <dc:creator>Tsvetkov, Ivaylo</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-02-09</dc:date>

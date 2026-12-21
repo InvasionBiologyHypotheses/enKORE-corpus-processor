@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1093/INFDIS/JIR730</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q35628669</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q35628669</dc:identifier>
-  <dc:identifier>doi:10.1093/INFDIS/JIR730</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3244367</dc:identifier>
   <dc:title>Impact of more than a decade of pneumococcal conjugate vaccine use on carriage and invasive potential in Native American communities</dc:title>
   <dc:creator>Scott, Jennifer R</dc:creator>
   <dc:creator>Millar, Eugene V</dc:creator>

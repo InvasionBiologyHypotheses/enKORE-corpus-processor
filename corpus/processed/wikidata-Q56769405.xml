@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/01426391003746523</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56769405</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56769405</dc:identifier>
-  <dc:identifier>doi:10.1080/01426391003746523</dc:identifier>
   <dc:title>Conflicts between Perception and Reality in the Management of Alien Species in Forest Ecosystems: A Norwegian Case Study</dc:title>
   <dc:creator>Lundberg, Anders</dc:creator>
   <dc:type>journal article</dc:type>
@@ -15,5 +15,6 @@
   <dc:subject>introduced species</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>forest invasion</dc:subject>
+  <dc:subject>forest management</dc:subject>
   <dc:publisher>Informa UK Limited</dc:publisher>
 </oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/14634988.2013.851592</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56479614</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56479614</dc:identifier>
-  <dc:identifier>doi:10.1080/14634988.2013.851592</dc:identifier>
   <dc:title>Fish diversity, community structure and ecological integrity of the tropical River Ganges, India</dc:title>
   <dc:creator>Das, M. K.</dc:creator>
   <dc:creator>Sharma, A. P.</dc:creator>
@@ -22,5 +22,4 @@
   <dc:subject>ecosystem health</dc:subject>
   <dc:subject>aquatic ecosystem</dc:subject>
   <dc:subject>community structure</dc:subject>
-  <dc:publisher>Michigan State University Press</dc:publisher>
 </oai_dc:dc>

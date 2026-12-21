@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1002/ECS2.1979</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q56962771</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q56962771</dc:identifier>
+  <dc:title>Optimal control of an invasive species using a reaction-diffusion model and linear programming</dc:title>
+  <dc:creator>Bonneau, Mathieu</dc:creator>
+  <dc:creator>Johnson, Fred A.</dc:creator>
+  <dc:creator>Smith, Brian J.</dc:creator>
+  <dc:creator>Romagosa, Christina M.</dc:creator>
+  <dc:creator>Martin, Julien</dc:creator>
+  <dc:creator>Mazzotti, Frank J.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-10</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/3.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>linear programming</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Managing an invasive species is particularly challenging as little is generally known about the species’ biological characteristics in its new habitat. In practice, removal of individuals often starts before the species is studied to provide the information that will later improve control. Therefore, the locations and the amount of control have to be determined in the face of great uncertainty about the species characteristics and with a limited amount of resources. We propose framing spatial control as a linear programming optimization problem. This formulation, paired with a discrete reaction‐diffusion model, permits calculation of an optimal control strategy that minimizes the remaining number of invaders for a fixed cost or that minimizes the control cost for containment or protecting specific areas from invasion. We propose computing the optimal strategy for a range of possible model parameters, representing current uncertainty on the possible invasion scenarios. Then, a best strategy can be identified depending on the risk attitude of the decision‐maker. We use this framework to study the spatial control of the Argentine black and white tegus (Salvator merianae) in South Florida. There is uncertainty about tegu demography and we considered several combinations of model parameters, exhibiting various dynamics of invasion. For a fixed one‐year budget, we show that the risk‐averse strategy, which optimizes the worst‐case scenario of tegus’ dynamics, and the risk‐neutral strategy, which optimizes the expected scenario, both concentrated control close to the point of introduction. A risk‐seeking strategy, which optimizes the best‐case scenario, focuses more on models where eradication of the species in a cell is possible and consists of spreading control as much as possible. For the establishment of a containment area, assuming an exponential growth we show that with current control methods it might not be possible to implement such a strategy for some of the models that we considered. Including different possible models allows an examination of how the strategy is expected to perform in different scenarios. Then, a strategy that accounts for the risk attitude of the decision‐maker can be designed.</dc:description>
+</oai_dc:dc>

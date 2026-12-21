@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1242/BIO.038281</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q64093693</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q64093693</dc:identifier>
-  <dc:identifier>doi:10.1242/BIO.038281</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6451341</dc:identifier>
   <dc:title>Transcriptomic analyses highlight the likely metabolic consequences of colonization of a cnidarian host by native or non-native Symbiodinium species</dc:title>
   <dc:creator>Lin, Mei-Fang</dc:creator>
   <dc:creator>Takahashi, Shunichi</dc:creator>
   <dc:creator>Forêt, Sylvain</dc:creator>
   <dc:creator>Davy, Simon K</dc:creator>
-  <dc:creator>Miller, David J.</dc:creator>
+  <dc:creator>Miller, David</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2019-03-27</dc:date>
   <dc:language>en</dc:language>

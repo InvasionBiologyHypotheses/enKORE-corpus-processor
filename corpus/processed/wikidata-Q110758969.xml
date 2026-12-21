@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1080/23766808.2021.1920298</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110758969</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110758969</dc:identifier>
-  <dc:identifier>doi:10.1080/23766808.2021.1920298</dc:identifier>
   <dc:title>Predation on the invasive swimming crab Charybdis hellerii (Crustacea, Decapoda) by Myrichthys ocellatus (Actinopterygii, Ophichthidae): the first record of consumption by a native fish</dc:title>
   <dc:creator>Siqueira, Matheus Araujo</dc:creator>
   <dc:creator>Laís Martins Vieira, Maria</dc:creator>
@@ -21,5 +21,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>native fish</dc:subject>
   <dc:subject>predation on invasive species</dc:subject>
-  <dc:publisher>Informa UK Limited</dc:publisher>
+  <dc:publisher>Universidad Regional Amazónica Ikiam</dc:publisher>
 </oai_dc:dc>

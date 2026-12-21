@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0262721</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q112464254</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q112464254</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0262721</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8769344</dc:identifier>
   <dc:title>Evaluating the effectiveness of drones for quantifying invasive upside-down jellyfish (Cassiopea sp.) in Lake Macquarie, Australia</dc:title>
   <dc:creator>Rowe, Claire E.</dc:creator>
   <dc:creator>Figueira, Will</dc:creator>

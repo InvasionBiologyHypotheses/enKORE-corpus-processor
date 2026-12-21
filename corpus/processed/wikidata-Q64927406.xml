@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S00267-019-01159-6</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q64927406</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q64927406</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6525664</dc:identifier>
-  <dc:identifier>doi:10.1007/S00267-019-01159-6</dc:identifier>
   <dc:title>Hydrodynamic Modeling Coupled with Long-term Field Data Provide Evidence for Suppression of Phytoplankton by Invasive Clams and Freshwater Exports in the San Francisco Estuary</dc:title>
   <dc:creator>Hammock, Bruce G</dc:creator>
   <dc:creator>Moose, Samuel P</dc:creator>

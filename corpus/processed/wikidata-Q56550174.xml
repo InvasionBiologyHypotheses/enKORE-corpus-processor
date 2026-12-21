@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/IJGI1020209</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56550174</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56550174</dc:identifier>
-  <dc:identifier>doi:10.3390/IJGI1020209</dc:identifier>
   <dc:title>Changes in Vegetation Cover in Reforested Areas in the State of São Paulo, Brazil and the Implication for Landslide Processes</dc:title>
   <dc:creator>Canavesi, Vanessa</dc:creator>
   <dc:creator>Santos Alvalá, Regina Célia</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2012-09-12</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>landslide</dc:subject>
   <dc:subject>vegetation cover</dc:subject>
   <dc:subject>reforestation</dc:subject>
   <dc:subject>Brazil</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>In Brazil, plantations of exotic species such as Eucalyptus have expanded substantially in recent years, due in large part to the great demand for cellulose and wood. The combination of the steep slopes in some of these regions, such as the municipalities located close to the Serra do Mar and Serra da Mantiqueira, and the soil exposure that occurs in some stages in the Eucalyptus cultivation cycle, can cause landslides. The use of a geographic information system (GIS) assists with the identification of areas that are susceptible to landslides, and one of the GIS tools used is the spatial inference technique. In this work, the landslide susceptibility of areas occupied by Eucalyptus plantations in different stages of development in municipalities in the state of São Paulo was examined. Eight thematic maps were used, and, the fuzzy gamma technique was used for data integration and the generation of susceptibility maps, in which scenarios were created with different gamma values for the dry and rainy seasons. The results for areas planted with Eucalyptus were compared with those obtained for other land uses and covers. In the moderate and high susceptibility classes, the pasture is the land use type that presented the greatest susceptibility, followed by new Eucalyptus plantations and urban areas.</dc:description>
 </oai_dc:dc>

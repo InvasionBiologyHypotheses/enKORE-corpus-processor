@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1186/S40555-014-0070-Y</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56447964</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56447964</dc:identifier>
-  <dc:identifier>doi:10.1186/S40555-014-0070-Y</dc:identifier>
   <dc:title>Out of New Zealand: molecular identification of the highly invasive freshwater mollusk Potamopyrgus antipodarum (Gray, 1843) in South America</dc:title>
   <dc:creator>Collado, Gonzalo A</dc:creator>
   <dc:type>journal article</dc:type>
@@ -12,7 +12,7 @@
   <dc:subject>fresh water</dc:subject>
   <dc:subject>New Zealand</dc:subject>
   <dc:subject>aquatic invasion</dc:subject>
-  <dc:subject>New Zealand mud snail</dc:subject>
+  <dc:subject>Potamopyrgus antipodarum</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
 </oai_dc:dc>

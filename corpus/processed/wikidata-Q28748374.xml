@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1098/RSIF.2009.0266</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q28748374</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q28748374</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842796</dc:identifier>
+  <dc:title>Optimal and robust control of invasive alien species spreading in homogeneous landscapes</dc:title>
+  <dc:creator>Carrasco, L R</dc:creator>
+  <dc:creator>Baker, R</dc:creator>
+  <dc:creator>Macleod, A</dc:creator>
+  <dc:creator>Knight, J D</dc:creator>
+  <dc:creator>Mumford, J D</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2010-03-06</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://royalsociety.org/journals/ethics-policies/data-sharing-mining/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasion biology</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>introduced species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>The Royal Society</dc:publisher>
+</oai_dc:dc>

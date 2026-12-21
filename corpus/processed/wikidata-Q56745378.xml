@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10640-011-9457-Y</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q56745378</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q56745378</dc:identifier>
+  <dc:title>A Bayesian Bioeconometric Model of Invasive Species Control: The Case of the Hemlock Woolly Adelgid</dc:title>
+  <dc:creator>Moore, Christopher C.</dc:creator>
+  <dc:creator>Phaneuf, Daniel J.</dc:creator>
+  <dc:creator>Thurman, Walter N.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2011-01-21</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+</oai_dc:dc>

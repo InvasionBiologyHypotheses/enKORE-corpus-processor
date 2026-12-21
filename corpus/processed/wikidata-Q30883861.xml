@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S13280-014-0606-8</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q30883861</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q30883861</dc:identifier>
-  <dc:identifier>doi:10.1007/S13280-014-0606-8</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4289007</dc:identifier>
   <dc:title>A boreal invasion in response to climate change? Range shifts and community effects in the borderland between forest and tundra</dc:title>
   <dc:creator>Elmhagen, Bodil</dc:creator>
   <dc:creator>Kindberg, Jonas</dc:creator>
@@ -16,7 +17,7 @@
   <dc:rights>http://creativecommons.org/licenses/by/4.0</dc:rights>
   <dc:subject>climate change</dc:subject>
   <dc:subject>tundra</dc:subject>
-  <dc:subject>climate mitigation</dc:subject>
+  <dc:subject>climate change mitigation</dc:subject>
   <dc:subject>range shift</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>

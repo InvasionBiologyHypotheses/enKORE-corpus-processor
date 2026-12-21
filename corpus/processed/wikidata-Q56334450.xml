@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8030094</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56334450</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56334450</dc:identifier>
-  <dc:identifier>doi:10.3390/F8030094</dc:identifier>
   <dc:title>A Forest Service Vision during the Anthropocene</dc:title>
   <dc:creator>Rains, Michael</dc:creator>
   <dc:type>journal article</dc:type>
@@ -12,4 +12,5 @@
   <dc:subject>anthropocene</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>During the history of the Forest Service, human activity has been the dominant influence on climate and the environment; the time being called the Anthropocene. As we look ahead and strive to continue our mission of sustaining the health, diversity, and productivity of the Nation’s forests and grasslands to meet our current and future needs, we must be more flexible to focus our actions to better meet the contemporary conservation challenges now and ahead. During this era of intense human activity, a changing climate; development and loss of open space; resource consumption; destructive invasive species; and diversity in core beliefs and values will test our task relevant maturity—ability and willingness to meet the growing demands for services. The Forest Service is now on a transformative campaign to improve our abilities and meet these challenges, including forest resiliency through restorative actions. There are several things we must do to ensure we are brilliantly competitive to address the contemporary conservation needs along a complex rural to urban land gradient, now and ahead. The intent of this paper is to present one person’s view of what this “campaign of our campaign” should include.</dc:description>
 </oai_dc:dc>

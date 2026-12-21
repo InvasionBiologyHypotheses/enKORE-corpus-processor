@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F9010038</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111153344</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111153344</dc:identifier>
-  <dc:identifier>doi:10.3390/F9010038</dc:identifier>
   <dc:title>Contribution of Ecological and Socioeconomic Factors to the Presence and Abundance of Invasive Tree Species in Mississippi, USA</dc:title>
   <dc:creator>Zhai, Jun</dc:creator>
   <dc:creator>Grebner, Donald</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>invasive tree</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive tree species cause increasing damage to the environment and local economies. Previous studies have seldom treated the presence and abundance of invasive species as different phenomena. Using Classification and Regression Trees (CART) analysis, important driving factors affecting the presence and abundance of invasive tree species in Mississippi were identified. These selected factors were spatially analyzed using a spatial lag model at the county level. The empirical results from the spatial lag model showed that: (1) the presence of invasive tree species was more likely at lower elevations, private ownerships, and in counties with higher per capita annual income; and (2) the abundance of invasive tree species was related to stand age, and elevation. The odds ratio revealed that the presence was most affected by per capita mean annual income. This result might reflect impacts from intensified urban development and alteration of the landscape. As revealed by the coefficients, the abundance was most strongly affected by stand age. Thus, management prescriptions designed to monitor and control invasions should target young private forestlands at low elevations in counties with higher per capita mean annual income.</dc:description>
 </oai_dc:dc>

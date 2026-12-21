@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS12010128</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q117046985</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q117046985</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS12010128</dc:identifier>
   <dc:title>Non-Additive Effects of Environmental Factors on Growth and Physiology of Invasive Solidago canadensis and a Co-Occurring Native Species (Artemisia argyi)</dc:title>
   <dc:creator>Yang, Bin</dc:creator>
   <dc:creator>Cui, Miaomiao</dc:creator>
@@ -14,6 +14,7 @@
   <dc:creator>Du, Daolin</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-12-27</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Artemisia argyi</dc:subject>
   <dc:subject>Solidago canadensis</dc:subject>

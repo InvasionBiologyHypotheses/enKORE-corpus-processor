@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/FISHES2020006</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110757755</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110757755</dc:identifier>
-  <dc:identifier>doi:10.3390/FISHES2020006</dc:identifier>
   <dc:title>Distribution, Spread, and Habitat Predictability of a Small, Invasive, Piscivorous Fish in an Important Estuarine Fish Nursery</dc:title>
   <dc:creator>Greenwood, M.</dc:creator>
   <dc:type>journal article</dc:type>
@@ -15,4 +15,5 @@
   <dc:subject>piscivory</dc:subject>
   <dc:subject>estuarine invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive species often cause negative ecological and economic effects. Florida has &gt;20 established invasive fish species but only seven exist in saltwater. The present study examined Belonesox belizanus (Pike Killifish), a Central American euryhaline fish introduced to Tampa Bay (west-central Florida) in the early 1990s, which has quantifiably reduced populations of small-bodied native fishes and may compete with prized sportfish juveniles in estuarine nursery habitat. Long-term monitoring revealed that B. belizanus occurs in estuarine waterbodies along a 31-km stretch of the bay’s eastern fringe, with a second, smaller population in two western tributaries. Spread rate was estimated to be 5.5–13 km year−1, intermediate among invasive poeciliids. A novel implementation of boosted regression tree modeling to assess B. belizanus habitat predictability found greater probability of presence with decreasing water depth and pH, whereas presence tended to be greatest at polyhaline salinity. It is hypothesized that B. belizanus distribution in Tampa Bay is constrained by deep, seawall habitats acting as ecological barriers. Further B. belizanus spread therefore may be most likely to occur by human release (from aquaria or bait buckets) or bird carry-off. Newly restored tidal habitat within the current range probably will be invaded quite quickly by B. belizanus.</dc:description>
 </oai_dc:dc>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/BIOLOGY9110375</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q101408417</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q101408417</dc:identifier>
-  <dc:identifier>doi:10.3390/BIOLOGY9110375</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694220</dc:identifier>
   <dc:title>Scanning Electron Microscopy Reveals the Antennal Micromorphology of Lamprodila (Palmar) festiva (Coleoptera: Buprestidae), an Invasive Pest of Ornamental Cupressaceae in Western Palaearctic</dc:title>
   <dc:creator>Faucheux, Michel J</dc:creator>
   <dc:creator>Németh, Tamás</dc:creator>
@@ -12,8 +13,7 @@
   <dc:date>2020-11-04</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>beetles</dc:subject>
-  <dc:subject>Buprestidae</dc:subject>
+  <dc:subject>beetle</dc:subject>
   <dc:subject>Cupressaceae</dc:subject>
   <dc:subject>invasive pest</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

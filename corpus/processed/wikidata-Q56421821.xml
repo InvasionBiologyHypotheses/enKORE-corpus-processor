@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-015-1008-Y</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56421821</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56421821</dc:identifier>
-  <dc:identifier>doi:10.1007/S10530-015-1008-Y</dc:identifier>
   <dc:title>Evaluation of a new screening-level risk assessment tool applied to non-indigenous marine invertebrates in Canadian coastal waters</dc:title>
   <dc:creator>Drolet, David</dc:creator>
   <dc:creator>DiBacco, Claudio</dc:creator>
@@ -21,5 +21,6 @@
   <dc:subject>coastal invasion</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>coastal waters</dc:subject>
+  <dc:subject>marine invertebrate</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
 </oai_dc:dc>

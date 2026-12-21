@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/V13081431</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q113251491</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q113251491</dc:identifier>
-  <dc:identifier>doi:10.3390/V13081431</dc:identifier>
   <dc:title>A Diverse Viral Community from Predatory Wasps in Their Native and Invaded Range, with a New Virus Infectious to Honey Bees</dc:title>
   <dc:creator>Remnant, Emily</dc:creator>
   <dc:creator>Baty, James</dc:creator>
@@ -13,6 +13,7 @@
   <dc:creator>Lester, Phil</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2021-07-23</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>invasive range</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

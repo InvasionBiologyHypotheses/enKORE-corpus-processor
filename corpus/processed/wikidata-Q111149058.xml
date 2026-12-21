@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS10050784</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111149058</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111149058</dc:identifier>
-  <dc:identifier>doi:10.3390/RS10050784</dc:identifier>
   <dc:title>Hyperspectral Measurement of Seasonal Variation in the Coverage and Impacts of an Invasive Grass in an Experimental Setting</dc:title>
   <dc:creator>Guo, Yuxi</dc:creator>
   <dc:creator>Graves, Sarah</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>invasive grass</dc:subject>
   <dc:subject>invasion impact</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Hyperspectral remote sensing can be a powerful tool for detecting invasive species and their impact across large spatial scales. However, remote sensing studies of invasives rarely occur across multiple seasons, although the properties of invasives often change seasonally. This may limit the detection of invasives using remote sensing through time. We evaluated the ability of hyperspectral measurements to quantify the coverage of a plant invader and its impact on senesced plant coverage and canopy equivalent water thickness (EWT) across seasons. A portable spectroradiometer was used to collect data in a field experiment where uninvaded plant communities were experimentally invaded by cogongrass, a non-native perennial grass, or maintained as an uninvaded reference. Vegetation canopy characteristics, including senesced plant material, the ratio of live to senesced plants, and canopy EWT varied across the seasons and showed different temporal patterns between the invaded and reference plots. Partial least square regression (PLSR) models based on a single season had a limited predictive ability for data from a different season. Models trained with data from multiple seasons successfully predicted invasive plant coverage and vegetation characteristics across multiple seasons and years. Our results suggest that if seasonal variation is accounted for, the hyperspectral measurement of invaders and their effects on uninvaded vegetation may be scaled up to quantify effects at landscape scales using airborne imaging spectrometers.</dc:description>
 </oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3934/DCDS.2020038</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q89639385</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q89639385</dc:identifier>
-  <dc:identifier>doi:10.3934/DCDS.2020038</dc:identifier>
   <dc:title>Simulation of post-hurricane impact on invasive species with biological control management</dc:title>
   <dc:creator>Xu, Linhao</dc:creator>
   <dc:creator>Zdechlik, Marya Claire</dc:creator>

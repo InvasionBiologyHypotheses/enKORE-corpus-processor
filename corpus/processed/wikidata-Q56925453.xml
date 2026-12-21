@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F9070394</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56925453</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56925453</dc:identifier>
-  <dc:identifier>doi:10.3390/F9070394</dc:identifier>
   <dc:title>Secondary Invasions Hinder the Recovery of Native Communities after the Removal of Nonnative Pines Along a Precipitation Gradient in Patagonia</dc:title>
   <dc:creator>Torres, Agostina</dc:creator>
   <dc:creator>Alarcón, Pablo</dc:creator>
@@ -14,4 +14,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>precipitation gradient</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The removal of nonnative species can lead to re-invasion by nonnative species, especially in communities with multiple co-occurring invaders. Biotic and abiotic conditions shape community structure, reducing the predictability of nonnative management. We evaluated plant community recovery after the removal of nonnative pines with an emphasis on the effect of environmental conditions on the nonnative species response. We compared clearcuts (where pine plantations were removed), pine plantations, and native communities along a precipitation gradient in Patagonia. Nonnative richness and cover were higher in clearcuts compared to native communities along nearly the entire precipitation gradient, with the exception of the harshest sites. Compared to native communities, invasion resistance was lower in clearcuts in the wetter sites. Native richness and cover were lower in clearcuts relative to native communities along the gradient. Species composition in clearcuts diverged in similarity from native communities towards the wetter sites. Plantations showed an extremely lower richness and cover compared to both clearcuts and native communities. Our study highlights that clearcutting is an ineffective strategy to manage nonnatives aimed at restoring native communities and elucidates the importance of environmental context in management approaches. Taken together, our findings reinforce the important consideration of both the biotic and abiotic context of nonnative management.</dc:description>
 </oai_dc:dc>

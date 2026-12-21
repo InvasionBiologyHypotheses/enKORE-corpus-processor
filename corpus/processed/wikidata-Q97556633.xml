@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/GCB.15199</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q97556633</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q97556633</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7496498</dc:identifier>
-  <dc:identifier>doi:10.1111/GCB.15199</dc:identifier>
   <dc:title>Drivers of future alien species impacts: An expert-based assessment</dc:title>
   <dc:creator>Essl, Franz</dc:creator>
   <dc:creator>Lenzner, Bernd</dc:creator>
@@ -15,7 +15,7 @@
   <dc:creator>Genovesi, Piero</dc:creator>
   <dc:creator>Hui, Cang</dc:creator>
   <dc:creator>Hulme, Philip E</dc:creator>
-  <dc:creator>Jeschke, Jonathan</dc:creator>
+  <dc:creator>Jeschke, Jonathan M.</dc:creator>
   <dc:creator>Katsanevakis, Stelios</dc:creator>
   <dc:creator>Kühn, Ingolf</dc:creator>
   <dc:creator>Leung, Brian</dc:creator>
@@ -54,5 +54,5 @@
   <dc:subject>invasion impact</dc:subject>
   <dc:subject>invasion impact assessment</dc:subject>
   <dc:publisher>Wiley</dc:publisher>
-  <dc:description>AbstractUnderstanding the likely future impacts of biological invasions is crucial yet highly challenging given the multiple relevant environmental, socio‐economic and societal contexts and drivers. In the absence of quantitative models, methods based on expert knowledge are the best option for assessing future invasion trajectories. Here, we present an expert assessment of the drivers of potential alien species impacts under contrasting scenarios and socioecological contexts through the mid‐21st century. Based on responses from 36 experts in biological invasions, moderate (20%–30%) increases in invasions, compared to the current conditions, are expected to cause major impacts on biodiversity in most socioecological contexts. Three main drivers of biological invasions—transport, climate change and socio‐economic change—were predicted to significantly affect future impacts of alien species on biodiversity even under a best‐case scenario. Other drivers (e.g. human demography and migration in tropical and subtropical regions) were also of high importance in specific global contexts (e.g. for individual taxonomic groups or biomes). We show that some best‐case scenarios can substantially reduce potential future impacts of biological invasions. However, rapid and comprehensive actions are necessary to use this potential and achieve the goals of the Post‐2020 Framework of the Convention on Biological Diversity.</dc:description>
+  <dc:description>Understanding the likely future impacts of biological invasions is crucial yet highly challenging given the multiple relevant environmental, socio‐economic and societal contexts and drivers. In the absence of quantitative models, methods based on expert knowledge are the best option for assessing future invasion trajectories. Here, we present an expert assessment of the drivers of potential alien species impacts under contrasting scenarios and socioecological contexts through the mid‐21st century. Based on responses from 36 experts in biological invasions, moderate (20%–30%) increases in invasions, compared to the current conditions, are expected to cause major impacts on biodiversity in most socioecological contexts. Three main drivers of biological invasions—transport, climate change and socio‐economic change—were predicted to significantly affect future impacts of alien species on biodiversity even under a best‐case scenario. Other drivers (e.g. human demography and migration in tropical and subtropical regions) were also of high importance in specific global contexts (e.g. for individual taxonomic groups or biomes). We show that some best‐case scenarios can substantially reduce potential future impacts of biological invasions. However, rapid and comprehensive actions are necessary to use this potential and achieve the goals of the Post‐2020 Framework of the Convention on Biological Diversity.</dc:description>
 </oai_dc:dc>

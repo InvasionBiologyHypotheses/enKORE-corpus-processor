@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F6061878</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56433375</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56433375</dc:identifier>
-  <dc:identifier>doi:10.3390/F6061878</dc:identifier>
   <dc:title>Short-Term Response of Native Flora to the Removal of Non-Native Shrubs in Mixed-Hardwood Forests of Indiana, USA</dc:title>
   <dc:creator>Shields, Joshua</dc:creator>
   <dc:creator>Saunders, Michael</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>shrub</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>While negative impacts of invasive species on native communities are well documented, less is known about how these communities respond to the removal of established populations of invasive species. With regard to invasive shrubs, studies examining native community response to removal at scales greater than experimental plots are lacking. We examined short-term effects of removing Lonicera maackii (Amur honeysuckle) and other non-native shrubs on native plant taxa in six mixed-hardwood forests. Each study site contained two 0.64 ha sample areas—an area where all non-native shrubs were removed and a reference area where no treatment was implemented. We sampled vegetation in the spring and summer before and after non-native shrubs were removed. Cover and diversity of native species, and densities of native woody seedlings, increased after shrub removal. However, we also observed significant increases in L. maackii seedling densities and Alliaria petiolata (garlic mustard) cover in removal areas. Changes in reference areas were less pronounced and mostly non-significant. Our results suggest that removing non-native shrubs allows short-term recovery of native communities across a range of invasion intensities. However, successful restoration will likely depend on renewed competition with invasive species that re-colonize treatment areas, the influence of herbivores, and subsequent control efforts.</dc:description>
 </oai_dc:dc>

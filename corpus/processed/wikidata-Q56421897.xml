@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS8010033</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56421897</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56421897</dc:identifier>
-  <dc:identifier>doi:10.3390/RS8010033</dc:identifier>
   <dc:title>Determining Subcanopy Psidium cattleianum Invasion in Hawaiian Forests Using Imaging Spectroscopy</dc:title>
   <dc:creator>Barbosa, Jomar</dc:creator>
   <dc:creator>Asner, Gregory</dc:creator>
@@ -20,4 +20,5 @@
   <dc:subject>invasion management</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>High-resolution airborne imaging spectroscopy represents a promising avenue for mapping the spread of invasive tree species through native forests, but for this technology to be useful to forest managers there are two main technical challenges that must be addressed: (1) mapping a single focal species amongst a diverse array of other tree species; and (2) detecting early outbreaks of invasive plant species that are often hidden beneath the forest canopy. To address these challenges, we investigated the performance of two single-class classification frameworks—Biased Support Vector Machine (BSVM) and Mixture Tuned Matched Filtering (MTMF)—to estimate the degree of Psidium cattleianum incidence over a range of forest vertical strata (relative canopy density). We demonstrate that both BSVM and MTMF have the ability to detect relative canopy density of a single focal plant species in a vertically stratified forest, but they differ in the degree of user input required. Our results suggest BSVM as a promising method to disentangle spectrally-mixed classifications, as this approach generates decision values from a similarity function (kernel), which optimizes complex comparisons between classes using a dynamic machine learning process.</dc:description>
 </oai_dc:dc>

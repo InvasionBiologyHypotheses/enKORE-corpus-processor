@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS12244010</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111148917</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111148917</dc:identifier>
-  <dc:identifier>doi:10.3390/RS12244010</dc:identifier>
   <dc:title>Mapping an Invasive Plant Spartina alterniflora by Combining an Ensemble One-Class Classification Algorithm with a Phenological NDVI Time-Series Analysis Approach in Middle Coast of Jiangsu, China</dc:title>
   <dc:creator>Liu, Xiang</dc:creator>
   <dc:creator>Liu, Huiyu</dc:creator>

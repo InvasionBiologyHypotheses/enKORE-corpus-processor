@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1890/08-0845.1</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q45208086</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q45208086</dc:identifier>
+  <dc:title>Complex population dynamics and control of the invasive biennial Alliaria petiolata (garlic mustard).</dc:title>
+  <dc:creator>Pardini, Eleanor A</dc:creator>
+  <dc:creator>Drake, John M.</dc:creator>
+  <dc:creator>Chase, Jonathan M</dc:creator>
+  <dc:creator>Knight, Tiffany M</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2009-03-01</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>garlic</dc:subject>
+  <dc:subject>Alliaria petiolata</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>population dynamics</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

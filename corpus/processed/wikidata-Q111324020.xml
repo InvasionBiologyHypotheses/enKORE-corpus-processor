@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS10102113</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111324020</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111324020</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS10102113</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541334</dc:identifier>
   <dc:title>How Effective Are the Protected Areas of the Natura 2000 Network in Halting Biological Invasions? A Case Study in Greece</dc:title>
   <dc:creator>Christopoulou, Aikaterini</dc:creator>
   <dc:creator>Christopoulou, Anastasia</dc:creator>

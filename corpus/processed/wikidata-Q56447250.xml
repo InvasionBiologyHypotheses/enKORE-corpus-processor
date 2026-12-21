@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F5102440</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56447250</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56447250</dc:identifier>
-  <dc:identifier>doi:10.3390/F5102440</dc:identifier>
   <dc:title>Invasion of Winter Moth in New England: Effects of Defoliation and Site Quality on Tree Mortality</dc:title>
   <dc:creator>Simmons, Michael</dc:creator>
   <dc:creator>Lee, Thomas</dc:creator>
@@ -14,4 +14,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>tree mortality</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Widespread and prolonged defoliation by the European winter moth, Operophtera brumata L., has occurred in forests of eastern Massachusetts for more than a decade and populations of winter moth continue to invade new areas of New England. This study characterized the forests of eastern Massachusetts invaded by winter moth and related the duration of winter moth defoliation estimated using dendrochronology to observed levels of tree mortality and understory woody plant density. Quercus basal area mortality in mixed Quercus and mixed Quercus—Pinus strobus forests in eastern Massachusetts ranged from 0–30%; mortality of Quercus in these forests was related to site quality and the number of winter moth defoliation events. In addition, winter moth defoliation events lead to a subsequent increase in understory woody plant density. Our results indicate that winter moth defoliation has been an important disturbance in New England forests that may have lasting impacts.</dc:description>
 </oai_dc:dc>
