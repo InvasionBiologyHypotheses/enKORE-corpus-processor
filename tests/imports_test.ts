@@ -10,7 +10,7 @@ async function collect(dir: string) {
     else if (e.name.endsWith(".ts")) sources.push(`${dir}${e.name}`);
   }
 }
-await collect("src/");
+await collect("packages/");
 
 /** Source text without line comments, so commented-out history doesn't count. */
 async function code(path: string) {
@@ -39,7 +39,7 @@ Deno.test("every import map entry is pinned", async () => {
     imports: Record<string, string>;
   };
   const unpinned = Object.entries(imports).filter(([, spec]) => {
-    if (spec.startsWith("./")) return false; // a file in this repository (e.g. src/sources/wikidata-sdk-compat.ts)
+    if (spec.startsWith("./")) return false; // a file in this repository (e.g. packages/core/sources/wikidata-sdk-compat.ts)
     if (spec.startsWith("npm:") || spec.startsWith("jsr:")) {
       // npm:@scope/name@1.2.3 or jsr:@std/x@1.2.3[/sub]
       return !/^(npm|jsr):(@[^/]+\/)?[^@/]+@\d+\.\d+\.\d+/.test(spec);

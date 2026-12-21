@@ -7,7 +7,7 @@ import {
   parseOptions,
   settings,
   sparqlUrl,
-} from "../src/config.ts";
+} from "@enkore/core";
 
 // The values the pipeline used before settings came from config/enkore.yaml.
 Deno.test("default config reproduces the previous settings", () => {

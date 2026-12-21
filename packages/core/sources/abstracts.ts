@@ -6,7 +6,7 @@
 
 import get from "just-safe-get";
 
-import { type AbstractSource, abstractSources } from "../config.ts";
+import { type AbstractSource, abstractSources } from "../settings.ts";
 import { getLogger } from "../logger.ts";
 import type { WikidataItem } from "../types.ts";
 

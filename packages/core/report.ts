@@ -7,7 +7,7 @@
  * @module
  */
 
-import { settings } from "./config.ts";
+import { settings } from "./settings.ts";
 import { getLogger, timestamp } from "./logger.ts";
 
 const log = getLogger("report");

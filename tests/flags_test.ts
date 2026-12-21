@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { FlagCollector, qidFromFilename, summaryMarkdown, writeFlagsReport } from "../src/quality/flags.ts";
+import { FlagCollector, qidFromFilename, summaryMarkdown, writeFlagsReport } from "@enkore/core";
 
 test("collector de-duplicates by record, field and rule", () => {
   const c = new FlagCollector();

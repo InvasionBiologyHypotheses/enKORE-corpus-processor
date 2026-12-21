@@ -3,11 +3,11 @@
 // touch are tested without Wikidata.
 import { assert, assertEquals } from "@std/assert";
 
-import { parseOptions, type RunOptions, settings } from "../src/config.ts";
-import { type Modules, runPipeline } from "../src/controller.ts";
-import { RunLog } from "../src/logger.ts";
-import { FileRecordStore } from "../src/saver.ts";
-import type { SparqlEntries, WikidataItem } from "../src/types.ts";
+import { parseOptions, type RunOptions, settings } from "@enkore/core";
+import { type Modules, runPipeline } from "../packages/cli/controller.ts";
+import { RunLog } from "@enkore/core";
+import { FileRecordStore } from "@enkore/store";
+import type { SparqlEntries, WikidataItem } from "@enkore/core";
 
 const entity = (q: string) => `http://www.wikidata.org/entity/${q}`;
 const entries = (...qids: string[]): SparqlEntries => ({

@@ -9,12 +9,12 @@
 
 import { load } from "@std/dotenv";
 
-import { applyConfigFromArgs, parseOptions } from "./config.ts";
+import { applyConfigFromArgs, parseOptions } from "@enkore/core";
 import { runPipeline } from "./controller.ts";
-import { getLogger, setupLogging } from "./logger.ts";
+import { getLogger, setupLogging } from "@enkore/core";
 import { runScheduled } from "./scheduler.ts";
-import { initWikidataSource } from "./sources/mod.ts";
-import { DEFAULT_USER_AGENT, installPoliteFetch } from "./util/http.ts";
+import { initWikidataSource } from "@enkore/core";
+import { DEFAULT_USER_AGENT, installPoliteFetch } from "@enkore/core";
 
 /** Sets up the environment, logging and HTTP, then runs the pipeline once or on the schedule. Exits the process when done. */
 async function main(): Promise<void> {

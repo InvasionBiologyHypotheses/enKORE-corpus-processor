@@ -4,7 +4,7 @@
  * @module
  */
 
-import { crossrefWorkUrl } from "../config.ts";
+import { crossrefWorkUrl } from "../settings.ts";
 import { getLogger } from "../logger.ts";
 import type { CrossrefItem } from "../types.ts";
 

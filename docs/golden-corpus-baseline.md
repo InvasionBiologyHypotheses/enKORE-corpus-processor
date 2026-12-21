@@ -11,7 +11,7 @@ deno run --allow-read --allow-write --allow-env --allow-run=git,tar scripts/base
   --out report.md --overrides tests/fixtures/baseline/overrides.json --fixtures tests/fixtures/baseline
 ```
 
-`--old-ref` / `--old-dir` pick another baseline; `--json` writes the counts. Classification lives in `src/quality/baseline.ts`; `tests/baseline_test.ts` runs against the committed fixtures (`tests/fixtures/baseline/*.old.xml` and `*.current.xml`, plus `manifest.json`).
+`--old-ref` / `--old-dir` pick another baseline; `--json` writes the counts. Classification lives in `packages/core/quality/baseline.ts`; `tests/baseline_test.ts` runs against the committed fixtures (`tests/fixtures/baseline/*.old.xml` and `*.current.xml`, plus `manifest.json`).
 
 ## Differences by category
 
@@ -20,7 +20,7 @@ deno run --allow-read --allow-write --allow-env --allow-run=git,tar scripts/base
 - **Markup**: 115 values are identical in both but would still be changed by the cleaner (escaped `<i>`, `<sub>`, entities, double spaces), mostly titles (94). 1,076 old descriptions carry JATS or HTML tags that the current pipeline strips (`restored-or-cleaned`); that is an intended pipeline change, not a loss.
 - **Other**: 1,002 values. The largest groups: descriptions that now start with a glued `Abstract` (`AbstractBiological ...`, 301 here, 576 in the whole current corpus; the cleaner only strips the heading when whitespace follows it), trailing dots added to or removed from titles and creators (upstream Wikidata edits), publisher or subject case changes, and `dc:rights` changes.
 - **Pipeline changes, not errors**: a `scholia` identifier added in about 7,100 records, extra `dc:subject` values, `dc:rights` dropped in 2,805 records and `dc:description` in 916. Both are intended: since 9 Feb 2023 (d07051a9) `dc:rights` and the abstract are only written for Creative Commons licenses, and none of the 2,805 had a CC license in the 2023 export (they were publisher TDM licenses such as Elsevier, Springer and Wiley). The glued `Abstract` heading is fixed in the cleaner (#104).
-- **Emptied since the baseline** (#103): 503 records that had content in 2023 are zero-byte tombstones now (500 journal articles). Five were empty in 2023 as well. Not a pipeline fault: a run that pulls the entry list blanks every record whose item is not in it, and these items stopped matching the entry query because of edits on Wikidata. Checked against QLever on 2026-12-19 (`scripts/emptied-report.ts`, facts in `tests/fixtures/baseline/emptied.json`, classification in `src/quality/emptied.ts`):
+- **Emptied since the baseline** (#103): 503 records that had content in 2023 are zero-byte tombstones now (500 journal articles). Five were empty in 2023 as well. Not a pipeline fault: a run that pulls the entry list blanks every record whose item is not in it, and these items stopped matching the entry query because of edits on Wikidata. Checked against QLever on 2026-12-19 (`scripts/emptied-report.ts`, facts in `tests/fixtures/baseline/emptied.json`, classification in `packages/core/quality/emptied.ts`):
   - 371 left WikiProject Invasion Biology (P6104). Tombstone is right.
   - 10 lost their DOI. Tombstone is right.
   - 99 are still in the project but have no topic (P921) any more. Worth a look on Wikidata; if the topic was removed by mistake, adding it brings the record back.

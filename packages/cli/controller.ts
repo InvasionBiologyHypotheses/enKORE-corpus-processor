@@ -10,17 +10,17 @@
  * @module
  */
 
-import { type RunOptions, settings } from "./config.ts";
-import { fetchEntries, itemUrls, qidOf } from "./entries/fetcher.ts";
-import { getLogger, Metrics, RunLog } from "./logger.ts";
-import { processItem } from "./processor/mod.ts";
-import { FlagCollector, qidFromFilename, writeFlagsReport } from "./quality/flags.ts";
-import { type CorpusValidation, validateCorpus } from "./quality/validate.ts";
-import { writeReport } from "./report.ts";
-import { FileRecordStore, type RecordStore } from "./saver.ts";
-import { fetchSources, fetchWikidataItems } from "./sources/mod.ts";
-import type { SourceBundle, SparqlEntries, WikidataItem } from "./types.ts";
-import { writeJSON } from "./util/files.ts";
+import { type RecordStore, type RunOptions, settings } from "@enkore/core";
+import { fetchEntries, itemUrls, qidOf } from "@enkore/core";
+import { getLogger, Metrics, RunLog } from "@enkore/core";
+import { processItem } from "@enkore/core";
+import { FlagCollector, qidFromFilename, writeFlagsReport } from "@enkore/core";
+import { type CorpusValidation, validateCorpus } from "@enkore/core";
+import { writeReport } from "@enkore/core";
+import { FileRecordStore } from "@enkore/store";
+import { fetchSources, fetchWikidataItems } from "@enkore/core";
+import type { SourceBundle, SparqlEntries, WikidataItem } from "@enkore/core";
+import { writeJSON } from "@enkore/core";
 
 const log = getLogger("controller");
 

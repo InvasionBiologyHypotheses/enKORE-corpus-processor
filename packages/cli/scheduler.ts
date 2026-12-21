@@ -9,7 +9,7 @@
  */
 
 import { Cron } from "croner";
-import { getLogger } from "./logger.ts";
+import { getLogger } from "@enkore/core";
 
 const log = getLogger("scheduler");
 

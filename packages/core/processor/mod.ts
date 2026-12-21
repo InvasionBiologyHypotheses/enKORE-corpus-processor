@@ -11,7 +11,7 @@ import { exportXml } from "../exporter/xml.ts";
 import { getLogger } from "../logger.ts";
 import type { FlagCollector } from "../quality/flags.ts";
 import { isBlocking, validateRecord } from "../quality/validate.ts";
-import type { RecordStore } from "../saver.ts";
+import type { RecordStore } from "../record-store.ts";
 import type { SourceBundle } from "../types.ts";
 import { buildMetadata } from "./metadata.ts";
 

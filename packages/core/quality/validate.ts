@@ -29,7 +29,7 @@ export const OAI_DC_NS = "http://www.openarchives.org/OAI/2.0/oai_dc/";
 export const DC_NS = "http://purl.org/dc/elements/1.1/";
 
 /** The 15 elements of simple Dublin Core, by local name. */
-export const DC_ELEMENTS = new Set([
+export const DC_ELEMENTS: Set<string> = new Set([
   "title", "creator", "subject", "description", "publisher", "contributor",
   "date", "type", "format", "identifier", "source", "language", "relation",
   "coverage", "rights",

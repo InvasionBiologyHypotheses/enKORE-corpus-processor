@@ -1,12 +1,12 @@
 // Tests for the small modules: metadata processor, saver, config, scheduler, metrics.
 import { assert, assertEquals } from "@std/assert";
 
-import { parseOptions, settings, sparqlUrl } from "../src/config.ts";
-import { Metrics } from "../src/logger.ts";
-import { buildMetadata } from "../src/processor/metadata.ts";
-import { FileRecordStore } from "../src/saver.ts";
-import { runScheduled } from "../src/scheduler.ts";
-import type { WikidataItem } from "../src/types.ts";
+import { parseOptions, settings, sparqlUrl } from "@enkore/core";
+import { Metrics } from "@enkore/core";
+import { buildMetadata } from "@enkore/core";
+import { FileRecordStore } from "@enkore/store";
+import { runScheduled } from "../packages/cli/scheduler.ts";
+import type { WikidataItem } from "@enkore/core";
 
 const CC = { license: [{ URL: "http://creativecommons.org/licenses/by/4.0/" }], publisher: "Crossref Press" };
 

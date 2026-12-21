@@ -24,7 +24,7 @@ import {
 // their shape, so the pipeline modules did not change.
 
 /** The config shipped with the repository. */
-export const DEFAULT_CONFIG_PATH = new URL("../config/enkore.yaml", import.meta.url);
+export const DEFAULT_CONFIG_PATH: URL = new URL("../../config/enkore.yaml", import.meta.url);
 
 /** The abstract services' settings plus a function that builds the request URL. */
 export interface AbstractSource {
@@ -36,7 +36,23 @@ export interface AbstractSource {
   format: "json";
 }
 
-function fromProject(project: ProjectConfig) {
+/** The settings of the active project, as the pipeline modules read them. */
+export interface Settings {
+  entries: { endpoint: string; query: string; minShare: number; file: string };
+  paths: ProjectConfig["outputs"];
+  processing: { initialOffset: number; processingDelay: number; batchSize: number };
+  /** Seconds-resolution cron expression. Off when empty. */
+  schedule: string;
+}
+
+/** What {@linkcode fromProject} derives from a project of a config. */
+interface Derived {
+  settings: Settings;
+  abstractSources: AbstractSource[];
+  crossrefWork: (doi: string) => string;
+}
+
+function fromProject(project: ProjectConfig): Derived {
   const url = (name: string) => project.endpoints[name].url;
   const entries = project.sources.entries;
   return {
@@ -67,7 +83,7 @@ function fromProject(project: ProjectConfig) {
   };
 }
 
-const initial = fromProject(
+const initial: Derived = fromProject(
   selectProject(await loadConfig(DEFAULT_CONFIG_PATH.pathname)).project,
 );
 
@@ -80,7 +96,7 @@ export const SPARQL_QUERY = initial.settings.entries.query;
  */
 export const settings = initial.settings;
 
-/** The abstract services, tried in order (see `findAbstract` in src/sources/abstracts.ts). */
+/** The abstract services, tried in order (see `findAbstract` in packages/core/sources/abstracts.ts). */
 export const abstractSources: AbstractSource[] = initial.abstractSources;
 
 let crossrefWork = initial.crossrefWork;

@@ -1,52 +1,23 @@
 /**
- * Metadata saver module (issue #27): records on the file system.
+ * File record store (issue #27): records on the file system.
  *
  * One XML file per Wikidata item in corpus/processed/, named wikidata-<Q-id>.xml.
  * A zero-byte file (the content of the deleted-record template) marks a deleted
- * record for the OAI-PMH server. A database store can implement the same
- * RecordStore interface later.
+ * record for the OAI-PMH server. A database store implements the same
+ * RecordStore interface (see @enkore/core).
  *
  * @module
  */
 
-import { settings } from "./config.ts";
-import { listFiles, writeTXT } from "./util/files.ts";
-
-/** Where records go. The pipeline only uses this interface. */
-export interface RecordStore {
-  /** Writes (or replaces) the record of an item. */
-  save(qid: string, xml: string): Promise<void>;
-  /** Blanks every record whose Q-id is not in `keep`. */
-  prune(keep: Set<string>): Promise<PruneResult>;
-  /** Counts the records that have content and the deleted-record markers. */
-  count(): Promise<CountResult>;
-}
-
-/** What {@linkcode RecordStore.prune} did. */
-export interface PruneResult {
-  /** Records found. */
-  total: number;
-  /** Files blanked now. */
-  emptied: string[];
-  /** Files that were blank already. */
-  alreadyEmpty: number;
-  /** Files that stay because their item is in the entries. */
-  kept: number;
-}
-
-/** What {@linkcode RecordStore.count} found. */
-export interface CountResult {
-  total: number;
-  /** Records with content. */
-  content: number;
-  /** Deleted-record markers. */
-  empty: number;
-  /** File names of the deleted-record markers. */
-  emptyFiles: string[];
-}
-
-/** File name of an item's record: `wikidata-<Q-id>.xml`. */
-export const recordFilename = (qid: string): string => `wikidata-${qid}.xml`;
+import {
+  type CountResult,
+  listFiles,
+  type PruneResult,
+  type RecordStore,
+  recordFilename,
+  settings,
+  writeTXT,
+} from "@enkore/core";
 
 /** A {@linkcode RecordStore} that keeps one XML file per record in a directory. */
 export class FileRecordStore implements RecordStore {
