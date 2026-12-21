@@ -18,7 +18,6 @@ export * from "./report.ts";
 export * from "./record-store.ts";
 export * from "./entries/fetcher.ts";
 export * from "./sources/mod.ts";
-export * from "./sources/citation-fixes.ts";
 export * from "./processor/mod.ts";
 export * from "./processor/metadata.ts";
 export * from "./exporter/xml.ts";
