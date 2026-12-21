@@ -3,3 +3,4 @@ logs/*
 !logs/.gitkeep
 !logs/flags.json
 node_modules
+corpus/snapshot.sqlite*

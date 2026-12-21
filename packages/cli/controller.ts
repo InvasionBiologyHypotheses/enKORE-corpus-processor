@@ -17,7 +17,7 @@ import { processItem } from "@enkore/core";
 import { FlagCollector, qidFromFilename, writeFlagsReport } from "@enkore/core";
 import { type CorpusValidation, validateCorpus } from "@enkore/core";
 import { writeReport } from "@enkore/core";
-import { FileRecordStore } from "@enkore/store";
+import { FileRecordStore, Snapshot, SnapshotRecordStore } from "@enkore/store";
 import { fetchSources, fetchWikidataItems } from "@enkore/core";
 import type { SourceBundle, SparqlEntries, WikidataItem } from "@enkore/core";
 import { writeJSON } from "@enkore/core";
@@ -34,6 +34,13 @@ export interface Modules {
   sleep: (ms: number) => Promise<void>;
 }
 
+/** Files only, or files plus the SQLite snapshot when `outputs.snapshot` is set. */
+export function defaultStore(): RecordStore {
+  const files = new FileRecordStore();
+  const path = settings.paths.snapshot;
+  return path ? new SnapshotRecordStore(files, new Snapshot(path)) : files;
+}
+
 /** The real modules, each wired to its default settings. */
 export const defaultModules = (): Modules => ({
   fetchEntries: (o) => fetchEntries({
@@ -45,7 +52,7 @@ export const defaultModules = (): Modules => ({
     }),
   fetchItems: fetchWikidataItems,
   fetchSources,
-  store: new FileRecordStore(),
+  store: defaultStore(),
   runLog: new RunLog(),
   sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
 });
