@@ -137,6 +137,39 @@ export class Snapshot {
     return this.db.prepare(sql).all(...args, q.limit) as unknown as SnapshotRow[];
   }
 
+  /** Counts by state, and the earliest and latest datestamps (second granularity). */
+  stats(): { total: number; live: number; deleted: number; earliest: string | null; latest: string | null } {
+    const r = this.db.prepare(
+      `SELECT COUNT(*) AS total,
+              COALESCE(SUM(state = 'live'), 0) AS live,
+              COALESCE(SUM(state = 'deleted'), 0) AS deleted,
+              MIN(substr(changed_at, 1, 19)) AS earliest,
+              MAX(substr(changed_at, 1, 19)) AS latest
+       FROM records`,
+    ).get() as { total: number; live: number; deleted: number; earliest: string | null; latest: string | null };
+    return {
+      ...r,
+      earliest: r.earliest ? `${r.earliest}Z` : null,
+      latest: r.latest ? `${r.latest}Z` : null,
+    };
+  }
+
+  /**
+   * Records for browsing, ordered by the number in the Q-id. `prefix` keeps Q-ids that start with
+   * it; `after` continues behind a Q-id.
+   */
+  browse(q: { state?: RecordState; prefix?: string; after?: string; limit: number }): SnapshotRow[] {
+    const num = "CAST(substr(qid, 2) AS INTEGER)";
+    const where: string[] = [];
+    const args: (string | number)[] = [];
+    if (q.state) (where.push("state = ?"), args.push(q.state));
+    if (q.prefix) (where.push("qid LIKE ? ESCAPE '\\'"), args.push(`${q.prefix.replace(/[\\%_]/g, "\\$&")}%`));
+    if (q.after) (where.push(`${num} > CAST(substr(?, 2) AS INTEGER)`), args.push(q.after));
+    const sql = `SELECT qid, state, hash, changed_at AS changedAt FROM records` +
+      (where.length ? ` WHERE ${where.join(" AND ")}` : "") + ` ORDER BY ${num} LIMIT ?`;
+    return this.db.prepare(sql).all(...args, q.limit) as unknown as SnapshotRow[];
+  }
+
   /** Notes a saved record. Its datestamp moves only when the content or the state changed. */
   markLive(qid: string, hash: string, now: Date = new Date()): void {
     const row = this.get(qid);
