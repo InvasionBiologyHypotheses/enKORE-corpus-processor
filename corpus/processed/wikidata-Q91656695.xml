@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41598-019-54260-5</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q91656695</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q91656695</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6890735</dc:identifier>
+  <dc:title>Rapid resistance to pesticide control is predicted to evolve in an invasive fish</dc:title>
+  <dc:creator>Christie, Mark R</dc:creator>
+  <dc:creator>Sepúlveda, Maria S</dc:creator>
+  <dc:creator>Dunlop, Erin S</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2019-12-03</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>aquatic invasion</dc:subject>
+  <dc:subject>invasive fish</dc:subject>
+  <dc:subject>pesticide</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Xenobiotic resistance is commonly found in species with short generation times such as bacteria, annual plants, and insects. Nevertheless, the fundamental evolutionary principles that govern the spread of resistance alleles hold true for species with longer generation times. One such example could occur with sea lamprey ( Petromyzon marinus ), a parasitic invasive species in the Laurentian Great Lakes that decimated native fish populations prior to its control with the pesticide 3-trifluoromethyl-4-nitrophenol (TFM). Since the 1950s, tributaries have been treated annually with TFM, where treatments effectively remove most, but not all, larval sea lamprey. We developed an eco-genetic model of sea lamprey to examine factors affecting the evolution of resistance and found that resistance alleles rapidly rise to fixation after 40–80 years of treatment, despite the species’ relatively long generation time (4–7 years). The absence of natal homing allows resistant individuals to spread quickly throughout the entire system, but also makes the early detection of resistance challenging. High costs of resistance and density independent reproduction can delay, but not prevent, the onset of resistance. These results illustrate that sea lamprey have the potential to evolve resistance to their primary control agent in the near future, highlighting the urgent need for alternative controls.</dc:description>
+</oai_dc:dc>

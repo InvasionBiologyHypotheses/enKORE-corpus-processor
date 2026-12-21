@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/ELE.14329</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q124733777</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q124733777</dc:identifier>
+  <dc:title>A mechanistic framework of enemy release</dc:title>
+  <dc:creator>Brian, Joshua I.</dc:creator>
+  <dc:creator>Catford, Jane A.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-11-03</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>enemy release hypothesis</dc:subject>
+  <dc:subject>wikidata.org/entity/Q85759287</dc:subject>
+  <dc:subject>hypothesis:enemy release hypothesis</dc:subject>
+  <dc:subject>hypothesis:wikidata.org/entity/Q85759287</dc:subject>
+  <dc:subject>enemy release</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>The enemy release hypothesis (ERH) is the best‐known hypothesis explaining high performance (e.g. rapid population growth) of exotic species. However, the current framing of the ERH does not explicitly link evidence of enemy release with exotic performance. This leads to uncertainty regarding the role of enemy release in biological invasions. Here, we demonstrate that the effect of enemy release on exotic performance is the product of three factors: enemy impact, enemy diversity, and host adaptation. These factors are modulated by seven contexts: time since introduction, resource availability, phylogenetic relatedness of exotic and native species, host–enemy asynchronicity, number of introduction events, type of enemy, and strength of growth–defence trade‐offs. ERH‐focused studies frequently test different factors under different contexts. This can lead to inconsistent findings, which typifies current evidence for the ERH. For example, over 80% of meta‐analyses fail to consider ecological contexts which can alter study findings; we demonstrate this by re‐analysing a recent ERH synthesis. Structuring the ERH around factors and contexts promotes generalisable predictions about when and where exotic species may benefit from enemy release, empowering effective management. Our mechanistic factor–context framework clearly lays out the evidence required to support the ERH, unifies many enemy‐related invasion hypotheses, and enhances predictive capacity.</dc:description>
+</oai_dc:dc>

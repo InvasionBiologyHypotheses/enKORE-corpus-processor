@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS11100657</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q100313080</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q100313080</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598602</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS11100657</dc:identifier>
   <dc:title>Factors Affecting the Reproduction and Mass-Rearing of Sclerodermus brevicornis (Hymenoptera: Bethylidae), a Natural Enemy of Exotic Flat-Faced Longhorn Beetles (Coleoptera: Cerambycidae: Lamiinae)</dc:title>
   <dc:creator>Jucker, Costanza</dc:creator>
   <dc:creator>Hardy, Ian C W</dc:creator>
@@ -17,10 +17,9 @@
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Sclerodermus brevicornis</dc:subject>
-  <dc:subject>Hymenoptera</dc:subject>
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>beetles</dc:subject>
+  <dc:subject>beetle</dc:subject>
   <dc:subject>longhorn beetle</dc:subject>
   <dc:subject>Bethylidae</dc:subject>
   <dc:subject>enemy</dc:subject>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS71215850</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56423275</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56423275</dc:identifier>
-  <dc:identifier>doi:10.3390/RS71215850</dc:identifier>
   <dc:title>Distinguishing Early Successional Plant Communities Using Ground-Level Hyperspectral Data</dc:title>
   <dc:creator>Aneece, Itiya</dc:creator>
   <dc:creator>Epstein, Howard</dc:creator>
@@ -12,4 +12,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>plant community</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Abandoned agricultural fields have recently become more abundant in the U.S. and remain susceptible to species invasions after cultivation disturbance. As invasive species become more widespread with increases in anthropogenic activities, we need more effective ways to use limited resources for conservation of native ecosystems. Remote sensing can help us monitor the spread and effects of invasive species, and thus determine the species and locations to target for conservation. To examine this potential, we studied plant communities dominated by exotic invasive plant species in secondary successional fields in northern Virginia using ground-level hyperspectral data. Within these communities, ordination analyses of vegetation surveys revealed differences in species compositions among plots and fields. These differences among communities were also observed in the spectral data. Stepwise multiple linear regression analyses to determine which species influenced the ordination axes revealed that many of the influential species are considered invasive, again underscoring the influence of invasive species on community properties. Stepwise regression analyses also revealed that the most influential wavelengths for discrimination were distributed along the spectral profile from the visible to the near-infrared regions. A discriminant analysis using wavelengths selected with a principal components analysis demonstrated that different plant communities were separable using spectral data. These spectrally observable differences suggest that we can use hyperspectral data to distinguish among invasive-dominated successional plant communities in this region.</dc:description>
 </oai_dc:dc>

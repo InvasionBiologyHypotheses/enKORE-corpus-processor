@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1186/S40064-016-2487-8</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q36067361</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q36067361</dc:identifier>
-  <dc:identifier>doi:10.1186/S40064-016-2487-8</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4909684</dc:identifier>
   <dc:title>Range expansion of the invasive insect Greenidea (Trichosiphon) psidii (Hemiptera: Aphididae) in the Neotropical Region</dc:title>
   <dc:creator>Culik, P</dc:creator>
   <dc:creator>Ventura, José Aires</dc:creator>
@@ -14,7 +15,6 @@
   <dc:subject>Neotropical realm</dc:subject>
   <dc:subject>range expansion</dc:subject>
   <dc:subject>invasive insect</dc:subject>
-  <dc:subject>Hemiptera</dc:subject>
   <dc:subject>Aphididae</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>

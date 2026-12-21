@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0128295</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q35648547</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q35648547</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452258</dc:identifier>
+  <dc:title>SDMdata: A Web-Based Software Tool for Collecting Species Occurrence Records</dc:title>
+  <dc:creator>Kong, Xiaoquan</dc:creator>
+  <dc:creator>Huang, Minyi</dc:creator>
+  <dc:creator>Duan, Renyan</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2015-06-01</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Public Library of Science (PLoS)</dc:publisher>
+  <dc:description>It is important to easily and efficiently obtain high quality species distribution data for predicting the potential distribution of species using species distribution models (SDMs). There is a need for a powerful software tool to automatically or semi-automatically assist in identifying and correcting errors. Here, we use Python to develop a web-based software tool (SDMdata) to easily collect occurrence data from the Global Biodiversity Information Facility (GBIF) and check species names and the accuracy of coordinates (latitude and longitude). It is an open source software (GNU Affero General Public License/AGPL licensed) allowing anyone to access and manipulate the source code. SDMdata is available online free of charge from &lt;http://www.sdmserialsoftware.org/sdmdata/&gt;.</dc:description>
+</oai_dc:dc>

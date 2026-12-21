@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1653/024.103.0211</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q119791834</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q119791834</dc:identifier>
-  <dc:identifier>doi:10.1653/024.103.0211</dc:identifier>
   <dc:title>Field Efficacy of Insecticides for Management of Invasive Fall Armyworm, Spodoptera frugiperda (J. E. Smith) (Lepidoptera: Noctuidae) on Maize in India</dc:title>
   <dc:creator>Deshmukh, Sharanabasappa</dc:creator>
   <dc:creator>Pavithra, H. B.</dc:creator>
@@ -18,5 +18,7 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Noctuidae</dc:subject>
   <dc:subject>invasion management</dc:subject>
+  <dc:subject>India</dc:subject>
+  <dc:subject>Mythimna unipuncta</dc:subject>
   <dc:publisher>Walter de Gruyter GmbH</dc:publisher>
 </oai_dc:dc>

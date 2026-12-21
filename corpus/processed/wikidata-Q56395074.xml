@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F7060119</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56395074</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56395074</dc:identifier>
-  <dc:identifier>doi:10.3390/F7060119</dc:identifier>
   <dc:title>Managing Tree Diversity: A Comparison of Suburban Development in Two Canadian Cities</dc:title>
   <dc:creator>Nitoslawski, Sophie</dc:creator>
   <dc:creator>Duinker, Peter</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>invasion management</dc:subject>
   <dc:subject>urban invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Is (sub)urban forest diversity shaped by previous land use? This study was designed to quantitatively assess the impacts of subdivision development on urban tree-species composition in two Canadian cities: Halifax, Nova Scotia, and London, Ontario. The main goal was to determine whether cities with contrasting pre-urbanized or pre-settlement landscapes—woodlands in Halifax and agricultural fields in London—also revealed differences in urban tree diversity losses and/or gains due to urbanization. In each city, four residential neighbourhoods representing two age categories, older and newer (40–50 years, &lt;15 years), were examined and trees on three land types were sampled: public (street), private (residential), and remnant (woodland). All public street trees within the chosen neighbourhoods were inventoried and approximately 10% of the residential property lots were sampled randomly. Plots were examined in remnant forests in or near each city, representing the original forest habitats prior to agricultural and/or urban landscape transformations. Diameter at breast height, species richness and evenness, and proportions of native and non-native trees were measured. In both cities, streetscapes in newer neighbourhoods exhibit greater species richness and evenness, and are characterized by substantially more native trees. Despite this trend, developers and home owners continue to intensively plant non-native species on newer and smaller property lots. Older neighbourhoods in Halifax containing remnant forest stands hold the greatest number of native trees on private property, alluding to the importance of residual forest buffers and patches in promoting naturalness in the private urban forest. These results suggest that identifying and quantifying flows of species between green spaces during and after development is valuable in order to effectively promote native species establishment and enhance overall urban forest diversity.</dc:description>
 </oai_dc:dc>

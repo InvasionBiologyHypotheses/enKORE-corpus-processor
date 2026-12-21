@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S11538-011-9694-9</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q34040107</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q34040107</dc:identifier>
+  <dc:identifier>https://hal.archives-ouvertes.fr/hal-01257398/file/grh.pdf</dc:identifier>
+  <dc:title>Success rate of a biological invasion in terms of the spatial distribution of the founding population</dc:title>
+  <dc:creator>Garnier, Jimmy</dc:creator>
+  <dc:creator>Roques, Lionel</dc:creator>
+  <dc:creator>Hamel, François</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2011-10-05</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>biological invasion</dc:subject>
+  <dc:subject>modelling biological systems</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+</oai_dc:dc>

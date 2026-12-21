@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/LIFE11060531</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110756338</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110756338</dc:identifier>
-  <dc:identifier>doi:10.3390/LIFE11060531</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8226646</dc:identifier>
   <dc:title>Microsatellite Loci Reveal Genetic Diversity of Asian Callery Pear (Pyrus calleryana) in the Species Native Range and in the North American Cultivars</dc:title>
   <dc:creator>Sapkota, Shiwani</dc:creator>
   <dc:creator>Boggess, Sarah L</dc:creator>

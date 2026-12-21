@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.7717/PEERJ.10844</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111321991</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111321991</dc:identifier>
-  <dc:identifier>doi:10.7717/PEERJ.10844</dc:identifier>
-  <dc:title>Compositional and functional profiling of the rhizosphere microbiomes of the invasive weed &lt;i&gt;Ageratina adenophora&lt;/i&gt; and native plants</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937340</dc:identifier>
+  <dc:title>Compositional and functional profiling of the rhizosphere microbiomes of the invasive weed Ageratina adenophora and native plants</dc:title>
   <dc:creator>Xia, Yun</dc:creator>
   <dc:creator>Dong, Minghua</dc:creator>
   <dc:creator>Yu, Lei</dc:creator>

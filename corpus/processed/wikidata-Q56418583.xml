@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/IJGI5020009</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56418583</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56418583</dc:identifier>
-  <dc:identifier>doi:10.3390/IJGI5020009</dc:identifier>
   <dc:title>A Geosimulation Approach for Data Scarce Environments: Modeling Dynamics of Forest Insect Infestation across Different Landscapes</dc:title>
   <dc:creator>Anderson, Taylor</dc:creator>
   <dc:creator>Dragicevic, Suzana</dc:creator>
@@ -12,4 +12,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Insect infestation behaves as a complex system, characterized by non-linear spatial dynamics and emergent patterns that evolve from smaller to larger spatial scales. The emerald ash borer (EAB) is an invasive species that has infested and killed millions of ash trees across North America. Existing EAB models use traditional statistical approaches that often cannot address the spatiotemporal complexity emerging from EAB infestation processes. Moreover, these studies of insect infestation are limited by a lack of sufficient time series data. The objective of this study is to develop a geosimulation approach to overcome the challenge of data scarcity and represent EAB infestation at a regional scale. Geographic information systems (GIS), multi-criteria evaluation (MCE), and cellular automata (CA) are used to model EAB spread across different hypothetical landscape types. Simulation results represent EAB propagation and indicate different dynamics of spread for each landscape. Urban environments are identified as being at the greatest risk to the infestation. The proposed approach offers a theoretical framework and a modeling tool to represent the propagation of EAB infestation that can be applied with real geospatial datasets and potentially used in forest management strategies.</dc:description>
 </oai_dc:dc>

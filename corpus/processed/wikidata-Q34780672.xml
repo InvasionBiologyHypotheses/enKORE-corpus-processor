@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/MD12126254</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q34780672</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q34780672</dc:identifier>
-  <dc:identifier>doi:10.3390/MD12126254</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4278228</dc:identifier>
   <dc:title>Multiple beneficial lipids including lecithin detected in the edible invasive mollusk Crepidula fornicata from the French Northeastern Atlantic coast</dc:title>
   <dc:creator>Dagorn, Flore</dc:creator>
   <dc:creator>Buzin, Florence</dc:creator>

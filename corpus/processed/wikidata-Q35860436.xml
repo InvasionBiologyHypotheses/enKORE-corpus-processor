@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/COBI.12666</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q35860436</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q35860436</dc:identifier>
+  <dc:title>Importance of lethal control of invasive predators for island conservation</dc:title>
+  <dc:creator>Russell, James C</dc:creator>
+  <dc:creator>Jones, Holly P</dc:creator>
+  <dc:creator>Armstrong, Doug P</dc:creator>
+  <dc:creator>Courchamp, Franck</dc:creator>
+  <dc:creator>Kappes, Peter J</dc:creator>
+  <dc:creator>Seddon, Philip J</dc:creator>
+  <dc:creator>Oppel, Steffen</dc:creator>
+  <dc:creator>Rauzon, Mark J</dc:creator>
+  <dc:creator>Cowan, Phil E</dc:creator>
+  <dc:creator>Rocamora, Gérard</dc:creator>
+  <dc:creator>Genovesi, Piero</dc:creator>
+  <dc:creator>Bonnaud, Elsa</dc:creator>
+  <dc:creator>Keitt, Bradford S</dc:creator>
+  <dc:creator>Holmes, Nick D</dc:creator>
+  <dc:creator>Tershy, Bernie R</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2015-12-04</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>predation</dc:subject>
+  <dc:subject>island invasion</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/W8040121</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56409102</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56409102</dc:identifier>
-  <dc:identifier>doi:10.3390/W8040121</dc:identifier>
   <dc:title>Does Habitat Restoration Increase Coexistence of Native Stream Fishes with Introduced Brown Trout: A Case Study on the Middle Provo River, Utah, USA</dc:title>
   <dc:creator>Belk, Mark</dc:creator>
   <dc:creator>Billman, Eric</dc:creator>
@@ -21,5 +21,7 @@
   <dc:subject>invasion management</dc:subject>
   <dc:subject>habitat restoration</dc:subject>
   <dc:subject>stream fish</dc:subject>
+  <dc:subject>stream restoration</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Restoration of altered or degraded habitats is often a key component in the conservation plan of native aquatic species, but introduced species may influence the response of the native community to restoration. Recent habitat restoration of the middle section of the Provo River in central Utah, USA, provided an opportunity to evaluate the effect of habitat restoration on the native fish community in a system with an introduced, dominant predator—brown trout (Salmo trutta). To determine the change in distribution of fish species and community composition, we surveyed 200 m of each of the four study reaches both before restoration (1998) and after restoration (2007 and 2009). Juveniles and adults of six native species increased in distribution after restoration. The variation in fish community structure among reaches was lower post-restoration than pre-restoration. Overall, restoration of complex habitat in the middle Provo River led to increased pattern of coexistence between native fishes and introduced brown trout, but restoration activities did not improve the status of the river’s two rarest native fish species. Habitat restoration may only be completely successful in terms of restoring native communities when the abundance of invasive species can be kept at low levels.</dc:description>
 </oai_dc:dc>

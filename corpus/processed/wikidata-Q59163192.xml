@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/E17074959</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q59163192</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q59163192</dc:identifier>
-  <dc:identifier>doi:10.3390/E17074959</dc:identifier>
   <dc:title>Broad Niche Overlap between Invasive Nile Tilapia Oreochromis niloticus and Indigenous Congenerics in Southern Africa: Should We be Concerned?</dc:title>
   <dc:creator>Zengeya, Tsungai</dc:creator>
   <dc:creator>Booth, Anthony</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>niche overlap</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>This study developed niche models for the native ranges of Oreochromis andersonii, O. mortimeri, and O. mossambicus, and assessed how much of their range is climatically suitable for the establishment of O. niloticus, and then reviewed the conservation implications for indigenous congenerics as a result of overlap with O. niloticus based on documented congeneric interactions. The predicted potential geographical range of O. niloticus reveals a broad climatic suitability over most of southern Africa and overlaps with all the endemic congenerics. This is of major conservation concern because six of the eight river systems predicted to be suitable for O. niloticus have already been invaded and now support established populations. Oreochromis niloticus has been implicated in reducing the abundance of indigenous species through competitive exclusion and hybridisation. Despite these well-documented adverse ecological effects, O. niloticus remains one of the most widely cultured and propagated fish species in aquaculture and stock enhancements in the southern Africa sub-region. Aquaculture is perceived as a means of protein security, poverty alleviation, and economic development and, as such, any future decisions on its introduction will be based on the trade-off between socio-economic benefits and potential adverse ecological effects.</dc:description>
 </oai_dc:dc>

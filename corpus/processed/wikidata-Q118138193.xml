@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS11233248</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q118138193</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q118138193</dc:identifier>
+  <dc:title>Increased Invasion Risk of Tagetes minuta L. in China under Climate Change: A Study of the Potential Geographical Distributions</dc:title>
+  <dc:creator>Qi, Yuhan</dc:creator>
+  <dc:creator>Xian, Xiaoqing</dc:creator>
+  <dc:creator>Zhao, Haoxiang</dc:creator>
+  <dc:creator>Wang, Rui</dc:creator>
+  <dc:creator>Huang, Hongkun</dc:creator>
+  <dc:creator>Zhang, Yanping</dc:creator>
+  <dc:creator>Yang, Ming</dc:creator>
+  <dc:creator>Liu, Wanxue</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-11-26</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>Tagetes minuta</dc:subject>
+  <dc:subject>climate change</dc:subject>
+  <dc:subject>ecological invasion risk</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Tagetes minuta L., a member of the Tageftes genus belonging to the Asteraceae family, is a well-documented exotic plant native to South America that has become established in China. In this study, 784 occurrence records and 12 environmental variables were used to predict the potential geographical distributions (PGDs) of T. minuta under current and future climatic changes using an optimized MaxEnt model. The results showed that (1) three out of the twelve variables contributed the most to the model performance: isothermality (bio3), precipitation in the driest quarter (bio17), and precipitation in the warmest quarter (bio18); (2) the PGDs of T. minuta under the current climate covered 62.06 × 104 km2, mainly in North, South, and Southwest China; and (3) climate changes will facilitate the expansion of the PGDs of T. minuta under three shared socioeconomic pathways (SSP 1-2.6, SSP2-4.5, and SSP5-8.5) in both the 2030s and 2050s. The centroid of suitable habitats under SSP2-4.5 moved the longest distance. T. minuta has the capacity to expand in China, especially in Yunnan, where there exist no occurrence records. Customs, ports, and adjacent regions should strengthen the quarantine of imported goods and mobile personnel for T. minuta, and introduced seedlings should be isolated to minimize their introduction risk.</dc:description>
+</oai_dc:dc>

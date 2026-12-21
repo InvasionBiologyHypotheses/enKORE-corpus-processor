@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3389/FMICB.2021.685937</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q112291612</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q112291612</dc:identifier>
-  <dc:identifier>doi:10.3389/FMICB.2021.685937</dc:identifier>
-  <dc:title>Metagenomic Survey of the Highly Polyphagous &lt;i&gt;Anastrepha ludens&lt;/i&gt; Developing in Ancestral and Exotic Hosts Reveals the Lack of a Stable Microbiota in Larvae and the Strong Influence of Metamorphosis on Adult Gut Microbiota</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367737</dc:identifier>
+  <dc:title>Metagenomic Survey of the Highly Polyphagous Anastrepha ludens Developing in Ancestral and Exotic Hosts Reveals the Lack of a Stable Microbiota in Larvae and the Strong Influence of Metamorphosis on Adult Gut Microbiota</dc:title>
   <dc:creator>Aluja, Martín</dc:creator>
   <dc:creator>Zamora-Briseño, Jesús Alejandro</dc:creator>
   <dc:creator>Pérez-Brocal, Vicente</dc:creator>

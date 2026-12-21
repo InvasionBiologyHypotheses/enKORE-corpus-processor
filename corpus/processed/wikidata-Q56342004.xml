@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/SU9020249</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56342004</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56342004</dc:identifier>
-  <dc:identifier>doi:10.3390/SU9020249</dc:identifier>
   <dc:title>Exotic Invasive Shrub Glossy Buckthorn Reduces Restoration Potential for Native Forest Herbs</dc:title>
   <dc:creator>Hamelin, Caroline</dc:creator>
   <dc:creator>Gagnon, Daniel</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>forest restoration</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive glossy buckthorn could reduce restoration potential for understory native forest herbs by compromising their growth and biodiversity. Few studies of glossy buckthorn’s effects on forest herbs exist, and none were done in early-successional, partially open hardwood forests. This study was conducted in a mature hybrid poplar plantation invaded by buckthorn, located in southeastern Québec. We tested the effect of buckthorn removal on the growth of three forest herb species, whether this effect varied among species, and if canopy type (two poplar clones) influenced this effect. Forest herbs were planted in herbicide (buckthorn removed) and control treatments in the plantation understory, an environment similar to that of early-successional hardwood forests. Over the first two growing seasons, species showed specific reactions to buckthorn cover. Mean relative growth rate (RGR) for Asarum canadense and Polygonatum pubescens was increased in the herbicide treatment (48% and 33%, respectively) and decreased in the control treatment (−35% and −33%, respectively). Sanguinaria canadensis growth was the highest among species, with no difference between treatments. No effects of canopy type were detected. Results suggest that planting forest herbs for restoration purposes may be unsuccessful if buckthorn is present. Important changes in understory flora biodiversity are likely to occur over the long term in forests invaded by buckthorn.</dc:description>
 </oai_dc:dc>

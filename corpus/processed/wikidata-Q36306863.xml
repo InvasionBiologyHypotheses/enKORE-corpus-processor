@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1073/PNAS.1618416114</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q36306863</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q36306863</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5393207</dc:identifier>
+  <dc:title>Intensified agriculture favors evolved resistance to biological control</dc:title>
+  <dc:creator>Tomasetto, Federico</dc:creator>
+  <dc:creator>Tylianakis, Jason M</dc:creator>
+  <dc:creator>Reale, Marco</dc:creator>
+  <dc:creator>Wratten, Steve</dc:creator>
+  <dc:creator>Goldson, Stephen L</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-03-13</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.pnas.org/site/misc/userlicense.xhtml</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>agriculture</dc:subject>
+  <dc:subject>evolution of biotic invasiveness</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>National Academy of Sciences</dc:publisher>
+</oai_dc:dc>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.15560/14.4.613</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q101302874</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q101302874</dc:identifier>
   <dc:identifier>https://checklist.pensoft.net/lib/ajax_srv/article_elements_srv.php?action=download_pdf&amp;item_id=28662</dc:identifier>
-  <dc:identifier>doi:10.15560/14.4.613</dc:identifier>
   <dc:title>First record of the invasive coral Oculina patagonica de Angelis, 1908 (Cnidaria, Scleractinia) in the Gulf of Mexico</dc:title>
   <dc:creator>Campos, Jorge E</dc:creator>
   <dc:creator>García, Norberto A. Colín</dc:creator>
@@ -16,7 +16,6 @@
   <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Scleractinia</dc:subject>
-  <dc:subject>Cnidaria</dc:subject>
   <dc:subject>Gulf of Mexico</dc:subject>
   <dc:subject>invasive coral</dc:subject>
   <dc:subject>marine invasion</dc:subject>

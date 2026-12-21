@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/FISHES3020019</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60389648</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60389648</dc:identifier>
-  <dc:identifier>doi:10.3390/FISHES3020019</dc:identifier>
   <dc:title>Shifts in Eastern Mediterranean Fish Communities: Abundance Changes, Trait Overlap, and Possible Competition between Native and Non-Native Species</dc:title>
   <dc:creator>Arndt, Erik</dc:creator>
   <dc:creator>Givan, Or</dc:creator>
@@ -19,4 +19,5 @@
   <dc:subject>introduced species</dc:subject>
   <dc:subject>trait overlap</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>During the last few decades the fish community has changed substantially along the Eastern Mediterranean continental shelf, which is a hotspot of invasion by species that had migrated via the Suez Canal. Trawl data from the Israeli coast spanning two periods (1990–1994 and 2008–2011) were compared to identify species with substantial variation in their relative abundance between the two periods. The aim of this study was to examine if certain ecological traits characterize fish species showing an increase or decrease in relative abundance, and if non-indigenous fishes with strongly increasing populations may have caused the decline of native species with similar habitats and diets. We found that the main predictors of population trends were species length, habitat affinity, and maximum depth, with larger and soft bottom species displaying decreasing abundances. Comparing native and non-indigenous fishes with similar habitat and diet, we found a potential for competitive impact of the Indo-Pacific Plotosus lineatus and two Upeneus spp. on the native Mullus species. However, competition with non-indigenous fishes could not generally explain the dramatic decline of many other native species between the two study periods. Alternative causes, such as fishery pressure and increasing water temperature, are discussed.</dc:description>
 </oai_dc:dc>

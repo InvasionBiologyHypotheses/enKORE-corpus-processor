@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0196578</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q55260819</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q55260819</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0196578</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5955525</dc:identifier>
   <dc:title>Deterred but not preferred: Predation by native whelk Reishia clavigera on invasive bivalves</dc:title>
   <dc:creator>Astudillo, Juan C</dc:creator>
   <dc:creator>Astudillo, Juan C</dc:creator>
-  <dc:creator>Bonebrake, Timothy C</dc:creator>
-  <dc:creator>Leung, Kenneth Mei Yee</dc:creator>
+  <dc:creator>Bonebrake, Timothy C.</dc:creator>
+  <dc:creator>Leung, Kenneth</dc:creator>
   <dc:creator>Leung, Kenneth M Y</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2018-05-16</dc:date>

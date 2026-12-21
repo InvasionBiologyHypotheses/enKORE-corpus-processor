@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS8040334</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56408950</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56408950</dc:identifier>
-  <dc:identifier>doi:10.3390/RS8040334</dc:identifier>
   <dc:title>Evaluation of Continuous VNIR-SWIR Spectra versus Narrowband Hyperspectral Indices to Discriminate the Invasive Acacia longifolia within a Mediterranean Dune Ecosystem</dc:title>
   <dc:creator>Große-Stoltenberg, André</dc:creator>
   <dc:creator>Hellmann, Christine</dc:creator>
@@ -20,4 +20,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Hyperspectral remote sensing is an effective tool to discriminate plant species, providing vast potential to trace plant invasions for ecological assessments. However, necessary baseline information for the use of remote sensing data is missing for many high-impact invaders. Furthermore, the identification of the suitable classification algorithms and spectral regions for successfully classifying species remains an open field of research. Here, we tested the separability of the invasive tree Acacia longifolia from adjacent exotic and native vegetation in a Natura 2000 protected Mediterranean dune ecosystem. We used continuous visible, near-infrared and short wave infrared (VNIR-SWIR) data as well as vegetation indices at the leaf and canopy level for classification, comparing five different classification algorithms. We were able to successfully distinguish A. longifolia from surrounding vegetation based on vegetation indices. At the leaf level, radial-basis function kernel Support Vector Machine (SVM) and Random Forest (RF) achieved both a high Sensitivity (SVM: 0.83, RF: 0.78) and a high Positive Predicted Value (PPV) (0.86, 0.83). At the canopy level, RF was the classifier with an optimal balance of Sensitivity (0.75) and PPV (0.75). The most relevant vegetation indices were linked to the biochemical parameters chlorophyll, water, nitrogen, and cellulose as well as vegetation cover, which is in line with biochemical and ecophysiological properties reported for A. longifolia. Our results highlight the potential to use remote sensing as a tool for an early detection of A. longifolia in Mediterranean coastal ecosystems.</dc:description>
 </oai_dc:dc>

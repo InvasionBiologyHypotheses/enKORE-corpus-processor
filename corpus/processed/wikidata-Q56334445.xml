@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8030080</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56334445</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56334445</dc:identifier>
-  <dc:identifier>doi:10.3390/F8030080</dc:identifier>
   <dc:title>Effects of Host Variability on the Spread of Invasive Forest Diseases</dc:title>
   <dc:creator>Prospero, Simone</dc:creator>
   <dc:creator>Cleary, Michelle</dc:creator>
@@ -12,4 +12,5 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Biological invasions, resulting from deliberate and unintentional species transfers of insects, fungal and oomycete organisms, are a major consequence of globalization and pose a significant threat to biodiversity. Limiting damage by non-indigenous forest pathogens requires an understanding of their current and potential distributions, factors affecting disease spread, and development of appropriate management measures. In this review, we synthesize innate characteristics of invading organisms (notably mating system, reproduction type, and dispersal mechanisms) and key factors of the host population (namely host diversity, host connectivity, and host susceptibility) that govern spread and impact of invasive forest pathogens at various scales post-introduction and establishment. We examine spread dynamics for well-known invasive forest pathogens, Hymenoscyphus fraxineus (T. Kowalski) Baral, Queloz, Hosoya, comb. nov., causing ash dieback in Europe, and Cryphonectria parasitica, (Murr.) Barr, causing chestnut blight in both North America and Europe, illustrating the importance of host variability (diversity, connectivity, susceptibility) in their invasion success. While alien pathogen entry has proven difficult to control, and new biological introductions are indeed inevitable, elucidating the key processes underlying host variability is crucial for scientists and managers aimed at developing effective strategies to prevent future movement of organisms and preserve intact ecosystems.</dc:description>
 </oai_dc:dc>

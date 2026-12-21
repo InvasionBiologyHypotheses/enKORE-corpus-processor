@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/1365-2664.14184</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q114930737</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q114930737</dc:identifier>
+  <dc:title>Simulating the spread and establishment of alien species along aquatic and terrestrial transport networks: A multi‐pathway and high‐resolution approach</dc:title>
+  <dc:creator>Bagnara, Maurizio</dc:creator>
+  <dc:creator>Nowak, Larissa</dc:creator>
+  <dc:creator>Boehmer, Hans Juergen</dc:creator>
+  <dc:creator>Schöll, Franz</dc:creator>
+  <dc:creator>Schurr, Frank M</dc:creator>
+  <dc:creator>Seebens, Hanno</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-05-07</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by-nc/4.0/</dc:rights>
+  <dc:subject>introduction pathway</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>The introduction and further spread of many alien species have been a result of trade and transport. Consequently, alien species are often found close to traffic infrastructure and urban areas. To contain and manage the spread of alien species, it is essential to identify and predict major routes of spread, which cannot be obtained by applying common modelling approaches such as species distribution models. Here, we present a new model called CASPIAN to simulate the dispersal of alien species along traffic infrastructure and the establishment of populations along these routes. The model simulates simultaneous spread of species of up to eight different modes of transport along roads, railways and waterways. We calibrated and validated the model using two species that spread within Germany as case studies: the terrestrial plant Senecio inaequidens and the freshwater clam Corbicula fluminea, and performed a shortest path analysis to quantify the relative importance of individual routes for spread. The application of the model yielded detailed predictions of dispersal and establishment for &gt;600,000 segments of the traffic network throughout Germany. Once calibrated, the model captured the general spread dynamics of the two species with higher accuracy for the freshwater environment due to the higher quality of data available for the aquatic species. The quantification of spread routes using the shortest path analysis revealed a clear backbone of major routes of spread, which varied depending on the type of traffic network and the starting points considered. Major routes of spread aligned with high traffic intensities, but high traffic per se did not necessarily result in high spread intensities. Synthesis and application. By simulating the spreading dynamics of alien species along transport networks across multiple pathways, CASPIAN enables the identification of major spread routes along different dispersal pathways and quantification of their relative importance, which helps prioritising pathways of introduction as required by international biodiversity goals such as the CBD Aichi targets.</dc:description>
+</oai_dc:dc>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/MEC.12452</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q34986672</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q34986672</dc:identifier>
+  <dc:identifier>https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fmec.12452</dc:identifier>
+  <dc:title>Population genetic analyses provide insights on the introduction pathway and spread patterns of the North American forest pathogen Heterobasidion irregulare in Italy</dc:title>
+  <dc:creator>Garbelotto, M.</dc:creator>
+  <dc:creator>Guglielmo, F.</dc:creator>
+  <dc:creator>Mascheretti, S.</dc:creator>
+  <dc:creator>Croucher, P. J P.</dc:creator>
+  <dc:creator>Gonthier, P.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2013-08-29</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>pathogen spread</dc:subject>
+  <dc:subject>population genetics</dc:subject>
+  <dc:subject>Italy</dc:subject>
+  <dc:subject>Heterobasidion irregulare</dc:subject>
+  <dc:subject>Pinus</dc:subject>
+  <dc:subject>genetic diversity</dc:subject>
+  <dc:subject>biological invasion</dc:subject>
+  <dc:subject>military transport</dc:subject>
+  <dc:subject>genetic variation</dc:subject>
+  <dc:subject>introduced species</dc:subject>
+  <dc:subject>introduction pathway</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

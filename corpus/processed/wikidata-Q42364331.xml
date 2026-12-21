@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0185172</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q42364331</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q42364331</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0185172</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5614577</dc:identifier>
   <dc:title>The invasion, provenance and diversity of Vespa velutina Lepeletier (Hymenoptera: Vespidae) in Great Britain</dc:title>
   <dc:creator>Budge, Giles E</dc:creator>
   <dc:creator>Hodgetts, Jennifer</dc:creator>
@@ -18,7 +19,6 @@
   <dc:date>2017-09-26</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>Hymenoptera</dc:subject>
   <dc:subject>Vespa velutina</dc:subject>
   <dc:subject>Vespidae</dc:subject>
   <dc:subject>invasive species</dc:subject>

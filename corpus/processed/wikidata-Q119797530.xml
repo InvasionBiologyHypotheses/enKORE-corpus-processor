@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1614/IPSM-D-13-00055.1</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q119797530</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q119797530</dc:identifier>
-  <dc:identifier>doi:10.1614/IPSM-D-13-00055.1</dc:identifier>
-  <dc:title>Pushing toward Cogongrass (&lt;i&gt;Imperata cylindrica&lt;/i&gt;) Patch Eradication: The Influence of Herbicide Treatment and Application Timing on Cogongrass Rhizome Elimination</dc:title>
+  <dc:title>Pushing toward Cogongrass (Imperata cylindrica) Patch Eradication: The Influence of Herbicide Treatment and Application Timing on Cogongrass Rhizome Elimination</dc:title>
   <dc:creator>Aulakh, Jatinder S.</dc:creator>
   <dc:creator>Enloe, Stephen F.</dc:creator>
   <dc:creator>Loewenstein, Nancy J.</dc:creator>
@@ -12,6 +12,8 @@
   <dc:creator>Miller, James H.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2014-09-15</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://www.cambridge.org/core/terms</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>Imperata cylindrica</dc:subject>

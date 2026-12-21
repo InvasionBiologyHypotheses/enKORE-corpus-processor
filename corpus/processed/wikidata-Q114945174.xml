@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1071/PC18080</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q114945174</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q114945174</dc:identifier>
-  <dc:identifier>doi:10.1071/PC18080</dc:identifier>
   <dc:title>Understanding attitudes on new technologies to manage invasive species</dc:title>
   <dc:creator>Kirk, Nick</dc:creator>
   <dc:creator>Kannemeyer, Robyn</dc:creator>
@@ -11,9 +11,12 @@
   <dc:creator>Stronge, Dean</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2020-07-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by-nc-nd/4.0/</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>CSIRO Publishing</dc:publisher>
+  <dc:description>Invasive animal species threaten global biodiversity. In New Zealand invasive species threaten iconic native species, and scientists are seeking approval to research new technologies that might be capable of eradicating these invasive species. The aim of this research was to understand what New Zealanders with an interest in pest control consider to be the main risks and benefits of introducing new technologies to manage invasive species. We invited key informants to participate in the focus groups, selecting people with knowledge and experience of pest control issues in New Zealand. Data were collected from seven focus groups held in three locations across New Zealand. A thematic analysis of the data was then conducted in which three key themes emerged: concern about the risk of unintended consequences, the benefits of landscape-scale technologies, and New Zealand being an early adopter of new technologies. The focus groups articulated a variety of benefits from introducing new technologies – such as replacing dangerous poisons with non-toxic alternatives – but it was the risks of the new technologies that dominated the discussions. Given these results, we recommend an education and communication strategy focussed on social learning, in conjunction with a codesigned decision-making process, to help establish social licence for the application of potentially controversial technologies.</dc:description>
 </oai_dc:dc>

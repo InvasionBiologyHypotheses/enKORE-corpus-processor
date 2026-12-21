@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S42003-019-0398-2</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q64065315</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q64065315</dc:identifier>
-  <dc:identifier>doi:10.1038/S42003-019-0398-2</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6502939</dc:identifier>
   <dc:title>Artificial reefs facilitate tropical fish at their range edge</dc:title>
   <dc:creator>Paxton, Avery B</dc:creator>
   <dc:creator>Peterson, Charles H</dc:creator>
@@ -19,5 +20,5 @@
   <dc:subject>range edge</dc:subject>
   <dc:subject>artificial reef</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
-  <dc:description>AbstractSpatial planning increasingly incorporates theoretical predictions that artificial habitats assist species movement at or beyond range edges, yet evidence for this is uncommon. We conducted surveys of highly mobile fauna (fishes) on artificial habitats (reefs) on the southeastern USA continental shelf to test whether, in comparison to natural reefs, artificial reefs enhance local abundance and biomass of fishes at their poleward range margins. Here, we show that while temperate fishes were more abundant on natural reefs, tropical, and subtropical fishes exhibited higher abundances and biomasses on deep (25–35_m) artificial reefs. Further analyses reveal that this effect depended on feeding guilds because planktivorous and piscivorous but not herbivorous fishes were more abundant on artificial reefs. This is potentially due to heightened prey availability on and structural complexity of artificial reefs. Our findings demonstrate that artificial habitats can facilitate highly mobile species at range edges and suggest these habitats assist poleward species movement.</dc:description>
+  <dc:description>Spatial planning increasingly incorporates theoretical predictions that artificial habitats assist species movement at or beyond range edges, yet evidence for this is uncommon. We conducted surveys of highly mobile fauna (fishes) on artificial habitats (reefs) on the southeastern USA continental shelf to test whether, in comparison to natural reefs, artificial reefs enhance local abundance and biomass of fishes at their poleward range margins. Here, we show that while temperate fishes were more abundant on natural reefs, tropical, and subtropical fishes exhibited higher abundances and biomasses on deep (25–35 m) artificial reefs. Further analyses reveal that this effect depended on feeding guilds because planktivorous and piscivorous but not herbivorous fishes were more abundant on artificial reefs. This is potentially due to heightened prey availability on and structural complexity of artificial reefs. Our findings demonstrate that artificial habitats can facilitate highly mobile species at range edges and suggest these habitats assist poleward species movement.</dc:description>
 </oai_dc:dc>

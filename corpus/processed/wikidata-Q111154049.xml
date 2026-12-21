@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D12070278</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111154049</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111154049</dc:identifier>
-  <dc:identifier>doi:10.3390/D12070278</dc:identifier>
   <dc:title>Oral Microbiome Metabarcoding in Two Invasive Small Mammals from New Zealand</dc:title>
   <dc:creator>Emami-Khoyi, Arsalan</dc:creator>
   <dc:creator>Benmazouz, Isma</dc:creator>
-  <dc:creator>Paterson, Adrian Mark</dc:creator>
+  <dc:creator>Paterson, Adrian</dc:creator>
   <dc:creator>Ross, James</dc:creator>
-  <dc:creator>Murphy, Elaine</dc:creator>
+  <dc:creator>Murphy, Elaine C.</dc:creator>
   <dc:creator>Bothwell, Jennifer</dc:creator>
   <dc:creator>Alizadeh, Hossein</dc:creator>
   <dc:creator>Vuuren, Bettine</dc:creator>

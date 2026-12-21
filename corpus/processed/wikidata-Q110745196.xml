@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/ANI11123489</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110745196</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110745196</dc:identifier>
-  <dc:identifier>doi:10.3390/ANI11123489</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698064</dc:identifier>
   <dc:title>Invasion and Dispersion of the Exotic Species (Decapoda Cambaridae) in Yeongsan River Basin, South Korea</dc:title>
   <dc:creator>Choi, Jong-Yun</dc:creator>
   <dc:creator>Kim, Seong-Ki</dc:creator>

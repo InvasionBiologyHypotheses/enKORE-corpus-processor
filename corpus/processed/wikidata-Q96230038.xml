@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1126/SCIENCE.ABB9263</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q96230038</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q96230038</dc:identifier>
-  <dc:identifier>doi:10.1126/SCIENCE.ABB9263</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7286545</dc:identifier>
   <dc:title>Genomic surveillance reveals multiple introductions of SARS-CoV-2 into Northern California</dc:title>
   <dc:creator>Deng, Xianding</dc:creator>
   <dc:creator>Gu, Wei</dc:creator>
@@ -27,7 +28,6 @@
   <dc:creator>Starita, Lea M</dc:creator>
   <dc:creator>Famulare, Michael</dc:creator>
   <dc:creator>Chu, Helen Y</dc:creator>
-  <dc:creator>Shendure, Jay</dc:creator>
   <dc:creator>Jerome, Keith R.</dc:creator>
   <dc:creator>Anderson, Catie</dc:creator>
   <dc:creator>Gangavarapu, Karthik</dc:creator>
@@ -62,15 +62,5 @@
   <dc:subject>Northern California</dc:subject>
   <dc:subject>multiple introductions</dc:subject>
   <dc:publisher>American Association for the Advancement of Science (AAAS)</dc:publisher>
-  <dc:description>Epidemic in Northern California
-          
-            Genome sequencing of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) outbreaks is valuable for tracing the sources and perhaps for drawing lessons about preventing future outbreaks. Genomic analysis by Deng
-            et al.
-            revealed that Northern California experienced a complex series of introductions of the virus, deriving not only from state-to-state transmission but also from international travel by air and ship. The study highlights the importance of being able to rapidly test and trace contacts of positive cases to enable swift control.
-          
-          
-            Science
-            , this issue p.
-            582
-          </dc:description>
+  <dc:description>Epidemic in Northern California Genome sequencing of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) outbreaks is valuable for tracing the sources and perhaps for drawing lessons about preventing future outbreaks. Genomic analysis by Deng et al. revealed that Northern California experienced a complex series of introductions of the virus, deriving not only from state-to-state transmission but also from international travel by air and ship. The study highlights the importance of being able to rapidly test and trace contacts of positive cases to enable swift control. Science , this issue p. &lt;jats:related-article xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" issue="6503" page="582" related-article-type="in-this-issue" vol="369" xlink:href="10.1126/science.abb9263"&gt;582&lt;/jats:related-article&gt;</dc:description>
 </oai_dc:dc>

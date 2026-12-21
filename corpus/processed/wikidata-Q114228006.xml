@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10340-013-0512-Z</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q114228006</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q114228006</dc:identifier>
-  <dc:identifier>doi:10.1007/S10340-013-0512-Z</dc:identifier>
   <dc:title>The invasive mealybug Maconellicoccus hirsutus: lessons for its current range expansion in South America and invasive pest management in general</dc:title>
   <dc:creator>Culik, Mark P.</dc:creator>
   <dc:creator>Fornazier, Maurício José</dc:creator>
@@ -13,6 +13,8 @@
   <dc:creator>Zanuncio, José Cola</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2013-07-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>Maconellicoccus hirsutus</dc:subject>

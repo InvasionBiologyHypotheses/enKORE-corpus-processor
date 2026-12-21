@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/ITALIANBOTANIST.7.36386</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q114729435</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q114729435</dc:identifier>
-  <dc:identifier>doi:10.3897/ITALIANBOTANIST.7.36386</dc:identifier>
   <dc:title>Notulae to the Italian alien vascular flora: 7</dc:title>
   <dc:creator>Galasso, Gabriele</dc:creator>
   <dc:creator>Domina, Gianniantonio</dc:creator>
@@ -18,7 +18,7 @@
   <dc:creator>Calvia, Giacomo</dc:creator>
   <dc:creator>Cano-Ortiz, Ana</dc:creator>
   <dc:creator>Corti, Emilio</dc:creator>
-  <dc:creator>D’Amico, Francesco_S.</dc:creator>
+  <dc:creator>D’Amico, Francesco S.</dc:creator>
   <dc:creator>D’Antraccoli, Marco</dc:creator>
   <dc:creator>Di Turi, Alessandra</dc:creator>
   <dc:creator>Dutto, Moreno</dc:creator>
@@ -48,7 +48,7 @@
   <dc:creator>Peruzzi, Lorenzo</dc:creator>
   <dc:creator>Podda, Lina</dc:creator>
   <dc:creator>Prosser, Filippo</dc:creator>
-  <dc:creator>undefined, Simone Ravetto_Enri</dc:creator>
+  <dc:creator>Enri, Simone Ravetto</dc:creator>
   <dc:creator>Restivo, Silvana</dc:creator>
   <dc:creator>Roma-Marzio, Francesco</dc:creator>
   <dc:creator>Ruggero, Alessandro</dc:creator>

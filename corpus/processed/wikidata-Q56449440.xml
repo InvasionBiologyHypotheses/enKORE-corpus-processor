@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F5081982</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56449440</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56449440</dc:identifier>
-  <dc:identifier>doi:10.3390/F5081982</dc:identifier>
   <dc:title>Minimizing Risks of Invasive Alien Plant Species in Tropical Production Forest Management</dc:title>
   <dc:creator>Padmanaba, Michael</dc:creator>
   <dc:creator>Corlett, Richard</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2014-08-15</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>invasive species</dc:subject>
@@ -18,4 +18,5 @@
   <dc:subject>invasive plant</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Timber production is the most pervasive human impact on tropical forests, but studies of logging impacts have largely focused on timber species and vertebrates. This review focuses on the risk from invasive alien plant species, which has been frequently neglected in production forest management in the tropics. Our literature search resulted in 114 publications with relevant information, including books, book chapters, reports and papers. Examples of both invasions by aliens into tropical production forests and plantation forests as sources of invasions are presented. We discuss species traits and processes affecting spread and invasion, and silvicultural practices that favor invasions. We also highlight potential impacts of invasive plant species and discuss options for managing them in production forests. We suggest that future forestry practices need to reduce the risks of plant invasions by conducting surveillance for invasive species; minimizing canopy opening during harvesting; encouraging rapid canopy closure in plantations; minimizing the width of access roads; and ensuring that vehicles and other equipment are not transporting seeds of invasive species. Potential invasive species should not be planted within dispersal range of production forests. In invasive species management, forewarned is forearmed.</dc:description>
 </oai_dc:dc>

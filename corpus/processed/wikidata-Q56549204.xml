@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-012-0193-1</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56549204</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56549204</dc:identifier>
-  <dc:identifier>doi:10.1007/S10530-012-0193-1</dc:identifier>
   <dc:title>Microsporidian disease of the invasive amphipod Dikerogammarus villosus and the potential for its transfer to local invertebrate fauna</dc:title>
   <dc:creator>Bacela-Spychalska, Karolina</dc:creator>
   <dc:creator>Wattier, Rémi A.</dc:creator>
@@ -15,5 +15,6 @@
   <dc:subject>Dikerogammarus villosus</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Cucumispora dikerogammari</dc:subject>
+  <dc:subject>invasive amphipod</dc:subject>
   <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
 </oai_dc:dc>

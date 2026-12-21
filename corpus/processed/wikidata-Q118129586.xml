@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1098/RSTB.2020.0117</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q118129586</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q118129586</dc:identifier>
+  <dc:title>Epigenetics and the success of invasive plants</dc:title>
+  <dc:creator>Mounger, Jeannie</dc:creator>
+  <dc:creator>Ainouche, Malika L.</dc:creator>
+  <dc:creator>Bossdorf, Oliver</dc:creator>
+  <dc:creator>Cavé-Radet, Armand</dc:creator>
+  <dc:creator>Li, Bo</dc:creator>
+  <dc:creator>Parepa, Madalin</dc:creator>
+  <dc:creator>Salmon, Armel</dc:creator>
+  <dc:creator>Yang, Ji</dc:creator>
+  <dc:creator>Richards, Christina L.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2021-04-19</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://royalsociety.org/-/media/journals/author/Licence-to-Publish-20062019-final.pdf</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>The Royal Society</dc:publisher>
+</oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D7030229</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60503282</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60503282</dc:identifier>
-  <dc:identifier>doi:10.3390/D7030229</dc:identifier>
   <dc:title>The Importance of Scaling for Detecting Community Patterns: Success and Failure in Assemblages of Introduced Species</dc:title>
   <dc:creator>Allen, Craig</dc:creator>
   <dc:creator>Angeler, David</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>introduced species</dc:subject>
   <dc:subject>invasion detection</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Community saturation can help to explain why biological invasions fail. However, previous research has documented inconsistent relationships between failed invasions (i.e., an invasive species colonizes but goes extinct) and the number of species present in the invaded community. We use data from bird communities of the Hawaiian island of Oahu, which supports a community of 38 successfully established introduced birds and where 37 species were introduced but went extinct (failed invasions). We develop a modified approach to evaluate the effects of community saturation on invasion failure. Our method accounts (1) for the number of species present (NSP) when the species goes extinct rather than during its introduction; and (2) scaling patterns in bird body mass distributions that accounts for the hierarchical organization of ecosystems and the fact that interaction strength amongst species varies with scale. We found that when using NSP at the time of extinction, NSP was higher for failed introductions as compared to successful introductions, supporting the idea that increasing species richness and putative community saturation mediate invasion resistance. Accounting for scale-specific patterns in body size distributions further improved the relationship between NSP and introduction failure. Results show that a better understanding of invasion outcomes can be obtained when scale-specific community structure is accounted for in the analysis.</dc:description>
 </oai_dc:dc>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/SDATA.2018.71</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q52881067</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q52881067</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5914284</dc:identifier>
+  <dc:title>DataTri, a database of American triatomine species occurrence</dc:title>
+  <dc:creator>Ceccarelli, Soledad</dc:creator>
+  <dc:creator>Balsalobre, Agustín</dc:creator>
+  <dc:creator>Medone, Paula</dc:creator>
+  <dc:creator>Cano, María Eugenia</dc:creator>
+  <dc:creator>Gonçalves, Rodrigo Gurgel</dc:creator>
+  <dc:creator>Feliciangeli, Dora</dc:creator>
+  <dc:creator>Vezzani, Darío</dc:creator>
+  <dc:creator>Wisnivesky-Colli, Cristina</dc:creator>
+  <dc:creator>Gorla, David E</dc:creator>
+  <dc:creator>Marti, Gerardo A</dc:creator>
+  <dc:creator>Rabinovich, Jorge E</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2018-04-24</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>database</dc:subject>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:subject>Triatominae</dc:subject>
+  <dc:subject>Trypanosoma cruzi</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Trypanosoma cruzi , the causative agent of Chagas disease, is transmitted to mammals - including humans - by insect vectors of the subfamily Triatominae. We present the results of a compilation of triatomine occurrence and complementary ecological data that represents the most complete, integrated and updated database ( DataTri) available on triatomine species at a continental scale. This database was assembled by collecting the records of triatomine species published from 1904 to 2017, spanning all American countries with triatomine presence. A total of 21815 georeferenced records were obtained from published literature, personal fieldwork and data provided by colleagues. The data compiled includes 24 American countries, 14 genera and 135 species. From a taxonomic perspective, 67.33% of the records correspond to the genus Triatoma , 20.81% to Panstrongylus , 9.01% to Rhodnius and the remaining 2.85% are distributed among the other 11 triatomine genera. We encourage using DataTri information in various areas, especially to improve knowledge of the geographical distribution of triatomine species and its variations in time.</dc:description>
+</oai_dc:dc>

@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F3030799</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56546568</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56546568</dc:identifier>
-  <dc:identifier>doi:10.3390/F3030799</dc:identifier>
   <dc:title>Habitat Modeling of Alien Plant Species at Varying Levels of Occupancy</dc:title>
   <dc:creator>Lemke, Dawn</dc:creator>
   <dc:creator>Brown, Jennifer A.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2012-09-07</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>habitat</dc:subject>
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>habitat model</dc:subject>
   <dc:subject>introduced plant</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Distribution models of invasive plants are very useful tools for conservation management. There are challenges in modeling expanding populations, especially in a dynamic environment, and when data are limited. In this paper, predictive habitat models were assessed for three invasive plant species, at differing levels of occurrence, using two different habitat modeling techniques: logistic regression and maximum entropy. The influence of disturbance, spatial and temporal heterogeneity, and other landscape characteristics is assessed by creating regional level models based on occurrence records from the USDA Forest Service’s Forest Inventory and Analysis database. Logistic regression and maximum entropy models were assessed independently. Ensemble models were developed to combine the predictions of the two analysis approaches to obtain a more robust prediction estimate. All species had strong models with Area Under the receiver operator Curve (AUC) of &gt;0.75. The species with the highest occurrence, Ligustrum spp., had the greatest agreement between the models (93%). Lolium arundinaceum had the most disagreement between models at 33% and the lowest AUC values. Overall, the strength of integrative modeling in assessing and understanding habitat modeling was demonstrated.</dc:description>
 </oai_dc:dc>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41396-022-01293-W</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q118130076</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q118130076</dc:identifier>
-  <dc:identifier>doi:10.1038/S41396-022-01293-W</dc:identifier>
   <dc:title>Acquisition and evolution of enhanced mutualism—an underappreciated mechanism for invasive success?</dc:title>
   <dc:creator>Sheng, Min</dc:creator>
   <dc:creator>Rosche, Christoph</dc:creator>
@@ -22,6 +22,8 @@
   <dc:creator>Lekberg, Ylva</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2022-07-23</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://academic.oup.com/pages/standard-publication-reuse-rights</dc:rights>
   <dc:subject>theme:invasion success</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
   <dc:subject>invasion success</dc:subject>

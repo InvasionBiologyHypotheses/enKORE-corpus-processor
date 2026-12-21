@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F9040170</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110625834</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110625834</dc:identifier>
-  <dc:identifier>doi:10.3390/F9040170</dc:identifier>
   <dc:title>Managing the Early Warning Systems of Invasive Species of Plants, Birds, and Mammals in Natural and Planted Pine Forests</dc:title>
   <dc:creator>Martínez-Jauregui, María</dc:creator>
   <dc:creator>Soliño, Mario</dc:creator>
@@ -19,4 +19,5 @@
   <dc:subject>pine forest</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Plantations with alien forest species could be a major way for invasive plant and animal species to become introduced and naturally established in a territory, but the sensitivity of plantations with native forest species to invasive plant and animal species is still unknown. This paper studies the probability of the presence and the richness of invasive species of three different taxa (plants, birds, and mammals) in pine forests of southwestern Europe. To do so, the relative contribution from natural and planted forests is analysed to explain the presence and the richness of invasive species in 3950 cells (10 km × 10 km) covering Spain after controlling for the possible effects of variables related to geography, climate, land use, landscape, and human pressure on the environment. Our results show that man’s influence on the establishment of invasive species is notable. However, those forests that are the most intensely managed by man, such as pine plantations with native species, seem less susceptible to the establishment and propagation of invasive species. Reasons may be found in those planted pine forests being closely monitored, controlled, and managed by man. Therefore, it is argued that efforts related to the early warning systems of invasive species should be focused on natural pine forests.</dc:description>
 </oai_dc:dc>

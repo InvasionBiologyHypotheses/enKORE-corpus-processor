@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS9111120</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q118137902</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q118137902</dc:identifier>
+  <dc:title>Appling the One-Class Classification Method of Maxent to Detect an Invasive Plant Spartina alterniflora with Time-Series Analysis</dc:title>
+  <dc:creator>Liu, Xiang</dc:creator>
+  <dc:creator>Liu, Huiyu</dc:creator>
+  <dc:creator>Gong, Haibo</dc:creator>
+  <dc:creator>Lin, Zhenshan</dc:creator>
+  <dc:creator>Lv, Shicheng</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-11-04</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>Spartina alterniflora</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Spartina alterniflora has become the main invasive plant along the Chinese coast and now threatens the local ecological environment. Accurately monitoring the distribution of S. alterniflora is urgent and essential for developing cost-effective control strategies. In this study, we applied the One-Class Classification (OCC) methods of Maximum entropy (Maxent) and Biased Support Vector Machine (BSVM) based on Landsat time-series imagery to detect the species on the middle coast of Jiangsu in east China. We conducted four experimental setups (i.e., single-scene analysis, time-series analysis, Normalized Difference Vegetation Index (NDVI) time-series analysis and a compressed time-series analysis), using OCC methods to recognize the species. Then, we tested the performance of a compressed time-series model for S. alterniflora detection and evaluated the expansibility of this approach when it was applied to a larger region. Our principal findings are as follows: (1) Maxent and BSVM performed equally well, and Maxent appeared to have a more balanced performance over the summer months; (2) the Maxent model with the Default Parameter Set (Maxent-DPS) showed a slightly higher accuracy and more overfitting than Maxent with the Akaike Information Criterion corrected for small samples sizes (AICc)-selected parameter set model, but a t-test found no significant difference between these two settings; (3) April and December were deemed to be important periods for the detection of S. alterniflora; (4) a compressed time-series analysis model—including only three variables (December NDVI, March green and the third Principal Component in January, PC3)—yielded higher accuracy than single-scene analyses, which indicated that time-series analysis can better detect S. alterniflora than single-scene analyses; and (5) the Maxent model using the reconstructed optimal variables and 70 training samples over a larger region produced encouraging results with an overall accuracy of 90.88% and a Kappa of 0.78. The one-class classification method combined with a phenology-based detection strategy is therefore promising for the application of the long-term detection of S. alterniflora over extended areas.</dc:description>
+</oai_dc:dc>

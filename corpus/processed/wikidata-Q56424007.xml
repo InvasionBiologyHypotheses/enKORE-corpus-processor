@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S11829-015-9396-6</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q56424007</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q56424007</dc:identifier>
+  <dc:title>Invertebrate community turnover following control of an invasive weed</dc:title>
+  <dc:creator>Watts, Corinne</dc:creator>
+  <dc:creator>Ranson, Helen</dc:creator>
+  <dc:creator>Thorpe, Stephen</dc:creator>
+  <dc:creator>Cave, Vanessa</dc:creator>
+  <dc:creator>Clarkson, Beverley</dc:creator>
+  <dc:creator>Thornburrow, Danny</dc:creator>
+  <dc:creator>Bartlam, Scott</dc:creator>
+  <dc:creator>Bodmin, Kerry</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2015-10-12</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://www.springer.com/tdm</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive weed</dc:subject>
+  <dc:subject>invertebrate community</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+</oai_dc:dc>

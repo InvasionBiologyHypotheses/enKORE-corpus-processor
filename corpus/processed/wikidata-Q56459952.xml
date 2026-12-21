@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.4000/RGA.2373</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56459952</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56459952</dc:identifier>
-  <dc:identifier>doi:10.4000/RGA.2373</dc:identifier>
   <dc:title>The paradox when managing the riparian zones of rivers with engineered embankments in The French prealps</dc:title>
   <dc:creator>Evette, André</dc:creator>
   <dc:creator>Zanetti, Caroline</dc:creator>
@@ -13,13 +13,15 @@
   <dc:type>journal article</dc:type>
   <dc:date>2014-03-26</dc:date>
   <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by-nc-nd/4.0/</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:subject>ecological engineering</dc:subject>
   <dc:subject>stream ecology</dc:subject>
   <dc:subject>riparian zone</dc:subject>
-  <dc:subject>embankment</dc:subject>
+  <dc:subject>thoroughfare embankment</dc:subject>
   <dc:subject>French Alps</dc:subject>
   <dc:publisher>OpenEdition</dc:publisher>
+  <dc:description>Rivers in the Prealps have undergone considerable embankment and channelization work over recent centuries. The current management of these embankments often excludes woody plants for safety reasons. However, alluvial vegetation and riparian zones can play important ecological roles by providing often very biodiverse environments and acting as biological corridors.There is a paradox when managing these embankments between the security requirement to exclude woody plants and the ecological imperative to add vegetation. Experiments carried out under the Géni’Alp Interreg project in the French and Swiss Prealps have improved our knowledge of both risks to embankments by the root systems of ligneous plants and the impact of creating artificial riverbanks on biodiversity.This article aims to explain this paradox in the light of the results of these experiments. It presents an analysis of the size and spatial extension of the root systems of trees and shrubs extracted from the riverbanks and the embankments of two alpine streams. It also compares the results of findings on the taxonomic diversity of vegetation and ground beetles, as well as the diversity of benthic macrofauna between three types of banks: riprap, bioengineered and ‘natural’. Based on these elements, this paper explores the management tradeoffs faced by river maintenance engineers and offers suggestions on how to meet this dual challenge.</dc:description>
 </oai_dc:dc>

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/IJERPH17103450</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q95320618</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q95320618</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7277938</dc:identifier>
-  <dc:identifier>doi:10.3390/IJERPH17103450</dc:identifier>
   <dc:title>Detection of Exotic Mosquito Species (Diptera: Culicidae) at International Airports in Europe</dc:title>
   <dc:creator>Ibáñez-Justicia, Adolfo</dc:creator>
   <dc:creator>Smitz, Nathalie</dc:creator>
@@ -21,7 +21,7 @@
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>invasion biology</dc:subject>
-  <dc:subject>Culicidae</dc:subject>
+  <dc:subject>mosquito</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>invasion detection</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0108843</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q34277507</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q34277507</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0108843</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4182540</dc:identifier>
   <dc:title>Negative effects of an exotic grass invasion on small-mammal communities</dc:title>
-  <dc:creator>Freeman, Eric D</dc:creator>
-  <dc:creator>Sharp, Tiffanny R</dc:creator>
-  <dc:creator>Larsen, Randy T</dc:creator>
-  <dc:creator>Knight, Robert N</dc:creator>
-  <dc:creator>Slater, Steven J</dc:creator>
-  <dc:creator>McMillan, Brock R</dc:creator>
+  <dc:creator>Freeman, Eric D.</dc:creator>
+  <dc:creator>Sharp, Tiffanny R.</dc:creator>
+  <dc:creator>Larsen, Randy T.</dc:creator>
+  <dc:creator>Knight, Robert N.</dc:creator>
+  <dc:creator>Slater, Steven J.</dc:creator>
+  <dc:creator>McMillan, Brock R.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2014-09-30</dc:date>
   <dc:language>en</dc:language>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/INSECTS11070441</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q97565517</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q97565517</dc:identifier>
-  <dc:identifier>doi:10.3390/INSECTS11070441</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7411575</dc:identifier>
   <dc:title>Genetic Diversity in Invasive Populations of Argentine Stem Weevil Associated with Adaptation to Biocontrol</dc:title>
   <dc:creator>Harrop, Thomas W R</dc:creator>
   <dc:creator>Lec, Marissa F Le</dc:creator>
@@ -14,7 +15,7 @@
   <dc:creator>Skelly, John</dc:creator>
   <dc:creator>Ganesh, Siva</dc:creator>
   <dc:creator>Ashby, Rachael</dc:creator>
-  <dc:creator>Jacobs, Jeanne M. E.</dc:creator>
+  <dc:creator>Jacobs, Jeanne</dc:creator>
   <dc:creator>Goldson, Stephen</dc:creator>
   <dc:creator>Dearden, Peter K</dc:creator>
   <dc:type>journal article</dc:type>

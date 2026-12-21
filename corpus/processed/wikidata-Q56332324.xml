@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/FWB.12717</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56332324</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56332324</dc:identifier>
   <dc:identifier>http://eprints.whiterose.ac.uk/95687</dc:identifier>
-  <dc:identifier>doi:10.1111/FWB.12717</dc:identifier>
   <dc:title>Feeding behaviour, predatory functional responses and trophic interactions of the invasive Chinese mitten crab (Eriocheir sinensis) and signal crayfish (Pacifastacus leniusculus)</dc:title>
   <dc:creator>Rosewarne, Paula J</dc:creator>
   <dc:creator>Mortimer, Robert J.G.</dc:creator>
@@ -19,23 +19,10 @@
   <dc:subject>wikidata.org/entity/Q115322315</dc:subject>
   <dc:subject>hypothesis:invasional meltdown hypothesis</dc:subject>
   <dc:subject>hypothesis:wikidata.org/entity/Q115322315</dc:subject>
-  <dc:subject>Chinese mitten crab</dc:subject>
+  <dc:subject>Eriocheir sinensis</dc:subject>
   <dc:subject>signal crayfish</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>trophic interaction</dc:subject>
   <dc:publisher>Wiley</dc:publisher>
-  <dc:description>Summary
-
-
-Freshwaters are subject to particularly high rates of species introductions; hence, invaders increasingly co‐occur and may interact to enhance impacts on ecosystem structure and function. As trophic interactions are a key mechanism by which invaders influence communities, we used a combination of approaches to investigate the feeding preferences and community impacts of two globally invasive large benthic decapods that co‐occur in freshwaters: the signal crayfish (Pacifastacus leniusculus) and Chinese mitten crab (Eriocheir sinensis).
-
-In laboratory preference tests, both consumed similar food items, including chironomids, isopods and the eggs of two coarse fish species. In a comparison of predatory functional responses with a native crayfish (Austropotamobius pallipes), juvenile E._sinensis had a greater predatory intensity than the native A._pallipes on the keystone shredder Gammarus pulex, and also displayed a greater preference than P._leniusculus for this prey item.
-
-In outdoor mesocosms (n_=_16) used to investigate community impacts, the abundance of amphipods, isopods, chironomids and gastropods declined in the presence of decapods, and a decapod &gt;gastropod &gt;periphyton trophic cascade was detected when both species were present. Eriocheir sinensis affected a wider range of animal taxa than P._leniusculus.
-
-Stable‐isotope and gut‐content analysis of wild‐caught adult specimens of both invaders revealed a wide and overlapping range of diet items including macrophytes, algae, terrestrial detritus, macroinvertebrates and fish. Both decapods were similarly enriched in 15N and occupied the same trophic level as Ephemeroptera, Odonata and Notonecta. Eriocheir sinensis δ13C values were closely aligned with macrophytes indicating a reliance on energy from this basal resource, supported by evidence of direct consumption from gut contents. Pacifastacus leniusculus δ13C values were intermediate between those of terrestrial leaf litter and macrophytes, suggesting reliance on both allochthonous and autochthonous energy pathways.
-
-Our results suggest that E._sinensis is likely to exert a greater per capita impact on the macroinvertebrate communities in invaded systems than P._leniusculus, with potential indirect effects on productivity and energy flow through the community.
-
-</dc:description>
+  <dc:description>Freshwaters are subject to particularly high rates of species introductions; hence, invaders increasingly co‐occur and may interact to enhance impacts on ecosystem structure and function. As trophic interactions are a key mechanism by which invaders influence communities, we used a combination of approaches to investigate the feeding preferences and community impacts of two globally invasive large benthic decapods that co‐occur in freshwaters: the signal crayfish ( Pacifastacus leniusculus ) and Chinese mitten crab ( Eriocheir sinensis ). In laboratory preference tests, both consumed similar food items, including chironomids, isopods and the eggs of two coarse fish species. In a comparison of predatory functional responses with a native crayfish ( Austropotamobius pallipes ), juvenile E. sinensis had a greater predatory intensity than the native A. pallipes on the keystone shredder Gammarus pulex , and also displayed a greater preference than P. leniusculus for this prey item. In outdoor mesocosms ( n = 16) used to investigate community impacts, the abundance of amphipods, isopods, chironomids and gastropods declined in the presence of decapods, and a decapod &gt;gastropod &gt;periphyton trophic cascade was detected when both species were present. Eriocheir sinensis affected a wider range of animal taxa than P. leniusculus . Stable‐isotope and gut‐content analysis of wild‐caught adult specimens of both invaders revealed a wide and overlapping range of diet items including macrophytes, algae, terrestrial detritus, macroinvertebrates and fish. Both decapods were similarly enriched in 15 N and occupied the same trophic level as Ephemeroptera, Odonata and Notonecta. Eriocheir sinensis δ 13 C values were closely aligned with macrophytes indicating a reliance on energy from this basal resource, supported by evidence of direct consumption from gut contents. Pacifastacus leniusculus δ 13 C values were intermediate between those of terrestrial leaf litter and macrophytes, suggesting reliance on both allochthonous and autochthonous energy pathways. Our results suggest that E. sinensis is likely to exert a greater per capita impact on the macroinvertebrate communities in invaded systems than P. leniusculus , with potential indirect effects on productivity and energy flow through the community.</dc:description>
 </oai_dc:dc>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/S41598-024-53344-1</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q124757534</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q124757534</dc:identifier>
+  <dc:title>Exploring the effects of competition and predation on the success of biological invasion through mathematical modeling</dc:title>
+  <dc:creator>Rivera-Estay, Viviana</dc:creator>
+  <dc:creator>Córdova-Lepe, Fernando</dc:creator>
+  <dc:creator>Moreno-Gómez, Felipe N.</dc:creator>
+  <dc:creator>Benitez, Hugo</dc:creator>
+  <dc:creator>Gutiérrez, Rodrigo</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2024-02-22</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>biological invasion</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Biological invasions are a major cause of species extinction and biodiversity loss. Exotic predators are the type of introduced species that have the greatest negative impact, causing the extinction of hundreds of native species. Despite this, they continue to be intentionally introduced by humans. Understanding the causes that determine the success of these invasions is a challenge within the field of invasion biology. Mathematical models play a crucial role in understanding and predicting the behavior of exotic species in different ecosystems. This study examines the effect of predation and competition on the invasion success of an exotic generalist predator in a native predator-prey system. Considering that the exotic predator both consumes the native prey and competes with the native predator, it is necessary to study the interplay between predation and competition, as one of these interspecific interactions may either counteract or contribute to the impact of the other on the success of a biological invasion. Through a mathematical model, represented by a system of ordinary differential equations, it is possible to describe four different scenarios upon the arrival of the exotic predator in a native predator-prey system. The conditions for each of these scenarios are described analytically and numerically. The numerical simulations are performed considering the American mink ( Mustela vison ), an invasive generalist predator. The results highlight the importance of considering the interplay between interspecific interactions for understanding biological invasion success.</dc:description>
+</oai_dc:dc>

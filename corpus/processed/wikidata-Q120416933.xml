@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1016/J.SCIAF.2023.E01775</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q120416933</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q120416933</dc:identifier>
+  <dc:title>Experimental control tests of Pistia stratiotes L., an invasive aquatic plant of lentic habitats (Fez, Morocco)</dc:title>
+  <dc:creator>Chadli, Chaimae</dc:creator>
+  <dc:creator>Mardi, Lamyae</dc:creator>
+  <dc:creator>Boualam, Omar</dc:creator>
+  <dc:creator>Bouslamti, Rabia</dc:creator>
+  <dc:creator>Ennabili, Abdeslam</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-09-15</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://www.elsevier.com/tdm/userlicense/1.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>Pistia stratiotes</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>Morocco</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Elsevier BV</dc:publisher>
+</oai_dc:dc>

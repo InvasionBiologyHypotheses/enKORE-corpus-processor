@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0197569</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q55382652</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q55382652</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5999092</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0197569</dc:identifier>
   <dc:title>A simple, cost-effective emitter for controlled release of fish pheromones: Development, testing, and application to management of the invasive sea lamprey</dc:title>
   <dc:creator>Wagner, C Michael</dc:creator>
   <dc:creator>Hanson, James E.</dc:creator>

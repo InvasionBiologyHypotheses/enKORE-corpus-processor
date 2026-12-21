@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/COBI.12885</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q36226509</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q36226509</dc:identifier>
+  <dc:title>Control of invasive rats on islands and priorities for future action</dc:title>
+  <dc:creator>Duron, Quiterie</dc:creator>
+  <dc:creator>Shiels, Aaron B</dc:creator>
+  <dc:creator>Vidal, Eric</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2016-12-16</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive rodent</dc:subject>
+  <dc:subject>island invasion</dc:subject>
+  <dc:subject>invasive rat</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/ZOOKEYS.622.9420</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q28822050</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q28822050</dc:identifier>
-  <dc:identifier>doi:10.3897/ZOOKEYS.622.9420</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5096407</dc:identifier>
   <dc:title>Combined morphological and molecular data unveils relationships of Pseudobranchiomma (Sabellidae, Annelida) and reveals higher diversity of this intriguing group of fan worms in Australia, including potentially introduced species</dc:title>
   <dc:creator>Capa, María</dc:creator>
   <dc:creator>Murray, Anna</dc:creator>

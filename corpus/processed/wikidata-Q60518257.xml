@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS70201225</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60518257</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60518257</dc:identifier>
-  <dc:identifier>doi:10.3390/RS70201225</dc:identifier>
   <dc:title>Field Spectroscopy in the VNIR-SWIR Region to Discriminate between Mediterranean Native Plants and Exotic-Invasive Shrubs Based on Leaf Tannin Content</dc:title>
   <dc:creator>Lehmann, Jan</dc:creator>
   <dc:creator>Große-Stoltenberg, André</dc:creator>
@@ -15,4 +15,5 @@
   <dc:subject>shrub</dc:subject>
   <dc:subject>invasive shrub</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The invasive shrub, Acacia longifolia, native to southeastern Australia, has a negative impact on vegetation and ecosystem functioning in Portuguese dune ecosystems. In order to spectrally discriminate A. longifolia from other non-native and native species, we developed a classification model based on leaf reflectance spectra (350–2500 nm) and condensed leaf tannin content. High variation of leaf tannin content is common for Mediterranean shrub and tree species, in particular between N-fixing and non-N-fixing species, as well as within the genus, Acacia. However, variation in leaf tannin content has not been studied in coastal dune ecosystems in southwest Portugal. We hypothesized that condensed tannin concentration varies significantly across species, further allowing for distinguishing invasive, nitrogen-fixing A. longifolia from other vegetation based on leaf spectral reflectance data. Spectral field measurements were carried out using an ASD FieldSpec FR spectroradiometer attached to an ASD leaf clip in order to collect 750 in situ leaf reflectance spectra of seven frequent plant species at three study sites in southwest Portugal. We applied partial least squares (PLS) regression to predict the obtained leaf reflectance spectra of A. longifolia individuals to their corresponding tannin concentration. A. longifolia had the lowest tannin concentration of all investigated species. Four wavelength regions (675–710 nm, 1060–1170 nm, 1360–1450 nm and 1630–1740 nm) were identified as being highly correlated with tannin concentration. A spectra-based classification model of the different plant species was calculated using a principal component analysis-linear discriminant analysis (PCA-LDA). The best prediction of A. longifolia was achieved by using wavelength regions between 1360–1450 nm and 1630–1740 nm, resulting in a user’s accuracy of 98.9%. In comparison, selecting the entire wavelength range, the best user accuracy only reached 86.5% for A. longifolia individuals.</dc:description>
 </oai_dc:dc>

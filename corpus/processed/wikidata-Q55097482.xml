@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3389/FPLS.2018.00664</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q55097482</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q55097482</dc:identifier>
+  <dc:title>Land Cover and Climate Change May Limit Invasiveness of Rhododendron ponticum in Wales</dc:title>
+  <dc:creator>Manzoor, Syed Amir</dc:creator>
+  <dc:creator>Griffiths, Geoffrey</dc:creator>
+  <dc:creator>Iizuka, Kotaro</dc:creator>
+  <dc:creator>Lukac, Martin</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2018-05-18</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>climate change</dc:subject>
+  <dc:subject>Rhododendron ponticum</dc:subject>
+  <dc:subject>Wales</dc:subject>
+  <dc:subject>land cover</dc:subject>
+  <dc:publisher>Frontiers Media SA</dc:publisher>
+  <dc:description>Invasive plant species represent a serious threat to biodiversity precipitating a sustained global effort to eradicate or at least control the spread of this phenomenon. Current distribution ranges of many invasive species are likely to be modified in the future by land cover and climate change. Thus, invasion management can be made more effective by forecasting the potential spread of invasive species. Rhododendron ponticum (L.) is an aggressive invasive species which appears well suited to western areas of the UK. We made use of MAXENT modeling environment to develop a current distribution model and to assess the likely effects of land cover and climatic conditions (LCCs) on the future distribution of this species in the Snowdonia National park in Wales. Six global circulation models (GCMs) and two representative concentration pathways (RCPs), together with a land cover simulation for 2050 were used to investigate species' response to future environmental conditions. Having considered a range of environmental variables as predictors and carried out the AICc-based model selection, we find that under all LCCs considered in this study, the range of R. ponticum in Wales is likely to contract in the future. Land cover and topographic variables were found to be the most important predictors of the distribution of R. ponticum. This information, together with maps indicating future distribution trends will aid the development of mitigation practices to control R. ponticum.</dc:description>
+</oai_dc:dc>

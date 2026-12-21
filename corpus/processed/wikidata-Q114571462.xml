@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.5194/ISPRS-ARCHIVES-XLII-5-781-2018</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q114571462</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q114571462</dc:identifier>
+  <dc:title>EXPOSING AND PROVIDING ACCESS TO INDIAN BIORESOURCE INFORMATION NETWORK (IBIN) SPECIES OCCURRENCE DATASET AS WEB SERVICE USING OGC WPS STANDARD</dc:title>
+  <dc:creator>Oberai, K.</dc:creator>
+  <dc:creator>Jasoria, M.</dc:creator>
+  <dc:creator>Saran, S.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2018-11-19</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>web service</dc:subject>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Copernicus GmbH</dc:publisher>
+  <dc:description>Species occurrence data are collected by many researchers worldwide as record of species present at a specific time at some defined place as part of biological field investigation serving as primary or secondary dataset. These datasets reside in separate silos across numerous distributed systems having different formats limiting its usage to full potential. IBIN portal provides a single window for accessing myriad spatial/non-spatial data on bioresources of the country. To promote reuse of occurrence dataset among organizations in an interoperable format including support for integration across various platforms &amp; programming languages, it is been exposed as web service using OGC Web Processing Service (WPS) standard. WPS provides standardized interface for performing online geo-processing by exposing spatial processes, algorithms and calculations thereby enabling machine to machine communication and wider usage in various scenarios (e.g. service chaining etc.). Open source ZOO-project is used for developing the ‘Species Search’ WPS service. WPS takes inputs as either the species name or bounding box or shapefile defining the area of interest and returns queryable OGC complaint Web Map Service (WMS) as output with specie(s) occurrences represented in grid (5km x 5km) format, with each grid possessing attributes like specie(s) name, family, state, medicinal detail etc. WPS process can be invoked asynchronously, enabling proper feedback regarding status of the job submitted. JavaScript based web client for consuming this service has also been developed along with custom QGIS plugin to allow potential users to access the same in GIS software for wider reusability.</dc:description>
+</oai_dc:dc>

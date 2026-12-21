@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/EVA.12837</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q95293812</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q95293812</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7045713</dc:identifier>
+  <dc:title>A genome-wide investigation of the worldwide invader Sargassum muticum shows high success albeit (almost) no genetic diversity</dc:title>
+  <dc:creator>Cam, Sabrina Le</dc:creator>
+  <dc:creator>Daguin-Thiébaut, Claire</dc:creator>
+  <dc:creator>Bouchemousse, Sarah</dc:creator>
+  <dc:creator>Engelen, Aschwin H</dc:creator>
+  <dc:creator>Mieszkowska, Nova</dc:creator>
+  <dc:creator>Viard, Frédérique</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2019-08-14</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>Sargassum muticum</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>genetic diversity</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Twenty years of genetic studies of marine invaders have shown that successful invaders are often characterized by native and introduced populations displaying similar levels of genetic diversity. This pattern is presumably due to high propagule pressure and repeated introductions. The opposite pattern is reported in this study of the brown seaweed, Sargassum muticum, an emblematic species for circumglobal invasions. Albeit demonstrating polymorphism in the native range, microsatellites failed to detect any genetic variation over 1,269 individuals sampled from 46 locations over the Pacific–Atlantic introduction range. Single‐nucleotide polymorphisms (SNPs) obtained from ddRAD sequencing revealed some genetic variation, but confirmed severe founder events in both the Pacific and Atlantic introduction ranges. Our study thus exemplifies the need for extreme caution in interpreting neutral genetic diversity as a proxy for invasive potential. Our results confirm a previously hypothesized transoceanic secondary introduction from NE Pacific to Europe. However, the SNP panel unexpectedly revealed two additional distinct genetic origins of introductions. Also, conversely to scenarios based on historical records, southern rather than northern NE Pacific populations could have seeded most of the European populations. Finally, the most recently introduced populations showed the lowest selfing rates, suggesting higher levels of recombination might be beneficial at the early stage of the introduction process (i.e., facilitating evolutionary novelties), whereas uniparental reproduction might be favored later in sustainably established populations (i.e., sustaining local adaptation).</dc:description>
+</oai_dc:dc>

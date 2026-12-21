@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/V13122507</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110809286</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110809286</dc:identifier>
-  <dc:identifier>doi:10.3390/V13122507</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704790</dc:identifier>
   <dc:title>Vector Competence of the Invasive Mosquito Species for Arboviruses and Interference with a Novel Insect Specific Virus</dc:title>
   <dc:creator>Jansen, Stephanie</dc:creator>
   <dc:creator>Cadar, Dániel</dc:creator>

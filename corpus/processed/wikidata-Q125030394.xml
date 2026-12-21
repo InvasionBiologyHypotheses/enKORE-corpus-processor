@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/1365-2664.14466</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q125030394</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q125030394</dc:identifier>
+  <dc:title>Incorporating metapopulation dynamics to inform invasive species management: Evaluating bighead and silver carp control strategies in the Illinois River</dc:title>
+  <dc:creator>Kallis, Jahn</dc:creator>
+  <dc:creator>Erickson, Richard A</dc:creator>
+  <dc:creator>Coulter, David P</dc:creator>
+  <dc:creator>Coulter, Alison A.</dc:creator>
+  <dc:creator>Brey, Marybeth</dc:creator>
+  <dc:creator>Catalano, Matt</dc:creator>
+  <dc:creator>Dettmers, John</dc:creator>
+  <dc:creator>Garvey, James E.</dc:creator>
+  <dc:creator>Irons, Kevin</dc:creator>
+  <dc:creator>Marschall, Elizabeth A</dc:creator>
+  <dc:creator>Rose, Kenneth</dc:creator>
+  <dc:creator>Wildhaber, Mark L.</dc:creator>
+  <dc:creator>Glover, David</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-07-28</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by-nc-nd/4.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+  <dc:description>Invasive species management can benefit from predictive models that incorporate spatially explicit demographics and dispersal to guide resource allocation decisions. We used invasive bigheaded carps (Hypophthalmichthys spp.) in the Illinois River, USA as a case study to create a spatially explicit model to evaluate the allocation of future management efforts. Specifically, we compared additional harvest (e.g. near the invasion front vs. source populations) and enhanced movement deterrents to meet the management goal of reducing abundance at the invasion front. We found additional harvest in lower river pools (i.e. targeting source populations) more effectively limited population sizes upriver at the invasion front compared to allocating the same harvest levels near the invasion front. Likewise, decreasing passage (i.e. lock and dam structures) at the farthest, feasible downriver location limited invasion front population size more than placing movement deterrents farther upriver. Synthesis and applications. Our work highlights the benefits of adopting a multipronged approach for invasive species management, combining suppression of source populations with disrupting movement between source and sink populations thereby producing compounding benefits for control. Our results also demonstrate the importance of considering metapopulation dynamics for invasive species control programs when achieving long‐term management goals.</dc:description>
+</oai_dc:dc>

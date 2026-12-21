@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1098/RSBL.2004.0199</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56784793</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56784793</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1810115</dc:identifier>
-  <dc:identifier>doi:10.1098/RSBL.2004.0199</dc:identifier>
   <dc:title>Global patterns of introduction effort and establishment success in birds</dc:title>
   <dc:creator>Cassey, Phillip</dc:creator>
   <dc:creator>Blackburn, Tim M</dc:creator>

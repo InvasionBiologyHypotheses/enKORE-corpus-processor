@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/ZOOKEYS.150.2002</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q21090405</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q21090405</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3234447</dc:identifier>
+  <dc:title>Literature based species occurrence data of birds of northeast India</dc:title>
+  <dc:creator>Narwade, Sujit</dc:creator>
+  <dc:creator>Kalra, Mohit</dc:creator>
+  <dc:creator>Jagdish, Rajkumar</dc:creator>
+  <dc:creator>Varier, Divya</dc:creator>
+  <dc:creator>Satpute, Sagar</dc:creator>
+  <dc:creator>Khan, Noor</dc:creator>
+  <dc:creator>Talukdar, Gautam</dc:creator>
+  <dc:creator>Mathur, V B</dc:creator>
+  <dc:creator>Vasudevan, Karthikeyan</dc:creator>
+  <dc:creator>Pundir, Dinesh Singh</dc:creator>
+  <dc:creator>Chavan, Vishwas</dc:creator>
+  <dc:creator>Sood, Rajesh</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2011-11-28</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://creativecommons.org/licenses/by/3.0/</dc:rights>
+  <dc:subject>India</dc:subject>
+  <dc:subject>occurrence data</dc:subject>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Pensoft Publishers</dc:publisher>
+  <dc:description>The northeast region of India is one of the world's most significant biodiversity hotspots. One of the richest bird areas in India, it is an important route for migratory birds and home to many endemic bird species. This paper describes a literature-based dataset of species occurrences of birds of northeast India. The occurrence records documented in the dataset are distributed across eleven states of India, viz.: Arunachal Pradesh, Assam, Bihar, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura, Uttar Pradesh and West Bengal. The geospatial scope of the dataset represents 24 to 29 degree North latitude and 78 to 94 degree East longitude, and it comprises over 2400 occurrence records. These records have been collated from scholarly literature published between1915 and 2008, especially from the Journal of the Bombay Natural History Society (JBNHS). The temporal scale of the dataset represents bird observations recorded between 1909 and 2007. The dataset has been developed by employing MS Excel. The key elements in the database are scientific name, taxonomic classification, temporal and geospatial details including geo-coordinate precision, data collector, basis of record and primary source of the data record. The temporal and geospatial quality of more than 50% of the data records has been enhanced retrospectively. Where possible, data records are annotated with geospatial coordinate precision to the nearest minute. This dataset is being constantly updated with the addition of new data records, and quality enhancement of documented occurrences. The dataset can be used in species distribution and niche modeling studies. It is planned to expand the scope of the dataset to collate bird species occurrences across the Indian peninsula.</dc:description>
+</oai_dc:dc>

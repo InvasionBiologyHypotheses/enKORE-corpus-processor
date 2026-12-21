@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-024-03281-X</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q125073634</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q125073634</dc:identifier>
+  <dc:title>Factors influencing naturalisation success in horticultural species: a case study using planting records from the inception of a planned city</dc:title>
+  <dc:creator>Palit, Rakhi</dc:creator>
+  <dc:creator>O. Downey, Paul</dc:creator>
+  <dc:creator>Duncan, Richard P.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2024-03-19</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>horticulture</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Worldwide, many invasive plant species are garden escapees. While weed risk assessment can identify new plant introductions with weedy potential, it does not address the large number of non-native plant species already present in many regions, the majority of which are horticultural species. Here we evaluate the drivers of plant naturalisation success using historical data on the horticultural woody species planted in Canberra, Australia. Canberra provides a unique opportunity to study plant naturalisation as it is a planned city with extensive horticultural plantings originating from government nurseries that kept extensive records documenting the planting efforts from the city’s inception. We identified factors linked to naturalisation success in 1439 horticultural, woody, non-native species planted in Canberra over 150 years by fitting univariate and multivariate regression models, and identified both direct and indirect effects using path analysis in a Bayesian framework. We found species were more likely to naturalise with greater planting effort, longer residence time, smaller seeds and dispersal mechanisms linked to wind and animal vectors. Cold-hardy and tall plants were also more likely to naturalise, although cold hardiness and height mostly affected naturalisation success indirectly via planting effort. These findings can aid in generating quantitative risk assessment models to predict woody garden species that would naturalise and pose the greatest risk of becoming invasive in the future.</dc:description>
+</oai_dc:dc>

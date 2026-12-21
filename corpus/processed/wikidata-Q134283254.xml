@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10980-024-01978-X</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q134283254</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q134283254</dc:identifier>
+  <dc:title>Combining graph theory and spatially-explicit, individual-based models to improve invasive species control strategies at a regional scale</dc:title>
+  <dc:creator>Drake, Joseph</dc:creator>
+  <dc:creator>O’Malley, Grace</dc:creator>
+  <dc:creator>Kraft, John</dc:creator>
+  <dc:creator>Mims, Meryl C.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2024-10-25</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Context Invasive species cause widespread species extinction and economic loss. There is an increasing need to identify ways to efficiently target control efforts from local to regional scales. Objectives Our goal was to test whether prioritizing managed habitat using different treatments based on spatial measures of connectivity, including graph-theoretic measures, can improve management of invasive species and whether the level of control effort affects treatment performance. We also explored how uncertainty in biological variables, such as dispersal ability, affects measures performance. Methods We used a spatially-explicit, individual-based model (sIBM) based on the American bullfrog (Lithobates catesbeianus), a globally pervasive invasive species. Simulations were informed by geographic data from part of the American bullfrog’s non-native range in southeastern Arizona, USA where they are known to pose a threat to native species. Results We found that total bullfrog populations and occupancy declined in response to all treatments regardless of effort level or patch prioritization methods. The most effective spatial prioritization was effort-dependent and varied depending on spatial context, but frequently a buffer strategy was most effective. Treatments were also sensitive to dispersal ability. Performance of treatments prioritizing habitat patches using betweenness centrality improved with increasing dispersal ability, while performance of eigenvalue centrality improved as dispersal ability decreased. Conclusions With the careful application of connectivity measures to prioritize control efforts, similar reductions in invasive species population size and occupancy could be achieved with less than half the effort of sub-optimal connectivity measures at higher effort rates. More work is needed to determine if trait-based generalities may define appropriate connectivity measures for specific suites of dispersal abilities, demographic traits, and population dynamics.</dc:description>
+</oai_dc:dc>

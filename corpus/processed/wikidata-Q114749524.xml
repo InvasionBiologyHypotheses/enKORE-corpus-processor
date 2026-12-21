@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D14010022</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q114749524</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q114749524</dc:identifier>
-  <dc:identifier>doi:10.3390/D14010022</dc:identifier>
   <dc:title>Cydalima perspectalis in Poland—8 Years of Invasion against the Background of Three Other Invasive Species</dc:title>
   <dc:creator>Bereś, Paweł Krystian</dc:creator>
   <dc:creator>Ziętara, Patrycja</dc:creator>
@@ -16,7 +16,7 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Cydalima perspectalis</dc:subject>
   <dc:subject>horse-chestnut leaf miner</dc:subject>
-  <dc:subject>European Corn Borer</dc:subject>
+  <dc:subject>Ostrinia nubilalis</dc:subject>
   <dc:subject>Diabrotica virgifera</dc:subject>
   <dc:subject>Poland</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

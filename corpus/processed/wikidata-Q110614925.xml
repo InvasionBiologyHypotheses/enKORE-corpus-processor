@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS10102144</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110614925</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110614925</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS10102144</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8538053</dc:identifier>
   <dc:title>High Phenotypic Plasticity in a Prominent Plant Invader along Altitudinal and Temperature Gradients</dc:title>
   <dc:creator>Gentili, Rodolfo</dc:creator>
   <dc:creator>Ambrosini, Roberto</dc:creator>

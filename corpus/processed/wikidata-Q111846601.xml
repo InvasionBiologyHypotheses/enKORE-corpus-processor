@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/W13213043</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111846601</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111846601</dc:identifier>
-  <dc:identifier>doi:10.3390/W13213043</dc:identifier>
   <dc:title>Complexity of the Relationship between Environmental Factors, Interspecific Competition, and Intrinsic Traits of the Species in Explaining the Invasive Success of Gobio lozanoi Doadrio &amp; Madeira, 2004</dc:title>
   <dc:creator>Barca, Sandra</dc:creator>
   <dc:creator>Vieira-Lanero, Rufino</dc:creator>
   <dc:creator>Nachón, David Jose</dc:creator>
   <dc:creator>Sánchez-Hernández, Javier</dc:creator>
   <dc:creator>Carmen Cobo, María</dc:creator>
-  <dc:creator>Cobo, Fernando</dc:creator>
+  <dc:creator>Gradín, Fernando Cobo</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2021-11-03</dc:date>
   <dc:language>en</dc:language>

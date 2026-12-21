@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F6103501</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56426096</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56426096</dc:identifier>
-  <dc:identifier>doi:10.3390/F6103501</dc:identifier>
   <dc:title>Native and Alien Plant Species Richness Response to Soil Nitrogen and Phosphorus in Temperate Floodplain and Swamp Forests</dc:title>
   <dc:creator>Hrivnák, Richard</dc:creator>
   <dc:creator>Slezák, Michal</dc:creator>
@@ -20,4 +20,5 @@
   <dc:subject>forest invasion</dc:subject>
   <dc:subject>introduced plant</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Soil nitrogen and phosphorus are commonly limiting elements affecting plant species richness in temperate zones. Our species richness-ecological study was performed in alder-dominated forests representing temperate floodplains (streamside alder forests of Alnion incanae alliance) and swamp forests (alder carrs of Alnion glutinosae alliance) in the Western Carpathians. Species richness (i.e., the number of vascular plants in a vegetation plot) was analyzed separately for native and alien vascular plants in 240 vegetation plots across the study area covering Slovakia, northern Hungary and southern Poland. The relationship between the species richness of each plant group and total soil nitrogen content, plant-available phosphorus and carbon to nitrogen (C/N) ratio was analyzed by generalized linear mixed models (GLMM) with Poisson error distribution and log-link function. The number of recorded native and alien species was 17–84 (average 45.4) and 0–9 (average 1.5) species per plot, respectively. The GLMMs were statistically significant (p ˂ 0.001) for both plant groups, but the total explained variation was higher for native (14%) than alien plants (9%). The richness of native species was negatively affected by the total soil nitrogen content and plant-available phosphorus, whereas the C/N ratio showed a positive impact. The alien richness was predicted only by the total soil nitrogen content showing a negative effect.</dc:description>
 </oai_dc:dc>

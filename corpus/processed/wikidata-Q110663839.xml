@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/NEOBIOTA.69.71851</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110663839</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110663839</dc:identifier>
-  <dc:identifier>doi:10.3897/NEOBIOTA.69.71851</dc:identifier>
   <dc:title>Corythucha arcuata (Say, 1832) (Hemiptera, Tingidae) in its invasive range in Europe: perception, knowledge and willingness to act in foresters and citizens</dc:title>
   <dc:creator>Bălăcenoiu, Flavius</dc:creator>
   <dc:creator>Japelj, Anže</dc:creator>
@@ -23,7 +23,6 @@
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Corythucha arcuata</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Hemiptera</dc:subject>
   <dc:subject>Tingidae</dc:subject>
   <dc:subject>invasive range</dc:subject>
   <dc:subject>introduced species</dc:subject>

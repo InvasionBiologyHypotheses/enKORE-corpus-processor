@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/AGRONOMY11061074</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111154614</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111154614</dc:identifier>
-  <dc:identifier>doi:10.3390/AGRONOMY11061074</dc:identifier>
   <dc:title>Impact of an Exotic Invasive Pest, Spodoptera frugiperda (Lepidoptera: Noctuidae), on Resident Communities of Pest and Natural Enemies in Maize Fields in Kenya</dc:title>
   <dc:creator>Sokame, Bonoukpoè Mawuko</dc:creator>
   <dc:creator>Musyoka, Boaz</dc:creator>
@@ -12,7 +12,7 @@
   <dc:creator>Sevgan, Subramanian</dc:creator>
   <dc:creator>Kilalo, Dora Chao</dc:creator>
   <dc:creator>Juma, Gérald</dc:creator>
-  <dc:creator>Calatayud, Paul-Andre</dc:creator>
+  <dc:creator>Calatayud, Paul-André</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2021-05-26</dc:date>
   <dc:language>en</dc:language>
@@ -21,7 +21,6 @@
   <dc:subject>theme:wikidata.org/entity/Q112148709</dc:subject>
   <dc:subject>Spodoptera frugiperda</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Lepidoptera</dc:subject>
   <dc:subject>Noctuidae</dc:subject>
   <dc:subject>invasion impact</dc:subject>
   <dc:subject>Kenya</dc:subject>

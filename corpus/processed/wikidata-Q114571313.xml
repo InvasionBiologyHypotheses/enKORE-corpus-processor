@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.5194/WE-11-1-2011</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q114571313</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q114571313</dc:identifier>
+  <dc:title>Pattern of species occurrence in detritus-based communities with variable connectivity</dc:title>
+  <dc:creator>Bellisario, B.</dc:creator>
+  <dc:creator>Cerfolli, F.</dc:creator>
+  <dc:creator>Nascetti, G.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2011-05-11</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Copernicus GmbH</dc:publisher>
+  <dc:description>Patterns and mechanisms of species occurrence in space and time are outstanding questions in community and conservation ecology. Much of the current debate focuses on randomness or non-randomness in the structuring process of ecological communities, and the extent to which local/deterministic or regional/stochastic processes may drive their composition. However, a categorical subdivision could be misleading, as community composition may be driven by a continuum between neutral- and niche-based processes. For instance, in spatially structured systems local processes may surpass regional processes over time or across space to derive non-random metacommunity structure, suggesting the filtering role of the environment in mediating the pattern of species occurrence. In this work we study the temporal composition of detritus-based communities, which are an essential component in many aquatic and terrestrial ecosystems. We used data about macroinvertebrate colonization of leaf detritus in different sites of a patchy-connected system, to measure the co-occurrence of species on the detrital resource and evaluate the role of the spatial configuration and the environmental variability in determining the community’s composition. Our results show the importance of considering the joint role of regional and local processes in mediating stochastic and deterministic mechanisms in species assemblage, with important outcomes from a conservation point of view.</dc:description>
+</oai_dc:dc>

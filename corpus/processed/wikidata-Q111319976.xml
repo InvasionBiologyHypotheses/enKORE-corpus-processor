@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.7717/PEERJ.13012</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111319976</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111319976</dc:identifier>
-  <dc:identifier>doi:10.7717/PEERJ.13012</dc:identifier>
-  <dc:title>Diversity and pathogenicity of &lt;i&gt;Alternaria&lt;/i&gt; species associated with the invasive plant &lt;i&gt;Ageratina adenophora&lt;/i&gt; and local plants</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8893028</dc:identifier>
+  <dc:title>Diversity and pathogenicity of Alternaria species associated with the invasive plant Ageratina adenophora and local plants</dc:title>
   <dc:creator>Li, Yu-Xuan</dc:creator>
   <dc:creator>Dong, Xing-Fan</dc:creator>
   <dc:creator>Yang, Ai-Ling</dc:creator>

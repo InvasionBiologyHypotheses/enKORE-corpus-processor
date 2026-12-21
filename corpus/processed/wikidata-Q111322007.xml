@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS11010107</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111322007</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111322007</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS11010107</dc:identifier>
-  <dc:title>Review of the Biology, Distribution, and Management of the Invasive Fireweed (&lt;i&gt;Senecio madagascariensis&lt;/i&gt; Poir)</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747533</dc:identifier>
+  <dc:title>Review of the Biology, Distribution, and Management of the Invasive Fireweed (Senecio madagascariensis Poir)</dc:title>
   <dc:creator>Wijayabandara, Kusinara</dc:creator>
   <dc:creator>Campbell, Shane</dc:creator>
   <dc:creator>Vitelli, Joseph</dc:creator>

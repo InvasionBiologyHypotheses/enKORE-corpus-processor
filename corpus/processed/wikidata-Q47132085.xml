@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1371/JOURNAL.PONE.0190018</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q47132085</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q47132085</dc:identifier>
-  <dc:identifier>doi:10.1371/JOURNAL.PONE.0190018</dc:identifier>
-  <dc:title>Nest signature changes throughout colony cycle and after social parasite invasion in social wasps.</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5736209</dc:identifier>
+  <dc:title>Nest signature changes throughout colony cycle and after social parasite invasion in social wasps</dc:title>
   <dc:creator>Elia, Marta</dc:creator>
   <dc:creator>Blancato, Giuliano</dc:creator>
   <dc:creator>Picchi, Laura</dc:creator>

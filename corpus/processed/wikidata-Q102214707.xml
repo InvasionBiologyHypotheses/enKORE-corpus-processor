@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/COBI.13592</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q102214707</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q102214707</dc:identifier>
-  <dc:identifier>doi:10.1111/COBI.13592</dc:identifier>
   <dc:title>Invasion costs, impacts, and human agency: Response to Sagoff 2020</dc:title>
   <dc:creator>Cuthbert, Ross N</dc:creator>
   <dc:creator>Bacher, Sven</dc:creator>
@@ -36,5 +36,5 @@
   <dc:subject>economic cost</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>Wiley</dc:publisher>
-  <dc:description>AbstractArticle impact statement: In an era of profound biodiversity crisis, invasion costs, invader impacts, and human agency should not be dismissed.</dc:description>
+  <dc:description>Article impact statement : In an era of profound biodiversity crisis, invasion costs, invader impacts, and human agency should not be dismissed.</dc:description>
 </oai_dc:dc>

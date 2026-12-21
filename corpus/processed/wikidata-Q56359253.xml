@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F8010002</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56359253</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56359253</dc:identifier>
-  <dc:identifier>doi:10.3390/F8010002</dc:identifier>
   <dc:title>Independent Effects of Invasive Shrubs and Deer Herbivory on Plant Community Dynamics</dc:title>
   <dc:creator>Ward, Jeffrey</dc:creator>
   <dc:creator>Williams, Scott</dc:creator>
@@ -17,4 +17,5 @@
   <dc:subject>plant community</dc:subject>
   <dc:subject>community dynamics</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Both invasive species and deer herbivory are recognized as locally important drivers of plant community dynamics. However, few studies have examined whether their effects are synergistic, additive, or antagonistic. At three study areas in southern New England, we examined the interaction of white-tailed deer (Odocoileus virginianus Zimmermann) herbivory and three levels of invasive shrub control over seven growing seasons on the dynamics of nine herbaceous and shrub guilds. Although evidence of synergistic interactions was minimal, the separate effects of invasive shrub control and deer herbivory on plant community composition and dynamics were profound. Plant communities remained relatively unchanged where invasive shrubs were not treated, regardless if deer herbivory was excluded or not. With increasing intensity of invasive shrub control, native shrubs and forbs became more dominant where deer herbivory was excluded, and native graminoids became progressively more dominant where deer herbivory remained severe. While deer exclusion and intensive invasive shrub control increased native shrubs and forbs, it also increased invasive vines. Restoring native plant communities in areas with both established invasive shrub thickets and severe deer browsing will require an integrated management plan to eliminate recalcitrant invasive shrubs, reduce deer browsing intensity, and quickly treat other opportunistic invasive species.</dc:description>
 </oai_dc:dc>

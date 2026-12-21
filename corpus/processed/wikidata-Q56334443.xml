@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/ENVIRONMENTS4010008</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56334443</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56334443</dc:identifier>
-  <dc:identifier>doi:10.3390/ENVIRONMENTS4010008</dc:identifier>
   <dc:title>Response of Red-Backed Salamanders (Plethodon Cinereus) to Changes in Hemlock Forest Soil Driven by Invasive Hemlock Woolly Adelgid (Adelges Tsugae)</dc:title>
   <dc:creator>Ochs, Alison</dc:creator>
   <dc:creator>Siddig, Ahmed</dc:creator>
@@ -12,8 +12,9 @@
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>Hemlock woolly adelgid</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Red Back Salamander</dc:subject>
+  <dc:subject>Eastern Red-backed Salamander</dc:subject>
   <dc:subject>forest soil</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Hemlock forests of the northeastern United States are declining due to the invasive hemlock woolly adelgid (HWA) (Adelges tsugae). Hardwood species replace these forests, which affects soil properties that may influence other communities, such as red-backed salamanders (red-backs) (Plethodon cinereus). This study examined the effects of HWA invasion on soil properties and how this affects red-backs at the Hemlock Removal Experiment at Harvard Forest, which consists of eight 0.8 ha plots treated with girdling to simulate HWA invasion, logging to simulate common management practices, or hemlock- or hardwood-dominated controls. Coverboard surveys were used to determine the relative abundance of red-backs between plots during June and July 2014 and soil cores were collected from which the bulk density, moisture, pH, temperature, leaf litter, and carbon-nitrogen ratio were measured. Ordination provided a soil quality index based on temperature, pH, and carbon-to-nitrogen ratio, which was significantly different between plot treatments (p &lt; 0.05) and showed a significant negative correlation with the red-back relative abundance (p &lt; 0.05). The findings support the hypothesis that red-backs are affected by soil quality, which is affected by plot treatment and thus HWA invasion. Further studies should explore how salamanders react in the long term towards changing environments and consider the use of red-backs as indicator species.</dc:description>
 </oai_dc:dc>

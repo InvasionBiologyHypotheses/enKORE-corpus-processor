@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/ANI10122451</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q104608673</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q104608673</dc:identifier>
-  <dc:identifier>doi:10.3390/ANI10122451</dc:identifier>
-  <dc:title>The Native Ant &lt;i&gt;Lasius niger&lt;/i&gt; Can Limit the Access to Resources of the Invasive Argentine Ant</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7767331</dc:identifier>
+  <dc:title>The Native Ant Lasius niger Can Limit the Access to Resources of the Invasive Argentine Ant</dc:title>
   <dc:creator>Cordonnier, Marion</dc:creator>
   <dc:creator>Blight, Olivier</dc:creator>
   <dc:creator>Angulo, Elena</dc:creator>
@@ -12,7 +13,7 @@
   <dc:date>2020-12-21</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>black garden ant</dc:subject>
+  <dc:subject>Lasius niger</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:subject>Linepithema humile</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>

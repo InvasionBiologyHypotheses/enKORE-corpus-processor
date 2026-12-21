@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3897/BDJ.5.E12012</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q38368663</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q38368663</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5515071</dc:identifier>
+  <dc:title>Repatriation Data: More than two million species occurrence records added to the Brazilian Biodiversity Information Facility Repository (SiBBr).</dc:title>
+  <dc:creator>Dias, David</dc:creator>
+  <dc:creator>Fonseca, Clara Baringo</dc:creator>
+  <dc:creator>Correa, Luiza</dc:creator>
+  <dc:creator>Soto, Nayara</dc:creator>
+  <dc:creator>Portela, Andrea</dc:creator>
+  <dc:creator>Juarez, Keila</dc:creator>
+  <dc:creator>Neto, Roque João Tumolo</dc:creator>
+  <dc:creator>Ferro, Murilo</dc:creator>
+  <dc:creator>Gonçalves, João</dc:creator>
+  <dc:creator>Jurandir</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-05-30</dc:date>
+  <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>biodiversity data</dc:subject>
+  <dc:subject>biocuration</dc:subject>
+  <dc:subject>biodiversity</dc:subject>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Pensoft Publishers</dc:publisher>
+  <dc:description>Primary biodiversity data records, available on-line, are essential for conservation planning. Of the mega diversity countries, Brazil have reached a high level of scientific research in describing their biodiversity. However, there still remain significant limitations in recovering, collating and organizing available information on Brazil's biological diversity and its distribution. Since the colonial period, biological material were often collected and transferred to other countries, which were characterized, stored and maintained. As a result, natural history museums worldwide possess large amounts of primary biodiversity data originally from Brazil which are then published on-line in the international Global Biodiversity Information Facility (GBIF) infrastructure. Aiming to recover these data, the Brazilian Biodiversity Information System (SiBBr) developed an automatic repatriation tool capable of retrieving all records registered in Brazil but published outside Brazilian territory in an automated manner. Thus, 2,459,366 records were added to SiBBr’s Repository in one day. Europe and the United States hold about 80% of all records. The data set covers all life kingdoms. Animalia is the most represented group with 3 main phylum's: Chordata, Arthropoda and Mollusca, within more than 40% of all records. Plantae also comprises a large portion of the records with angiosperms having the major number of entries.</dc:description>
+</oai_dc:dc>

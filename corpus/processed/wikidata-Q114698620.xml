@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1002/BES2.1643</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q114698620</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q114698620</dc:identifier>
-  <dc:identifier>doi:10.1002/BES2.1643</dc:identifier>
   <dc:title>Predicting Functional Responses in Agroecosystems from Animal Movement Data to Improve Management of Invasive Pests</dc:title>
   <dc:creator>Wilber, Mark Q.</dc:creator>
   <dc:creator>Chinn, Sarah M.</dc:creator>
@@ -23,6 +23,7 @@
   <dc:creator>Pepin, Kim M.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2020-01-15</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>http://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>theme:invasion management</dc:subject>
   <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>

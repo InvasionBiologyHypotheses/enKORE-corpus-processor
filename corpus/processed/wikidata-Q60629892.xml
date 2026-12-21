@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS9010055</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60629892</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60629892</dc:identifier>
-  <dc:identifier>doi:10.3390/RS9010055</dc:identifier>
   <dc:title>Estimating Biomass of Native Grass Grown under Complex Management Treatments Using WorldView-3 Spectral Derivatives</dc:title>
   <dc:creator>Sibanda, Mbulisi</dc:creator>
   <dc:creator>Mutanga, Onisimo</dc:creator>
@@ -16,4 +16,5 @@
   <dc:subject>native grass</dc:subject>
   <dc:subject>invasion management</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The ability of texture models and red-edge to facilitate the detection of subtle structural vegetation traits could aid in discriminating and mapping grass quantity, a challenge that has been longstanding in the management of grasslands in southern Africa. Subsequently, this work sought to explore the robustness of integrating texture metrics and red-edge in predicting the above-ground biomass of grass growing under different levels of mowing and burning in grassland management treatments. Based on the sparse partial least squares regression algorithm, the results of this study showed that red-edge vegetation indices improved above-ground grass biomass from a root mean square error of perdition (RMSEP) of 0.83 kg/m2 to an RMSEP of 0.55 kg/m2. Texture models further improved the accuracy of grass biomass estimation to an RMSEP of 0.35 kg/m2. The combination of texture models and red-edge derivatives (red-edge-derived vegetation indices) resulted in an optimal prediction accuracy of RMSEP 0.2 kg/m2 across all grassland management treatments. These results illustrate the prospect of combining texture metrics with the red-edge in predicting grass biomass across complex grassland management treatments. This offers the detailed spatial information required for grassland policy-making and sustainable grassland management in data-scarce regions such as southern Africa.</dc:description>
 </oai_dc:dc>

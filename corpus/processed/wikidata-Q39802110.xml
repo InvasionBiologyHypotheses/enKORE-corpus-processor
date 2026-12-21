@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS2020203</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q39802110</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q39802110</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS2020203</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4844361</dc:identifier>
   <dc:title>Microsatellite Markers of Willow Species and Characterization of 11 Polymorphic Microsatellites for Salix eriocephala (Salicaceae), a Potential Native Species for Biomass Production in Canada</dc:title>
   <dc:creator>Lauron-Moreau, Aurélien</dc:creator>
   <dc:creator>Pitre, Frédéric E</dc:creator>
@@ -11,7 +12,7 @@
   <dc:type>journal article</dc:type>
   <dc:date>2013-03-27</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>biomass</dc:subject>
   <dc:subject>Canada</dc:subject>
   <dc:subject>microsatellite</dc:subject>

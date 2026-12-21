@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/F3030745</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q60580650</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q60580650</dc:identifier>
-  <dc:identifier>doi:10.3390/F3030745</dc:identifier>
   <dc:title>Arboricultural Introductions and Long-Term Changes for Invasive Woody Plants in Remnant Urban Forests</dc:title>
   <dc:creator>Loeb, Robert E.</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2012-08-27</dc:date>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>urban forest</dc:subject>
   <dc:subject>invasive plant</dc:subject>
   <dc:subject>forest invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Long-term changes for invasive trees and shrubs presence in 16 floras encompassing four remnant urban forests of the coastal northeastern United States were examined for relationships with arboricultural introductions’ residence time and planting intensity, and state level recognition of regional invasive woody taxa. The number of invasive woody taxa significantly increased over the period 1818 to 2011 which encompasses the 16 floras. No significant Pearson product moment correlations were found for residence time as the year of introduction to arboriculture with presence in the 16 floras as well as with the 4 most recent floras. In contrast to residence time, planting intensity from the North American flora and two botanical gardens floras of the region from 1811 to 1818 and New York and Philadelphia parks floras from 1857 to 1903 did have significant correlations with the 16 floras and the 4 most recent floras. State level recognition of regional invasive woody taxa showed significant correlations with presence in all 16 floras as well as the 4 most recent floras. Monitoring for range expansion by the regional invasive woody taxa is essential because only 18% of the 98 taxa are present in all 4 of the most recent floras.</dc:description>
 </oai_dc:dc>

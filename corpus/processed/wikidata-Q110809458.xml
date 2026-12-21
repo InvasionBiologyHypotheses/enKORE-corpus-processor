@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/CELLS10123320</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q110809458</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q110809458</dc:identifier>
-  <dc:identifier>doi:10.3390/CELLS10123320</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699444</dc:identifier>
   <dc:title>The Cellular Innate Immune Response of the Invasive Pest Insect against Involves the Release of Extracellular Traps</dc:title>
   <dc:creator>Carrau, Tessa</dc:creator>
   <dc:creator>Thümecke, Susanne</dc:creator>
@@ -20,6 +21,7 @@
   <dc:subject>invasive insect</dc:subject>
   <dc:subject>invasive pest species</dc:subject>
   <dc:subject>invasive pest</dc:subject>
+  <dc:subject>pest insect</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
   <dc:description>Drosophila suzukii is a neobiotic invasive pest that causes extensive damage to fruit crops worldwide. The biological control of this species has been unsuccessful thus far, in part because of its robust cellular innate immune system, including the activity of professional phagocytes known as hemocytes and plasmatocytes. The in vitro cultivation of primary hemocytes isolated from D. suzukii third-instar larvae is a valuable tool for the investigation of hemocyte-derived effector mechanisms against pathogens such as wasp parasitoid larvae, bacteria, fungi and viruses. Here, we describe the morphological characteristics of D. suzukii hemocytes and evaluate early innate immune responses, including extracellular traps released against the entomopathogen Pseudomonas entomophila and lipopolysaccharides. We show for the first time that D. suzukii plasmatocytes cast extracellular traps to combat P. entomophila, along with other cell-mediated reactions, such as phagocytosis and the formation of filopodia.</dc:description>
 </oai_dc:dc>

@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/J.1752-4571.2008.00039.X</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q35960653</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q35960653</dc:identifier>
-  <dc:identifier>doi:10.1111/J.1752-4571.2008.00039.X</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3352381</dc:identifier>
   <dc:title>Evolutionary origins of invasive populations</dc:title>
   <dc:creator>Lee, Carol Eunmi</dc:creator>
   <dc:creator>Gelembiuk, Gregory William</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2008-06-28</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
   <dc:subject>disturbance hypothesis</dc:subject>
   <dc:subject>wikidata.org/entity/Q115794757</dc:subject>
   <dc:subject>hypothesis:disturbance hypothesis</dc:subject>
   <dc:subject>hypothesis:wikidata.org/entity/Q115794757</dc:subject>
   <dc:subject>invasion biology</dc:subject>
   <dc:subject>evolution of biotic invasiveness</dc:subject>
+  <dc:subject>biological invasion</dc:subject>
+  <dc:subject>M-matrix</dc:subject>
+  <dc:subject>evolvability</dc:subject>
+  <dc:subject>balancing selection</dc:subject>
   <dc:publisher>Wiley</dc:publisher>
 </oai_dc:dc>

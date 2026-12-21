@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-022-02855-X</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q113904232</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q113904232</dc:identifier>
+  <dc:title>Confirming the broadscale eradication success of nutria (Myocastor coypus) from the Delmarva Peninsula, USA</dc:title>
+  <dc:creator>Anderson, P</dc:creator>
+  <dc:creator>Pepper, Margaret A.</dc:creator>
+  <dc:creator>Travers, Shelby</dc:creator>
+  <dc:creator>Michaels, Trevor A.</dc:creator>
+  <dc:creator>Sullivan, Kevin</dc:creator>
+  <dc:creator>Ramsey, David S. L.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2022-07-10</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>Myocastor coypus</dc:subject>
+  <dc:subject>species eradication</dc:subject>
+  <dc:subject>eradication success</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Nutria (Myocastor coypus) were introduced to the eastern shore of Chesapeake Bay, USA in the 1940s. They reached peak densities in the late 1990s, causing massive wetland loss. Beginning in 2002, a systematic plan to eradicate nutria from the 1.7M ha Delmarva Peninsula was implemented. Since that time the nutria population has been effectively reduced, and no nutria have been detected since May 2015. A lack of detection does not equate with complete absence. We address the following three questions. (1) What is the expected probability of nutria eradication from the Delmarva Peninsula as of the end of 2020? (2) If the probability of eradication is below the management target of 0.95, how much more surveillance is required? (3) How sensitive is the estimated probability of eradication to varying levels of public surveillance and modelled population growth rates? These questions were addressed by employing a stochastic spatially-explicit surveillance model that uses data in which no nutria were detected to quantify the probability of complete absence (PoA) over the entire Delmarva Peninsula. We applied an analytical framework that decomposes the spatial risk of survivors and data into management zones, and took advantage of low-cost public reporting of nutria sightings. Active surveillance by the eradication program included detector dog and tracker surveys, shoreline surveys, detection with ground and water platforms (with hair snares), and camera traps. Results showed that the PoA increased with time and surveillance from a beginning PoA in May 2015 of 0.01 to a mean of 0.75 at the end of 2020. This indicates that the PoA on the Delmarva was well below the target threshold of 0.95 for declaring eradication success. However, given continued surveillance without detection, a PoA of 0.95 would be achieved by June 2022. This analysis provides an objective mechanism to align the expectations of policy makers, managers and the public on when eradication of nutria from the entire Delmarva Peninsula should be declared successful.</dc:description>
+</oai_dc:dc>

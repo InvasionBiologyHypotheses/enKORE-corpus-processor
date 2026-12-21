@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1038/SDATA.2017.141</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q42284923</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q42284923</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5625552</dc:identifier>
+  <dc:title>A global database on freshwater fish species occurrence in drainage basins</dc:title>
+  <dc:creator>Tedesco, Pablo A</dc:creator>
+  <dc:creator>Beauchard, Olivier</dc:creator>
+  <dc:creator>Bigorne, Rémy</dc:creator>
+  <dc:creator>Blanchet, Simon</dc:creator>
+  <dc:creator>Conti, Lorenza</dc:creator>
+  <dc:creator>Cornu, Jean-François</dc:creator>
+  <dc:creator>Dias, Murilo S</dc:creator>
+  <dc:creator>Grenouillet, Gaël</dc:creator>
+  <dc:creator>Hugueny, Bernard</dc:creator>
+  <dc:creator>Jézéquel, Céline</dc:creator>
+  <dc:creator>Leprieur, Fabien</dc:creator>
+  <dc:creator>Brosse, Sébastien</dc:creator>
+  <dc:creator>Oberdorff, Thierry</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2017-10-03</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>fresh water</dc:subject>
+  <dc:subject>drainage basin</dc:subject>
+  <dc:subject>freshwater fish</dc:subject>
+  <dc:subject>species occurrence</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>A growing interest is devoted to global-scale approaches in ecology and evolution that examine patterns and determinants of species diversity and the threats resulting from global change. These analyses obviously require global datasets of species distribution. Freshwater systems house a disproportionately high fraction of the global fish diversity considering the small proportion of the earth’s surface that they occupy, and are one of the most threatened habitats on Earth. Here we provide complete species lists for 3119 drainage basins covering more than 80% of the Earth surface using 14953 fish species inhabiting permanently or occasionally freshwater systems. The database results from an extensive survey of native and non-native freshwater fish species distribution based on 1436 published papers, books, grey literature and web-based sources. Alone or in combination with further datasets on species biological and ecological characteristics and their evolutionary history, this database represents a highly valuable source of information for further studies on freshwater macroecology, macroevolution, biogeography and conservation.</dc:description>
+</oai_dc:dc>

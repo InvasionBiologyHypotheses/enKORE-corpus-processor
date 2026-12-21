@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/PLANTS10122587</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111322414</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111322414</dc:identifier>
-  <dc:identifier>doi:10.3390/PLANTS10122587</dc:identifier>
-  <dc:title>Impacts of &lt;i&gt;Nicotiana glauca&lt;/i&gt; Graham Invasion on the Vegetation Composition and Soil: A Case Study of Taif, Western Saudi Arabia</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8708854</dc:identifier>
+  <dc:title>Impacts of Nicotiana glauca Graham Invasion on the Vegetation Composition and Soil: A Case Study of Taif, Western Saudi Arabia</dc:title>
   <dc:creator>Assaeed, Abdulaziz M</dc:creator>
   <dc:creator>Alharthi, Abdullah S</dc:creator>
   <dc:creator>El-Gawad, Ahmed Mohamed Abd</dc:creator>

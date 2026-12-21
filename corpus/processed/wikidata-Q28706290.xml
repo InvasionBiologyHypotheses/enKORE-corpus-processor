@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1093/GBE/EVT034</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q28706290</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q28706290</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3641628</dc:identifier>
+  <dc:title>Linking genomics and ecology to investigate the complex evolution of an invasive Drosophila pest</dc:title>
+  <dc:creator>Ometto, Lino</dc:creator>
+  <dc:creator>Ometto, Lino</dc:creator>
+  <dc:creator>Cestaro, Alessandro</dc:creator>
+  <dc:creator>Cestaro, Alessandro</dc:creator>
+  <dc:creator>Ramasamy, Sukanya</dc:creator>
+  <dc:creator>Grassi, Alberto</dc:creator>
+  <dc:creator>Revadi, Santosh</dc:creator>
+  <dc:creator>Siozios, Stefanos</dc:creator>
+  <dc:creator>Siozios, Stefanos</dc:creator>
+  <dc:creator>Moretto, Marco</dc:creator>
+  <dc:creator>Moretto, Marco</dc:creator>
+  <dc:creator>Fontana, Paolo</dc:creator>
+  <dc:creator>Varotto, Claudio</dc:creator>
+  <dc:creator>Varotto, Claudio</dc:creator>
+  <dc:creator>Pisani, Davide</dc:creator>
+  <dc:creator>Pisani, Davide</dc:creator>
+  <dc:creator>Dekker, Teun</dc:creator>
+  <dc:creator>Wrobel, Nicola</dc:creator>
+  <dc:creator>Viola, Roberto</dc:creator>
+  <dc:creator>Viola, Roberto</dc:creator>
+  <dc:creator>Pertot, Ilaria</dc:creator>
+  <dc:creator>Pertot, Ilaria</dc:creator>
+  <dc:creator>Cavalieri, Duccio</dc:creator>
+  <dc:creator>Cavalieri, Duccio</dc:creator>
+  <dc:creator>Blaxter, Mark</dc:creator>
+  <dc:creator>Blaxter, Mark</dc:creator>
+  <dc:creator>Anfora, Gianfranco</dc:creator>
+  <dc:creator>Anfora, Gianfranco</dc:creator>
+  <dc:creator>Rota-Stabelli, Omar</dc:creator>
+  <dc:creator>Rota-Stabelli, Omar</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2013</dc:date>
+  <dc:language>en</dc:language>
+  <dc:subject>theme:invasion success</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q109467185</dc:subject>
+  <dc:subject>Drosophila</dc:subject>
+  <dc:subject>genomics</dc:subject>
+  <dc:subject>invasive species</dc:subject>
+  <dc:subject>evolution of biotic invasiveness</dc:subject>
+  <dc:subject>Drosophila suzukii</dc:subject>
+  <dc:subject>invasion success</dc:subject>
+  <dc:publisher>Oxford University Press (OUP)</dc:publisher>
+</oai_dc:dc>

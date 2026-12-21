@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/BIOLOGY8030066</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q90193259</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q90193259</dc:identifier>
-  <dc:identifier>doi:10.3390/BIOLOGY8030066</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783928</dc:identifier>
   <dc:title>Parasitism of the Invasive Brown Marmorated Stink Bug, Halyomorpha halys (Hemiptera: Pentatomidae), by the Native Parasitoid, Trichopoda pennipes (Diptera: Tachinidae)</dc:title>
   <dc:creator>Joshi, Neelendra K</dc:creator>
   <dc:creator>Leslie, Timothy W</dc:creator>
@@ -11,10 +12,8 @@
   <dc:date>2019-09-14</dc:date>
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
-  <dc:subject>brown marmorated stink bug</dc:subject>
+  <dc:subject>Halyomorpha halys</dc:subject>
   <dc:subject>invasive species</dc:subject>
-  <dc:subject>Diptera</dc:subject>
-  <dc:subject>Hemiptera</dc:subject>
   <dc:subject>Pentatomidae</dc:subject>
   <dc:subject>Tachinidae</dc:subject>
   <dc:subject>Trichopoda pennipes</dc:subject>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/BIOLOGY10121322</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111322873</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111322873</dc:identifier>
-  <dc:identifier>doi:10.3390/BIOLOGY10121322</dc:identifier>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8698633</dc:identifier>
   <dc:title>Public Awareness and Perceptions of Invasive Alien Species in Small Towns</dc:title>
   <dc:creator>Jubase, Nolwethu</dc:creator>
   <dc:creator>Shackleton, Ross T</dc:creator>

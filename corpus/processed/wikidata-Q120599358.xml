@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1007/S10530-023-03117-0</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q120599358</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q120599358</dc:identifier>
+  <dc:title>Genomic databanks provide robust assessment of invasive mosquito movement pathways and cryptic establishment</dc:title>
+  <dc:creator>Schmidt, Thomas L</dc:creator>
+  <dc:creator>Endersby-Harshman, Nancy M.</dc:creator>
+  <dc:creator>Kurucz, Nina</dc:creator>
+  <dc:creator>Pettit, William</dc:creator>
+  <dc:creator>Krause, Vicki L.</dc:creator>
+  <dc:creator>Ehlers, Gerhard</dc:creator>
+  <dc:creator>Muzari, Mutizwa Odwell</dc:creator>
+  <dc:creator>Currie, Bart J.</dc:creator>
+  <dc:creator>Hoffmann, Ary</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-06-27</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0</dc:rights>
+  <dc:subject>introduction pathway</dc:subject>
+  <dc:publisher>Springer Science and Business Media LLC</dc:publisher>
+  <dc:description>Biosecurity strategies that aim to restrict the spread of invasive pests can benefit from knowing where incursions have come from and whether cryptic establishment has taken place. This knowledge can be acquired with genomic databanks, by comparing genetic variation in incursion samples against reference samples. Here we use genomic databanks to characterise incursions of two mosquito species within Australia, and to observe how genomic tracing methods perform when databank samples have limited genetic differentiation and were collected tens of generations ago. We used a deep learning method to trace a 2021 invasion ofAedes aegyptiin Tennant Creek, Northern Territory, to Townsville, Queensland, and to trace two years ofAe. albopictusincursions to two specific islands in the Torres Strait. Tracing had high precision despite 30–70 generations separating incursion and reference samples, and cross-validation of reference samples assigned them to the correct origin in 87% of cases. Similar precision was not achieved with PCAs, which performed particularly poorly for tracing when the invasion had been subject to strong drift effects. Targeted assays also provided additional information on the origin of the Tennant CreekAe. aegypti, in this case by comparingWolbachiainfection data and mitochondrial DNA variation. Patterns of relatedness and inbreeding indicated that Tennant Creek was likely invaded by one family ofAe. aegypti, while Torres Strait incursions were independent and indicated no cryptic establishment. Our results highlight the value of genomic databanks that remain informative over years and for a range of biological conditions.</dc:description>
+</oai_dc:dc>

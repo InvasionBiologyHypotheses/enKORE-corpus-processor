@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS3102283</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56740148</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56740148</dc:identifier>
-  <dc:identifier>doi:10.3390/RS3102283</dc:identifier>
   <dc:title>Feasibility of Invasive Grass Detection in a Desertscrub Community Using Hyperspectral Field Measurements and Landsat TM Imagery</dc:title>
   <dc:creator>Olsson, Aaryn D.</dc:creator>
   <dc:creator>Leeuwen, Willem J.D.</dc:creator>
@@ -10,8 +10,9 @@
   <dc:type>journal article</dc:type>
   <dc:date>2011-10-21</dc:date>
   <dc:language>en</dc:language>
-  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:rights>https://creativecommons.org/licenses/by/3.0/</dc:rights>
   <dc:subject>invasive grass</dc:subject>
   <dc:subject>invasion detection</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Invasive species’ phenologies often contrast with those of native species, representing opportunities for detection of invasive species with multi-temporal remote sensing. Detection is especially critical for ecosystem-transforming species that facilitate changes in disturbance regimes. The African C4 grass, Pennisetum ciliare, is transforming ecosystems on three continents and a number of neotropical islands by introducing a grass-fire cycle. However, previous attempts at discriminating P. ciliare in North America using multi-spectral imagery have been unsuccessful. In this paper, we integrate field measurements of hyperspectral plant species signatures and canopy cover with multi-temporal spectral analysis to identify opportunities for detection using moderate-resolution multi-spectral imagery. By applying these results to Landsat TM imagery, we show that multi-spectral discrimination of P. ciliare in heterogeneous mixed desert scrub is feasible, but only at high abundance levels that may have limited value to land managers seeking to control invasion. Much higher discriminability is possible with hyperspectral shortwave infrared imagery because of differences in non-photosynthetic vegetation in uninvaded and invaded landscapes during dormant seasons but these spectra are unavailable in multispectral sensors. Therefore, we recommend hyperspectral imagery for distinguishing invasive grass-dominated landscapes from uninvaded desert scrub.</dc:description>
 </oai_dc:dc>

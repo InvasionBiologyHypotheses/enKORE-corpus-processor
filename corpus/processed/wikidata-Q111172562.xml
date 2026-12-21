@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.1111/EEA.12967</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q111172562</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q111172562</dc:identifier>
+  <dc:title>Biological control of invasive stink bugs: review of global state and future prospects</dc:title>
+  <dc:creator>Conti, Eric</dc:creator>
+  <dc:creator>Avila, Gonzalo A</dc:creator>
+  <dc:creator>Barratt, Barbara</dc:creator>
+  <dc:creator>Cingolani, María Fernanda</dc:creator>
+  <dc:creator>Colazza, Stefano</dc:creator>
+  <dc:creator>Guarino, Salvatore</dc:creator>
+  <dc:creator>Hoelmer, Kim</dc:creator>
+  <dc:creator>Laumann, Raul Alberto</dc:creator>
+  <dc:creator>Maistrello, Lara</dc:creator>
+  <dc:creator>Martel, Guillaume</dc:creator>
+  <dc:creator>Peri, Ezio</dc:creator>
+  <dc:creator>Rodriguez-Saona, Cesar</dc:creator>
+  <dc:creator>Rondoni, Gabriele</dc:creator>
+  <dc:creator>Rostás, Michael</dc:creator>
+  <dc:creator>Roversi, Pio Federico</dc:creator>
+  <dc:creator>Sforza, René François Henri</dc:creator>
+  <dc:creator>Tavella, Luciana</dc:creator>
+  <dc:creator>Wajnberg, Éric</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2020-08-25</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>http://onlinelibrary.wiley.com/termsAndConditions#vor</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>Wiley</dc:publisher>
+</oai_dc:dc>

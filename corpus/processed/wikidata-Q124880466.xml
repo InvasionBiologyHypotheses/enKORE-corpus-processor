@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS15153845</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q124880466</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q124880466</dc:identifier>
+  <dc:title>The Sky Is Not the Limit: Use of a Spray Drone for the Precise Application of Herbicide and Control of an Invasive Plant in Managed Wetlands</dc:title>
+  <dc:creator>Takekawa, John Y.</dc:creator>
+  <dc:creator>Hagani, Jason S.</dc:creator>
+  <dc:creator>Edmunds, Timothy J.</dc:creator>
+  <dc:creator>Collins, Jesirae M.</dc:creator>
+  <dc:creator>Chappell, Steven C.</dc:creator>
+  <dc:creator>Reynolds, William H.</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2023-08-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
+  <dc:subject>invasive plant</dc:subject>
+  <dc:subject>invasion management</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Controlling non-native plant invasions that reduce the quality of preferred wetland habitats is a challenge for many wetland managers. Herbicides may be used to control invasions, but it may be difficult to find effective application methods depending on the terrain. Manned aircraft cover large patches, but aerial use is limited by high costs, weather conditions, and overspray concerns. Ground applications target smaller patches, but their effectiveness may be limited by accessibility, labor costs, and applicator health concerns. Considering these difficulties, unmanned aerial systems (UAS) have emerged as a viable alternative for more effectively treating plant invasions. We tested the use of a specialized UAS to control invasive perennial pepperweed (Lepidium latifolium) in Suisun Marsh in northern California, USA. This “spray drone” flew at an altitude of 2–3 m, a speed of 24 kmph, and applied herbicide with a swath width of 6 m. We applied herbicide with the spray drone to treat small patches before they expanded. To delineate invasive patch boundaries, we first flew a survey drone with a 4K resolution camera to detect emerging plants with color imagery and conduct an initial classification analysis. We subsequently visited areas with suspected invasive patches based on the classification, and observers manually confirmed the presence of the invasive species. We then flew the spray drone on transects to treat the patches and examined the results with post-treatment survey drone imagery and plots along ground transects. In total, we sprayed 14 ha of Lepidium across eight sites and found that 87% of the Lepidium was discernibly affected by our herbicide treatment. Furthermore, we measured the overspray, which was substantially less than that reported for other aerial application methods such as helicopter-spraying, and our estimated operational costs were lower. Our results indicated that applying remote-sensing imagery for the identification of invasive species patches and the use of a spray drone for treatment may be an effective means of controlling invasive plants with high precision at a reasonable cost. In the near future, a unified UAS system that both identifies invasive species and then treats them in a single pass should be a promising goal for early detection and rapid response in wetland management.</dc:description>
+</oai_dc:dc>

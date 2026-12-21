@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/JMSE9030308</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q118139581</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q118139581</dc:identifier>
-  <dc:identifier>doi:10.3390/JMSE9030308</dc:identifier>
   <dc:title>Protect the Natives to Combat the Aliens: Could Octopus vulgaris Cuvier, 1797 Be a Natural Agent for the Control of the Lionfish Invasion in the Mediterranean Sea?</dc:title>
   <dc:creator>Crocetta, Fabio</dc:creator>
   <dc:creator>Shokouros-Oskarsson, Maria</dc:creator>
@@ -16,9 +16,13 @@
   <dc:creator>Kleitou, Periklis</dc:creator>
   <dc:type>journal article</dc:type>
   <dc:date>2021-03-11</dc:date>
+  <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>theme:invasion management</dc:subject>
+  <dc:subject>theme:wikidata.org/entity/Q113019190</dc:subject>
   <dc:subject>common octopus</dc:subject>
   <dc:subject>invasive species</dc:subject>
+  <dc:subject>invasion management</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
   <dc:description>Biological invasions constitute a major threat to native ecosystems and to global biodiversity [...]</dc:description>
 </oai_dc:dc>

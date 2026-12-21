@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/IJGI7050171</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q59618045</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q59618045</dc:identifier>
-  <dc:identifier>doi:10.3390/IJGI7050171</dc:identifier>
   <dc:title>Coupling Traditional Monitoring and Citizen Science to Disentangle the Invasion of Halyomorpha halys</dc:title>
   <dc:creator>Malek, Robert</dc:creator>
   <dc:creator>Tattoni, Clara</dc:creator>
@@ -18,7 +18,8 @@
   <dc:language>en</dc:language>
   <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
   <dc:subject>citizen science</dc:subject>
-  <dc:subject>brown marmorated stink bug</dc:subject>
+  <dc:subject>Halyomorpha halys</dc:subject>
   <dc:subject>invasive species</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The brown marmorated stink bug, Halyomorpha halys Stål (Hemiptera: Pentatomidae), is an invasive pest that has expanded its range outside of its original confinements in Eastern Asia, spreading through the United States, Canada and most of the European and Eurasian countries. The invasiveness of this agricultural and public nuisance pest is facilitated by the availability of an array of suitable hosts, an r-selected life history and the release from natural enemies in the invaded zones. Traditional monitoring methods are usually impeded by the lack of time and resources to sufficiently cover large geographical ranges. Therefore, the citizen science initiative “BugMap” was conceived to complement and assist researchers in breaking down the behavior of this invasive pest via a user-friendly, freely available mobile application. The collected data were employed to forecast its predicted distribution and to identify the areas at risk in Trentino, Northern Italy. Moreover, they permitted the uncovering of the seasonal invasion dynamics of this insect, besides providing insight into its phenological patterns, life cycle and potential management methods. Hence, the outcomes of this work emphasize the need to further integrate citizens in scientific endeavors to resolve ecological complications and reduce the gap between the public and science.</dc:description>
 </oai_dc:dc>

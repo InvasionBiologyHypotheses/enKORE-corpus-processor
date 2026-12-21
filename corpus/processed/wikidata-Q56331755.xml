@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/RS9060539</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q56331755</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q56331755</dc:identifier>
-  <dc:identifier>doi:10.3390/RS9060539</dc:identifier>
   <dc:title>Monitoring the Invasion of Spartina alterniflora Using Multi-source High-resolution Imagery in the Zhangjiang Estuary, China</dc:title>
   <dc:creator>Liu, Mingyue</dc:creator>
   <dc:creator>Li, Huiying</dc:creator>
@@ -20,4 +20,5 @@
   <dc:subject>invasive species</dc:subject>
   <dc:subject>estuarine invasion</dc:subject>
   <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>Spartina alterniflora (S. alterniflora) is one of the most harmful invasive plants in China. Google Earth (GE), as a free software, hosts high-resolution imagery for many areas of the world. To explore the use of GE imagery for monitoring S. alterniflora invasion and developing an understanding of the invasion process of S. alterniflora in the Zhangjiang Estuary, the object-oriented method and visual interpretation were applied to GE, SPOT-5, and Gaofen-1 (GF-1) images. In addition, landscape metrics of S. alterniflora patches adjacent to mangrove forests were calculated and mangrove gaps were recorded by checking whether S. alterniflora exists. The results showed that from 2003–2015, the areal extent of S. alterniflora in the Zhangjiang Estuary increased from 57.94 ha to 116.11 ha, which was mainly converted from mudflats and moved seaward significantly. Analyses of the S. alterniflora expansion patterns in the six subzones indicated that the expansion trends varied with different environmental circumstances and human activities. Land reclamation, mangrove replantation, and mudflat aquaculture caused significant losses of S. alterniflora. The number of invaded gaps increased and S. alterniflora patches adjacent to mangrove forests became much larger and more aggregated during 2003–2015 (the class area increased from 12.13 ha to 49.76 ha and the aggregation index increased from 91.15 to 94.65). We thus concluded that S. alterniflora invasion in the Zhangjiang Estuary had seriously increased and that measures should be taken considering the characteristics shown in different subzones. This study provides an example of applying GE imagery to monitor invasive plants and illustrates that this approach can aid in the development of governmental policies employed to control S. alterniflora invasion.</dc:description>
 </oai_dc:dc>

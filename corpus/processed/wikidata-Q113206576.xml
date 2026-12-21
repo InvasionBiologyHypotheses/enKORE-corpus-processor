@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/D13110553</dc:identifier>
+  <dc:identifier>https://scholia.toolforge.org/work/Q113206576</dc:identifier>
+  <dc:identifier>http://www.wikidata.org/entity/Q113206576</dc:identifier>
+  <dc:title>Are Introduced Alien Species More Predisposed to Invasion in Recipient Environments If They Provide a Wider Range of Services to Humans?</dc:title>
+  <dc:creator>Yessoufou, Kowiyou</dc:creator>
+  <dc:creator>Ambani, Annie Estelle</dc:creator>
+  <dc:type>journal article</dc:type>
+  <dc:date>2021-11-02</dc:date>
+  <dc:language>en</dc:language>
+  <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+  <dc:subject>invasive species</dc:subject>
+  <dc:publisher>MDPI AG</dc:publisher>
+  <dc:description>The drivers of invasion success of alien species remain, to some extent, a matter of debate. Here, we suggest that the services (the benefits humans obtain from a species) provided by alien plants could predict their invasion status, such that alien species providing more services would be more likely to be invasive than not. The rationale for this expectation is that alien species providing multiple services stand a better chance of being introduced in various numbers and multiple times outside their native range (propagule pressure theory). We investigated this hypothesis on alien woody species in South Africa. First, we defined 12 services provided by all the 210 known naturalized alien woody plants in South Africa. Then, we tested for a phylogenetic signal in these services using a DNA barcode-based phylogeny. Finally, we tested for potential links between the services and invasion status by fitting GLM models with appropriate error families. We found a phylogenetic signal in most services, suggesting that closely related species tend to provide similar services. Counter-intuitively, we consistently found that alien non-invasive species tend to provide more services, or even unique services, in comparison to alien invasive species. Although alternative scenarios are plausible to explain this unexpected finding, we speculate that harvesting alien plants for human benefits may limit their invasion ability. This warrants further investigation.</dc:description>
+</oai_dc:dc>

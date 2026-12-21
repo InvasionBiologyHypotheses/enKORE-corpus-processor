@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.3390/BIOLOGY10101059</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q111322749</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q111322749</dc:identifier>
-  <dc:identifier>doi:10.3390/BIOLOGY10101059</dc:identifier>
-  <dc:title>Population Ecology and Genetic Diversity of the Invasive Alien Species &lt;i&gt;Procambarus clarkii&lt;/i&gt; in Lake Trasimeno (Italy)</dc:title>
+  <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8533476</dc:identifier>
+  <dc:title>Population Ecology and Genetic Diversity of the Invasive Alien Species Procambarus clarkii in Lake Trasimeno (Italy)</dc:title>
   <dc:creator>Dörr, Ambrosius Josef Martin</dc:creator>
   <dc:creator>Scoparo, Melissa</dc:creator>
   <dc:creator>Cardinali, Irene</dc:creator>

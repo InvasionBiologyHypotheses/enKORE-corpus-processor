@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:identifier>doi:10.7717/PEERJ.5006</dc:identifier>
   <dc:identifier>https://scholia.toolforge.org/work/Q55399314</dc:identifier>
   <dc:identifier>http://www.wikidata.org/entity/Q55399314</dc:identifier>
   <dc:identifier>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6004106</dc:identifier>
-  <dc:identifier>doi:10.7717/PEERJ.5006</dc:identifier>
-  <dc:title>Efficient dispersal and substrate acquisition traits in a marine invasive species via transient chimerism and colony mobility.</dc:title>
+  <dc:title>Efficient dispersal and substrate acquisition traits in a marine invasive species via transient chimerism and colony mobility</dc:title>
   <dc:creator>Fidler, Andrew E</dc:creator>
   <dc:creator>Bacq-Labreuil, Aurelie</dc:creator>
   <dc:creator>Rachmilovitz, Elad</dc:creator>
