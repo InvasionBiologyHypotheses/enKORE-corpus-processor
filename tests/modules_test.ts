@@ -88,6 +88,31 @@ Deno.test("FileRecordStore saves, prunes to zero-byte markers and counts", async
   assertEquals(counts.emptyFiles, ["wikidata-Q2.xml", "wikidata-Q3.xml"]);
 });
 
+Deno.test("FileRecordStore keeps datestamps stable: unchanged records and tombstones are not rewritten", async () => {
+  const dir = (await Deno.makeTempDir({ prefix: "store-stamp-" })) + "/";
+  const store = new FileRecordStore(dir, `${dir}no-template.txt`);
+  const old = new Date("2024-01-02T03:04:05Z");
+  const mtime = async (qid: string) => (await Deno.stat(`${dir}wikidata-${qid}.xml`)).mtime!.getTime();
+
+  await store.save("Q1", "<a/>");
+  await store.save("Q2", "<b/>");
+  await store.prune(new Set(["Q1"])); // Q2 becomes a tombstone
+  await Deno.utime(`${dir}wikidata-Q1.xml`, old, old);
+  await Deno.utime(`${dir}wikidata-Q2.xml`, old, old);
+
+  await store.save("Q1", "<a/>"); // same content
+  const second = await store.prune(new Set(["Q1"])); // Q2 already deleted
+  assertEquals(second.emptied, []);
+  assertEquals(second.alreadyEmpty, 1);
+  assertEquals(await mtime("Q1"), old.getTime());
+  assertEquals(await mtime("Q2"), old.getTime());
+
+  await store.save("Q1", "<a>changed</a>"); // new content moves the datestamp
+  assert(await mtime("Q1") > old.getTime());
+  await store.save("Q2", "<b/>"); // a deleted record that comes back
+  assertEquals(await Deno.readTextFile(`${dir}wikidata-Q2.xml`), "<b/>");
+});
+
 Deno.test("a pulled run saves to the configured entries file unless -f says otherwise", () => {
   const defaults = parseOptions([]);
   assertEquals(defaults.pull, true);

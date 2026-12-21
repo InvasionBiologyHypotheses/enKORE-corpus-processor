@@ -26,9 +26,19 @@ export class FileRecordStore implements RecordStore {
     private deletedTemplatePath: string = settings.paths.deletedTemplate,
   ) {}
 
-  /** Writes the record to `<dir>/wikidata-<Q-id>.xml`. */
+  /**
+   * Writes the record to `<dir>/wikidata-<Q-id>.xml`. A record whose content has not changed is
+   * left alone: simple-oai-pmh takes the file's modification time as the record's datestamp, so
+   * rewriting identical content would make every record look updated on every run.
+   */
   async save(qid: string, xml: string): Promise<void> {
-    await writeTXT(`${this.dir}${recordFilename(qid)}`, xml);
+    const path = `${this.dir}${recordFilename(qid)}`;
+    try {
+      if (await Deno.readTextFile(path) === xml) return;
+    } catch {
+      // no record yet
+    }
+    await writeTXT(path, xml);
   }
 
   /** Content of a deleted record: the template's, or nothing when there is no template. */
@@ -60,10 +70,11 @@ export class FileRecordStore implements RecordStore {
       }
       const path = `${this.dir}${file}`;
       if ((await Deno.stat(path)).size === deletedSize) {
+        // already a tombstone: keep its modification time, which is the deletion's datestamp
         result.alreadyEmpty++;
-      } else {
-        result.emptied.push(file);
+        continue;
       }
+      result.emptied.push(file);
       await writeTXT(path, content);
     }
     return result;
