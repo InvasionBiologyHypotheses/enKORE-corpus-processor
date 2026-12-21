@@ -9,3 +9,5 @@
 export const PACKAGE_NAME = "@enkore/store";
 
 export * from "./file-store.ts";
+export * from "./snapshot.ts";
+export * from "./snapshot-store.ts";
