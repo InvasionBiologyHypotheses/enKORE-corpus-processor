@@ -84,10 +84,11 @@ export function buildMetadata(
   return {
     id: wikidataItem.id,
     identifiers: [
+      // The DOI always comes first (null when the item has none, so Scholia leads then).
+      wikidataItem.DOI ? `doi:${wikidataItem.DOI}` : null,
       `https://scholia.toolforge.org/work/${wikidataItem.id}`,
       `http://www.wikidata.org/entity/${wikidataItem.id}`,
       wikidataItem.URL,
-      wikidataItem.DOI ? `doi:${wikidataItem.DOI}` : null,
     ],
     title: wikidataItem.title,
     creators: creatorsOf(wikidataItem),
