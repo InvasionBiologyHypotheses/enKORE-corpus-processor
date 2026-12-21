@@ -10,12 +10,12 @@
 
   // ##### Note: shared formatting config for every package
   "fmt": {
-    "exclude": ["corpus/", "logs/", "deno.lock"]
+    "exclude": ["corpus/", "logs/", "deno.lock", "packages/ui/app/build/", "packages/ui/app/.svelte-kit/"]
   },
 
   // ##### Note: lint skips the legacy cron scripts (dead code, kept for reference) and generated output
   "lint": {
-    "exclude": ["cron_gitpull_deno.js", "cron_gitpull_node.js", "corpus/", "logs/"]
+    "exclude": ["cron_gitpull_deno.js", "cron_gitpull_node.js", "corpus/", "logs/", "packages/ui/app/build/", "packages/ui/app/.svelte-kit/", "packages/ui/app/static/sw.js"]
   },
   
   // ##### Note: Deno 2. Runs use explicit permissions instead of -A and the unstable flag (issue #87):

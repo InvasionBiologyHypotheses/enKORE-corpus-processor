@@ -1,0 +1,6 @@
+{
+  "extends": "$app/tsconfig",
+  "compilerOptions": { "strict": true, "skipLibCheck": true },
+  "include": ["src/**/*.ts", "src/**/*.svelte", ".svelte-kit/**/*.d.ts", "vite.config.ts"],
+  "exclude": ["src/**/*_test.ts", "node_modules", "build"]
+}
