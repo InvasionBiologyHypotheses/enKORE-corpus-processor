@@ -11,16 +11,16 @@
     "jsr:@std/io@~0.225.2": "0.225.3",
     "jsr:@std/log@0.224.14": "0.224.14",
     "jsr:@std/toml@1.0.11": "1.0.11",
-    "jsr:@std/yaml@1.0.9": "1.0.9",
+    "jsr:@std/yaml@1.3.0": "1.3.0",
     "npm:@citation-js/core@0.9.0": "0.9.0",
     "npm:@citation-js/date@0.5.1": "0.5.1",
     "npm:@citation-js/name@0.4.2": "0.4.2",
-    "npm:croner@11.1.0": "11.1.0",
+    "npm:croner@11.2.0": "11.2.0",
     "npm:entities@9.0.0": "9.0.0",
     "npm:fast-xml-parser@5.12.1": "5.12.1",
     "npm:just-safe-get@4.2.0": "4.2.0",
     "npm:wikibase-sdk@12.0.1": "12.0.1",
-    "npm:xmlbuilder2@5.1.1": "5.1.1"
+    "npm:xmlbuilder2@5.1.4": "5.1.4"
   },
   "jsr": {
     "@std/assert@1.0.19": {
@@ -64,8 +64,8 @@
         "jsr:@std/collections"
       ]
     },
-    "@std/yaml@1.0.9": {
-      "integrity": "6bad3dc766dd85b4b37eabcba81b6aa4eac7a392792ae29abcfb0f90602d55bb"
+    "@std/yaml@1.3.0": {
+      "integrity": "b250103854378b8b36cbff0fe95aec017d3d9ce86b489c67605180c602fb4922"
     }
   },
   "npm": {
@@ -116,8 +116,8 @@
     "argparse@2.0.1": {
       "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
     },
-    "croner@11.1.0": {
-      "integrity": "sha512-M22AqGQpnUb35pzV2lu0VNH4M0DzUrcqzkI71K8u6OtbVmkIWH4Jkb+2jwqi1kAooaNezm5AbErJizspj6k4qw=="
+    "croner@11.2.0": {
+      "integrity": "sha512-+Aq6/3KuXdJLKVS7sjykUMyqgfIOogCJwcaqhB/6QU/toTrOnEWNhr5EPblhms5Wx+rlOr63N9m7al6lQR0NrQ=="
     },
     "entities@9.0.0": {
       "integrity": "sha512-oJFNDJg3kTPwAD1cNn2+WmUq4wFoo09npc3Ydf1D7ED4smRiWrsKnaLxykrTWgyGEcusc87P5dxlAleol9kpkg=="
@@ -178,8 +178,8 @@
     "xml-naming@0.3.1": {
       "integrity": "sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og=="
     },
-    "xmlbuilder2@5.1.1": {
-      "integrity": "sha512-iJhvJvZayEJwF+LHzEIfRlnJ7o3LoU3kSYivS5yBXMsK4UZQagrk6sY77l74Nv3q9PXR98dHMeGadASyd++P7A==",
+    "xmlbuilder2@5.1.4": {
+      "integrity": "sha512-hq3wb8la1ZzZT4ZTSDDPBKChAYHFIaSVbj14DtDN8Bh68S6ZrZcvAByV+3FJgoZoVg4qLDOp/r9vKA3sNEmigQ==",
       "dependencies": [
         "@oozcitak/dom",
         "@oozcitak/infra",
@@ -211,16 +211,16 @@
       "jsr:@std/dotenv@0.225.8",
       "jsr:@std/log@0.224.14",
       "jsr:@std/toml@1.0.11",
-      "jsr:@std/yaml@1.0.9",
+      "jsr:@std/yaml@1.3.0",
       "npm:@citation-js/core@0.9.0",
       "npm:@citation-js/date@0.5.1",
       "npm:@citation-js/name@0.4.2",
-      "npm:croner@11.1.0",
+      "npm:croner@11.2.0",
       "npm:entities@9.0.0",
       "npm:fast-xml-parser@5.12.1",
       "npm:just-safe-get@4.2.0",
       "npm:wikibase-sdk@12.0.1",
-      "npm:xmlbuilder2@5.1.1"
+      "npm:xmlbuilder2@5.1.4"
     ]
   }
 }
