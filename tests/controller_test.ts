@@ -139,3 +139,19 @@ Deno.test("an empty list of items ends the run without touching the corpus", asy
     assertEquals(await sizeOf(dir, "wikidata-Q9.xml"), 6);
   });
 });
+
+Deno.test("one item that cannot be fetched does not fail the rest of its batch", async () => {
+  await withCorpus({}, async ({ modules, read, dir }) => {
+    const fetched: string[][] = [];
+    modules.fetchItems = (urls) => {
+      fetched.push(urls);
+      if (urls.some((u) => u.endsWith("/Q1"))) return Promise.reject(new Error("bad item"));
+      return Promise.resolve(urls.map((u) => work(u.split("/").pop()!)));
+    };
+    const result = await runPipeline(options(["--no-pull", "-s", "2", "-f", `${dir}/e.json`]), modules);
+    assertEquals(result.metrics["items not fetched"], 1);
+    assertEquals(result.metrics["batches retried singly"], 1);
+    assertEquals(result.metrics["records written"], 1);
+    assert((await read("Q2")).includes("Title of Q2"));
+  });
+});

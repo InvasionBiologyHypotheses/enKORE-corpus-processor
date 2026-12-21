@@ -79,19 +79,36 @@ async function selectItems(options: RunOptions, modules: Modules): Promise<strin
   return itemUrls(entries);
 }
 
+/**
+ * Fetches the works of a batch. When the batch fails as a whole, every item is retried
+ * on its own, so one bad item (issue #222 in citation.js) costs only itself, not its
+ * three neighbours.
+ */
+async function fetchBatch(
+  urls: string[],
+  { modules, metrics }: { modules: Modules; metrics: Metrics },
+): Promise<WikidataItem[]> {
+  try {
+    return await modules.fetchItems(urls);
+  } catch (error) {
+    if (urls.length === 1) {
+      log.error(`Could not fetch item ${urls[0]}: ${error}`);
+      metrics.increment("items not fetched");
+      return [];
+    }
+    log.warn(`Batch of ${urls.length} failed (${error}); retrying the items one by one`);
+    metrics.increment("batches retried singly");
+    const single = await Promise.all(urls.map((url) => fetchBatch([url], { modules, metrics })));
+    return single.flat();
+  }
+}
+
 /** Processes the items of one batch together. A failing item does not stop the others. */
 async function processBatch(
   urls: string[],
   { modules, flags, metrics }: { modules: Modules; flags: FlagCollector; metrics: Metrics },
 ): Promise<void> {
-  let items: WikidataItem[];
-  try {
-    items = await modules.fetchItems(urls);
-  } catch (error) {
-    log.error(`Could not fetch items ${urls.join(", ")}: ${error}`);
-    metrics.increment("batches failed");
-    return;
-  }
+  const items = await fetchBatch(urls, { modules, metrics });
 
   const results = await Promise.allSettled(items.map(async (item) => {
     const bundle = await modules.fetchSources(item);
