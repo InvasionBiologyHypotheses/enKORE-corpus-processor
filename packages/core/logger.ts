@@ -17,7 +17,7 @@
  */
 
 import * as log from "@std/log";
-import { settings } from "./config.ts";
+import { settings } from "./settings.ts";
 
 // ##### Messages ######################################################################
 

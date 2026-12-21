@@ -6,9 +6,9 @@ import {
   readJSON,
   writeJSON,
   writeTXT,
-} from "../src/util/files.ts";
-import { RunLog } from "../src/logger.ts";
-import { validateCorpus } from "../src/quality/validate.ts";
+} from "@enkore/core";
+import { RunLog } from "@enkore/core";
+import { validateCorpus } from "@enkore/core";
 
 async function tempDir() {
   return (await Deno.makeTempDir({ prefix: "files-test-" })) + "/";

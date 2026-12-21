@@ -12,10 +12,10 @@ import {
   classify,
   compareRecords,
   parseFields,
-} from "../src/quality/baseline.ts";
-import { renderRecord } from "../src/exporter/xml.ts";
-import { cleanText } from "../src/exporter/textclean.ts";
-import { validateRecord } from "../src/quality/validate.ts";
+} from "@enkore/core";
+import { renderRecord } from "@enkore/core";
+import { cleanText } from "@enkore/core";
+import { validateRecord } from "@enkore/core";
 
 const dir = new URL("./fixtures/baseline/", import.meta.url);
 const read = (name: string) => readFileSync(new URL(name, dir), "utf8");

@@ -2,7 +2,7 @@
 // Runs under `deno test` (CI) and `node --test` (no Deno needed locally).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cleanText } from "../src/exporter/textclean.ts";
+import { cleanText } from "@enkore/core";
 
 const rules = (value: unknown, field?: string) => cleanText(value, { field }).issues.map((i) => i.rule);
 const clean = (value: unknown, field?: string) => cleanText(value, { field }).text;

@@ -1,7 +1,7 @@
 // Issue #93: test entry files are valid, and empty lists are errors, not fallbacks.
 import { assert, assertEquals, assertRejects, assertThrows } from "@std/assert";
-import { SPARQL_QUERY, settings } from "../src/config.ts";
-import { assertEntries, assertNotShrunk, fetchEntries, itemUrls, qidOf, reduceEntries } from "../src/entries/fetcher.ts";
+import { SPARQL_QUERY, settings } from "@enkore/core";
+import { assertEntries, assertNotShrunk, fetchEntries, itemUrls, qidOf, reduceEntries } from "@enkore/core";
 
 const item = (q: string) => ({ item: { type: "uri", value: `http://www.wikidata.org/entity/${q}` }, topic: { value: "x" } });
 

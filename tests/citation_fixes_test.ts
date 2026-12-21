@@ -1,7 +1,7 @@
 import { assertEquals } from "@std/assert";
 import * as citationJS from "@citation-js/core";
 import "@enkore/citationjs-plugin";
-import { installWikidataArrayFix } from "../src/sources/citation-fixes.ts";
+import { installWikidataArrayFix } from "@enkore/core";
 
 Deno.test("an array of wikibase responses is merged instead of throwing (issue #93)", () => {
   installWikidataArrayFix();

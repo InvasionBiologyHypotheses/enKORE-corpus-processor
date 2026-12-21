@@ -9,7 +9,7 @@ on:
   push:
     paths:
       - .github/workflows/processor.yml
-      - src/**
+      - packages/**
 jobs:
   process:
     runs-on: ubuntu-latest

@@ -9,7 +9,7 @@ import {
   classifyEmptied,
   type EmptiedReason,
   type ItemFacts,
-} from "../src/quality/emptied.ts";
+} from "@enkore/core";
 
 const fixture = JSON.parse(
   readFileSync(

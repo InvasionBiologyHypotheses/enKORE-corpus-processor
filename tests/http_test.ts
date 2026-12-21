@@ -1,6 +1,6 @@
 // Issue #93: User-Agent and back-off on 429.
 import { assert, assertEquals } from "@std/assert";
-import { backoffMs, makePoliteFetch, parseRetryAfter } from "../src/util/http.ts";
+import { backoffMs, makePoliteFetch, parseRetryAfter } from "@enkore/core";
 
 const noSleep = () => {
   const waits: number[] = [];
