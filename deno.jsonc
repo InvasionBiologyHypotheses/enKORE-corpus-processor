@@ -25,8 +25,9 @@
 
     // ##### Note: tests for the modules (issues #23, #88); "check" type-checks the code
     "test": "deno test --allow-read --allow-write --allow-env tests/ packages/",
-    "check": "deno check packages/cli/main.ts tests/ packages/*/mod.ts packages/*/mod_test.ts",
+    "check": "deno check packages/cli/main.ts packages/server/main.ts tests/ packages/*/mod.ts packages/*/mod_test.ts",
     "lint": "deno lint",
+    "serve": "deno run --allow-read --allow-net --allow-write --allow-env packages/server/main.ts",
     "validate-xsd": "scripts/xsd-validate.sh corpus/processed",
 
     // #####

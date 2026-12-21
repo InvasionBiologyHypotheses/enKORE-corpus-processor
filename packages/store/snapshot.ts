@@ -73,6 +73,8 @@ export class Snapshot {
 
   constructor(path: string) {
     this.db = new DatabaseSync(path);
+    // the server reads while a run writes
+    if (path !== ":memory:") this.db.exec("PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;");
     this.db.exec(`
       CREATE TABLE IF NOT EXISTS records (
         qid TEXT PRIMARY KEY,
@@ -106,6 +108,33 @@ export class Snapshot {
     return this.db.prepare(
       "SELECT qid, state, hash, changed_at AS changedAt FROM records WHERE changed_at >= ? ORDER BY changed_at, qid",
     ).all(new Date(since).toISOString()) as unknown as SnapshotRow[];
+  }
+
+  /** Earliest datestamp (second granularity, `...Z`), or undefined when empty. */
+  earliest(): string | undefined {
+    const r = this.db.prepare("SELECT MIN(substr(changed_at, 1, 19)) AS d FROM records").get() as { d: string | null };
+    return r.d ? `${r.d}Z` : undefined;
+  }
+
+  /**
+   * One page of records ordered by datestamp (to the second), then Q-id. `from` and `until` are
+   * inclusive second-granularity ISO times; `after` continues behind a record.
+   */
+  page(
+    q: { from?: string; until?: string; after?: { datestamp: string; qid: string }; limit: number },
+  ): SnapshotRow[] {
+    const stamp = "substr(changed_at, 1, 19) || 'Z'";
+    const where: string[] = [];
+    const args: (string | number)[] = [];
+    if (q.from) (where.push(`${stamp} >= ?`), args.push(q.from));
+    if (q.until) (where.push(`${stamp} <= ?`), args.push(q.until));
+    if (q.after) {
+      where.push(`(${stamp} > ? OR (${stamp} = ? AND qid > ?))`);
+      args.push(q.after.datestamp, q.after.datestamp, q.after.qid);
+    }
+    const sql = `SELECT qid, state, hash, ${stamp} AS changedAt FROM records` +
+      (where.length ? ` WHERE ${where.join(" AND ")}` : "") + ` ORDER BY ${stamp}, qid LIMIT ?`;
+    return this.db.prepare(sql).all(...args, q.limit) as unknown as SnapshotRow[];
   }
 
   /** Notes a saved record. Its datestamp moves only when the content or the state changed. */
