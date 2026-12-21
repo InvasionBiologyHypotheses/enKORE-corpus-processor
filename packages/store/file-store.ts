@@ -55,6 +55,30 @@ export class FileRecordStore implements RecordStore {
     return (await listFiles(this.dir)).filter((f) => f.endsWith(".xml"));
   }
 
+  /** Every record in the directory with its Q-id and whether it is a tombstone. */
+  async list(): Promise<{ qid: string; deleted: boolean }[]> {
+    const deletedSize = new TextEncoder().encode(await this.deletedContent()).length;
+    const out: { qid: string; deleted: boolean }[] = [];
+    for (const file of await this.recordFiles()) {
+      const size = (await Deno.stat(`${this.dir}${file}`)).size;
+      out.push({ qid: file.match(/Q\d+/)?.[0] ?? file, deleted: size === deletedSize });
+    }
+    return out;
+  }
+
+  /** Turns one record into a tombstone. Returns false when it already was one (its datestamp stays). */
+  async tombstone(qid: string): Promise<boolean> {
+    const path = `${this.dir}${recordFilename(qid)}`;
+    const content = await this.deletedContent();
+    try {
+      if ((await Deno.stat(path)).size === new TextEncoder().encode(content).length) return false;
+    } catch {
+      // no file: write the tombstone so the deletion is visible to harvesters
+    }
+    await writeTXT(path, content);
+    return true;
+  }
+
   /** Writes the deleted-record content over every record whose Q-id is not in `keep`. */
   async prune(keep: Set<string>): Promise<PruneResult> {
     const keepFiles = new Set([...keep].map(recordFilename));

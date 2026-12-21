@@ -76,6 +76,9 @@ projects:
       deletedTemplate: ./corpus/Template_emptied_XML.txt
       reducedEntries: ./corpus/reduced_entries.json
       logs: ./logs/
+      # Optional. SQLite snapshot of the records: only items that left the entries become
+      # tombstones, once, and the snapshot knows each record's datestamp. Off when absent.
+      # snapshot: ./corpus/snapshot.sqlite
       # Copied here after a run when the folder exists (Toolforge).
       publicReport: /data/project/enkore/public_html/report.html
 

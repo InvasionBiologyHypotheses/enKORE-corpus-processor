@@ -48,6 +48,8 @@ export interface OutputsConfig {
   reducedEntries: string;
   logs: string;
   publicReport: string;
+  /** SQLite snapshot of the records, for exact tombstones. Off when absent. */
+  snapshot?: string;
 }
 
 export interface ProcessingConfig {
@@ -262,6 +264,7 @@ function checkProject(c: Checker, raw: unknown, path: string): void {
     "reducedEntries",
     "logs",
     "publicReport",
+    "snapshot",
   ]);
   if (o) {
     for (
@@ -273,6 +276,7 @@ function checkProject(c: Checker, raw: unknown, path: string): void {
         "publicReport",
       ]
     ) c.str(o, k, `${path}.outputs`);
+    if (o.snapshot !== undefined) c.str(o, "snapshot", `${path}.outputs`);
   }
 
   // processing
