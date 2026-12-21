@@ -44,12 +44,17 @@ test("the 503 emptied records, by what Wikidata says about them now", () => {
   assert.deepEqual(counts, expected);
 });
 
-test("every emptied record has a baseline export, and 333 were in the Sep 2023 entry list", () => {
+test("every emptied record has a baseline export (blank unless it matches again), and 333 were in the Sep 2023 entry list", () => {
   const dir = new URL("../corpus/processed/", import.meta.url);
   for (const r of fixture.records) {
     const f = new URL(`wikidata-${r.qid}.xml`, dir);
     assert.ok(existsSync(f), `${r.qid} has no file`);
-    assert.equal(statSync(f).size, 0, `${r.qid} is not a tombstone`);
+    // The ones that match the query again are written back by a run; the rest stay blank.
+    if (r.inQuery) {
+      assert.ok(statSync(f).size > 0, `${r.qid} matches again but is blank`);
+    } else {
+      assert.equal(statSync(f).size, 0, `${r.qid} is not a tombstone`);
+    }
   }
   assert.equal(fixture.records.filter((r) => r.inSep2023List).length, 333);
 });
