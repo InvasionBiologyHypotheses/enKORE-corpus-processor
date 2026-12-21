@@ -36,11 +36,12 @@ Deno.test("buildMetadata gathers one standard structure from the sources", () =>
   assertEquals(meta.themes, ["theme:invasion success", "theme:wikidata.org/entity/Q109467185"]);
   assertEquals(meta.hypotheses, ["h1", "wikidata.org/entity/Q1", "hypothesis:h1", "hypothesis:wikidata.org/entity/Q1"]);
   assertEquals(meta.identifiers, [
+    "doi:10.1/x",
     "https://scholia.toolforge.org/work/Q5",
     "http://www.wikidata.org/entity/Q5",
     "http://example.org/x",
-    "doi:10.1/x",
   ]);
+  assertEquals(buildMetadata({ wikidataItem: { id: "Q6" } }).identifiers.filter(Boolean)[0], "https://scholia.toolforge.org/work/Q6");
 });
 
 Deno.test("abstracts are only given for openly licensed works", () => {
