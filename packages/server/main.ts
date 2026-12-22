@@ -7,8 +7,8 @@
  */
 
 import { parseArgs } from "@std/cli/parse-args";
-import { settings } from "@enkore/core";
-import { Snapshot } from "@enkore/store";
+import { settings } from "@hik/core";
+import { Snapshot } from "@hik/store";
 
 import { SnapshotRepository } from "./repository.ts";
 import { apiHandler } from "./api.ts";
@@ -17,7 +17,7 @@ import { staticHandler } from "./static.ts";
 
 const args = parseArgs(Deno.args, {
   string: ["ui", "host", "port", "snapshot", "dir", "base-url", "admin-email", "name", "page-size"],
-  default: { host: "127.0.0.1", port: "8080", name: "enKORE OAI-PMH repository" },
+  default: { host: "127.0.0.1", port: "8080", name: "HiK OAI-PMH repository" },
 });
 const snapshotPath = args.snapshot ?? settings.paths.snapshot;
 if (!snapshotPath) {

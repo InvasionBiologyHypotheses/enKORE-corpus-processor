@@ -3,7 +3,7 @@
  *
  * One XML per Wikidata item, named wikidata-<Q-id>.xml. A zero-byte record is a
  * deleted-record tombstone for the OAI-PMH server. The implementations live in
- * @enkore/store (files now, SQLite next).
+ * @hik/store (files now, SQLite next).
  *
  * @module
  */

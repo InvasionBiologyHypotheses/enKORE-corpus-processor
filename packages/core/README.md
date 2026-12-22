@@ -1,4 +1,4 @@
-# @enkore/core
+# @hik/core
 
 Processor library: entries, sources, cleaning, validation, record building.
 

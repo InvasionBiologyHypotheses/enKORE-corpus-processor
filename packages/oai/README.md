@@ -1,4 +1,4 @@
-# @enkore/oai
+# @hik/oai
 
 OAI-PMH protocol layer: verbs, records, sets, resumption tokens.
 

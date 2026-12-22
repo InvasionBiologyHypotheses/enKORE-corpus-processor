@@ -15,7 +15,7 @@ import {
   loadConfig,
   type ProjectConfig,
   selectProject,
-} from "@enkore/core";
+} from "@hik/core";
 
 // ##### Settings come from the config file (roadmap f2) ###############################
 //

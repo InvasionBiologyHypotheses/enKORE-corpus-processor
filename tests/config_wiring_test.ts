@@ -1,5 +1,5 @@
 import { assertEquals, assertRejects } from "@std/assert";
-import { ConfigError } from "@enkore/core";
+import { ConfigError } from "@hik/core";
 import {
   abstractSources,
   applyConfigFromArgs,
@@ -7,7 +7,7 @@ import {
   parseOptions,
   settings,
   sparqlUrl,
-} from "@enkore/core";
+} from "@hik/core";
 
 // The values the pipeline used before settings came from config/enkore.yaml.
 Deno.test("default config reproduces the previous settings", () => {

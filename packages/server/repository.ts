@@ -4,9 +4,9 @@
  * @module
  */
 
-import type { Cursor, ListQuery, OaiRecord, OaiRepository } from "@enkore/oai";
-import { recordFilename } from "@enkore/core";
-import type { Snapshot, SnapshotRow } from "@enkore/store";
+import type { Cursor, ListQuery, OaiRecord, OaiRepository } from "@hik/oai";
+import { recordFilename } from "@hik/core";
+import type { Snapshot, SnapshotRow } from "@hik/store";
 
 const PREFIX = "wikidata-";
 

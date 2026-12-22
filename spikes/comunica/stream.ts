@@ -10,7 +10,7 @@
  */
 import { QueryEngine } from "npm:@comunica/query-sparql@4.4.0";
 import { parseArgs } from "jsr:@std/cli@1.0.32/parse-args";
-import { loadConfig, selectProject } from "@enkore/core";
+import { loadConfig, selectProject } from "@hik/core";
 
 const ENDPOINTS = {
   qlever: "https://qlever.dev/api/wikidata",

@@ -62,7 +62,7 @@ export function renderReport(summary: RunSummary): string {
 
   return `<!DOCTYPE html>
 <head>
-<title>enKORE report</title>
+<title>HiK Processor report</title>
 </head>
 <style>
 body {background-color:#06a94d; background-image:linear-gradient(to bottom, #06a94d, #07da63, #06a94d);background-attachment: fixed;}
@@ -70,7 +70,7 @@ h1 {color: #fff;}
 p {color: #fff;}
 </style>
 <body>
-<h1>enKORE report</h1>
+<h1>HiK Processor report</h1>
 ${sections.filter((s) => s.length).map((s) => hr + s.join("")).join("")}
 </body>
 </html>

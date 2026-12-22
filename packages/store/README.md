@@ -1,4 +1,4 @@
-# @enkore/store
+# @hik/store
 
 Storage layer: snapshot and change tracking (SQLite first).
 

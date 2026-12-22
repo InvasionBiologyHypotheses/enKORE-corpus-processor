@@ -9,7 +9,7 @@
  */
 
 import { Cron } from "croner";
-import { getLogger } from "@enkore/core";
+import { getLogger } from "@hik/core";
 
 const log = getLogger("scheduler");
 

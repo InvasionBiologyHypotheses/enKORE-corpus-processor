@@ -8,8 +8,8 @@
  * @module
  */
 
-import type { CountResult, PruneResult, RecordStore } from "@enkore/core";
-import { recordFilename } from "@enkore/core";
+import type { CountResult, PruneResult, RecordStore } from "@hik/core";
+import { recordFilename } from "@hik/core";
 
 import type { FileRecordStore } from "./file-store.ts";
 import { diffSnapshot, sha256, type Snapshot } from "./snapshot.ts";

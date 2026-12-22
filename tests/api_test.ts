@@ -1,5 +1,5 @@
 import { assertEquals } from "@std/assert";
-import { Snapshot } from "@enkore/store";
+import { Snapshot } from "@hik/store";
 import { apiHandler, staticHandler } from "../packages/server/mod.ts";
 
 async function setup() {

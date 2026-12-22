@@ -1,5 +1,5 @@
 /**
- * Client for the read-only management API of @enkore/server (contract: docs/management-api.md).
+ * Client for the read-only management API of @hik/server (contract: docs/management-api.md).
  * Plain functions over `fetch`, so they can be tested without a browser.
  */
 

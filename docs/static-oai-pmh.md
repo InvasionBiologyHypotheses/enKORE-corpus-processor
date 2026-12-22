@@ -4,7 +4,7 @@ The pipeline writes one XML file per record, which is the layout of
 [simple-oai-pmh](https://github.com/opencultureconsulting/simple-oai-pmh) (and of any server that
 serves records from a directory):
 
-| simple-oai-pmh | enKORE |
+| simple-oai-pmh | HiK Processor |
 | --- | --- |
 | directory name = `metadataPrefix` | the directory in `outputs.processed` (e.g. `./corpus/oai/oai_dc/`) |
 | file name = `identifier` | `wikidata-<Q-id>.xml`, so the identifier is `wikidata-<Q-id>` |
