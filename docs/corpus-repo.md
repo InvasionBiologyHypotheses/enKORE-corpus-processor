@@ -9,7 +9,7 @@ other tools) can update the data independently. This page describes the processo
 
 `corpus.dir` in the config (default `./corpus`) is a checkout of the corpus repository. Paths in
 `outputs` and `sources.entries.file` write `{corpus}` for it, e.g. `"{corpus}/processed/"`. The
-environment variable `ENKORE_CORPUS_DIR` overrides `corpus.dir`, which is how a container or CI
+environment variable `HIK_CORPUS_DIR` (formerly `ENKORE_CORPUS_DIR`, still read) overrides `corpus.dir`, which is how a container or CI
 points the processor at a mounted checkout without editing the config.
 
 ## What happens after a run: `corpus.publish.mode`

@@ -63,11 +63,14 @@ interface Derived {
 }
 
 /** Environment variable that overrides `corpus.dir` (containers, CI). */
-export const CORPUS_DIR_ENV = "ENKORE_CORPUS_DIR";
+export const CORPUS_DIR_ENV = "HIK_CORPUS_DIR";
+/** The name used before the project became the HiK Processor; still honoured. */
+const LEGACY_CORPUS_DIR_ENV = "ENKORE_CORPUS_DIR";
 
 function envCorpusDir(): string | undefined {
   try {
-    return Deno.env.get(CORPUS_DIR_ENV) || undefined;
+    return Deno.env.get(CORPUS_DIR_ENV) ||
+      Deno.env.get(LEGACY_CORPUS_DIR_ENV) || undefined;
   } catch {
     return undefined; // no --allow-env
   }

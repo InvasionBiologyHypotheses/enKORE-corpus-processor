@@ -25,7 +25,7 @@ projects:
         url: https://api.crossref.org/works/{id:encoded}
 
     # The corpus is a separate git repository (the data), checked out at `dir`. Paths below use
-    # `{corpus}` for it. ENKORE_CORPUS_DIR overrides `dir` (containers, CI).
+    # `{corpus}` for it. HIK_CORPUS_DIR (formerly ENKORE_CORPUS_DIR) overrides `dir` (containers, CI).
     corpus:
       dir: ./corpus
       # What happens to the corpus repository after a run:
@@ -40,7 +40,7 @@ projects:
         # branch: corpus-update
         # base: main
         # repository: InvasionBiologyHypotheses/enKORE-corpus
-        # tokenEnv: ENKORE_CORPUS_TOKEN
+        # tokenEnv: HIK_CORPUS_TOKEN
 
     sources:
       entries:
