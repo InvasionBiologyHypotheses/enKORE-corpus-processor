@@ -1,12 +1,12 @@
 // Tests for the small modules: metadata processor, saver, config, scheduler, metrics.
 import { assert, assertEquals } from "@std/assert";
 
-import { parseOptions, settings, sparqlUrl } from "@enkore/core";
-import { Metrics } from "@enkore/core";
-import { buildMetadata } from "@enkore/core";
-import { FileRecordStore } from "@enkore/store";
+import { parseOptions, settings, sparqlUrl } from "@hik/core";
+import { Metrics } from "@hik/core";
+import { buildMetadata } from "@hik/core";
+import { FileRecordStore } from "@hik/store";
 import { runScheduled } from "../packages/cli/scheduler.ts";
-import type { WikidataItem } from "@enkore/core";
+import type { WikidataItem } from "@hik/core";
 
 const CC = { license: [{ URL: "http://creativecommons.org/licenses/by/4.0/" }], publisher: "Crossref Press" };
 

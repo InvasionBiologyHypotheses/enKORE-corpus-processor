@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { exportXml, renderRecord } from "@enkore/core";
-import { buildMetadata } from "@enkore/core";
-import { validateCorpus, validateRecord } from "@enkore/core";
+import { exportXml, renderRecord } from "@hik/core";
+import { buildMetadata } from "@hik/core";
+import { validateCorpus, validateRecord } from "@hik/core";
 
 const HEAD = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
   '<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">';

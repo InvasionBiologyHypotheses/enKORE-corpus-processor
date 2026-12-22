@@ -1,10 +1,10 @@
 /**
  * @module
- * @enkore/server: HTTP server: OAI-PMH endpoint, read-only management API and static UI hosting.
+ * @hik/server: HTTP server: OAI-PMH endpoint, read-only management API and static UI hosting.
  */
 
 /** Package name, used by the workspace smoke test. */
-export const PACKAGE_NAME = "@enkore/server";
+export const PACKAGE_NAME = "@hik/server";
 
 export * from "./api.ts";
 export * from "./repository.ts";

@@ -1,5 +1,5 @@
 {
-  "name": "@enkore/oai",
+  "name": "@hik/oai",
   "version": "0.0.0",
   "exports": "./mod.ts"
 }

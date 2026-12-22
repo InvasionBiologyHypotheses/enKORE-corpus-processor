@@ -15,7 +15,7 @@ files, default `outputs.processed`), `--base-url`, `--admin-email` (or `ADMIN_EM
   harvests (`Snapshot.page`). Deleted records are listed with `<header status="deleted">` (persistent).
 - Resumption tokens are stateless: the cursor (datestamp, identifier) is inside the token.
 - One format, `oai_dc`. Sets are not supported (`noSetHierarchy`).
-- Layers: `@enkore/oai` is the protocol (pure, over an `OaiRepository`), `@enkore/server` adapts the snapshot and
+- Layers: `@hik/oai` is the protocol (pure, over an `OaiRepository`), `@hik/server` adapts the snapshot and
   serves HTTP.
 
 ## Management API and UI

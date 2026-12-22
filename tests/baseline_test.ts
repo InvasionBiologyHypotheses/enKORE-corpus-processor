@@ -12,10 +12,10 @@ import {
   classify,
   compareRecords,
   parseFields,
-} from "@enkore/core";
-import { renderRecord } from "@enkore/core";
-import { cleanText } from "@enkore/core";
-import { validateRecord } from "@enkore/core";
+} from "@hik/core";
+import { renderRecord } from "@hik/core";
+import { cleanText } from "@hik/core";
+import { validateRecord } from "@hik/core";
 
 const dir = new URL("./fixtures/baseline/", import.meta.url);
 const read = (name: string) => readFileSync(new URL(name, dir), "utf8");

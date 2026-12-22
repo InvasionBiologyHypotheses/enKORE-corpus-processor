@@ -1,4 +1,4 @@
-# @enkore/server
+# @hik/server
 
 HTTP server: OAI-PMH endpoint, management API, static UI hosting.
 

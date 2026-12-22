@@ -7,7 +7,7 @@
 </script>
 
 <header>
-  <a class="brand" href="/">enKORE corpus</a>
+  <a class="brand" href="/">HiK Processor</a>
   <nav>
     <a href="/">Overview</a>
     <a href="/records">Records</a>

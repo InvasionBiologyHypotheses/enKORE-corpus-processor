@@ -1,5 +1,5 @@
 {
-  "name": "@enkore/store",
+  "name": "@hik/store",
   "version": "0.0.0",
   "exports": "./mod.ts"
 }

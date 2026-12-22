@@ -1,13 +1,13 @@
 /**
  * @module
- * @enkore/core: Processor library: entries, sources, cleaning, validation, record building.
+ * @hik/core: Processor library: entries, sources, cleaning, validation, record building.
  *
  * Holds the pipeline steps (entries, sources, processor, exporter, quality), the settings and
  * the config system (`config/`: schema, validation, YAML/JSON/TOML loading). See issue #89.
  */
 
 /** Package name, used by the workspace smoke test. */
-export const PACKAGE_NAME = "@enkore/core";
+export const PACKAGE_NAME = "@hik/core";
 
 export * from "./config/schema.ts";
 export * from "./config/load.ts";

@@ -9,7 +9,7 @@ import {
   classifyEmptied,
   type EmptiedReason,
   type ItemFacts,
-} from "@enkore/core";
+} from "@hik/core";
 
 const fixture = JSON.parse(
   readFileSync(

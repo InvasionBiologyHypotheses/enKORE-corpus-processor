@@ -123,7 +123,7 @@ deno run --no-lock --node-modules-dir=auto -A spikes/comunica/split.ts [--out fi
 deno run --no-lock --node-modules-dir=auto -A spikes/comunica/compare.ts <dir with the --out files> corpus/entries_log1.json
 ```
 
-`stream.ts` reads the query from `config/enkore.yaml` through `@enkore/core`; `--mode modified` adds
+`stream.ts` reads the query from `config/enkore.yaml` through `@hik/core`; `--mode modified` adds
 `?item schema:dateModified ?modified`. `compare.ts` expects `qlever-modified.json` and
 `scholarly-modified.json` in the directory.
 

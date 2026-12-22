@@ -1,4 +1,7 @@
-# enKORE-corpus-processor
+# HiK Processor (Hi Knowledge Data Processor)
+
+A containerisable pipeline that turns Wikibase records into OAI-PMH records and other formats. The `enKORE` project (config/enkore.yaml, corpus/) is its first use. Repository folder and URLs still say enKORE-corpus-processor until the repo is renamed.
+
 
 ## Dependencies
 
@@ -59,7 +62,7 @@ Tests: `deno task test`. Schema check with xmllint: `scripts/xsd-validate.sh [fi
 
 ## Configuration
 
-Settings (sources, outputs, endpoints, schedules, processing) live in [`config/enkore.yaml`](config/enkore.yaml), validated by `@enkore/core` (`packages/core/config`). The file can hold several project setups under `projects:`. YAML is the documented format; `.json` and `.toml` files with the same structure work too.
+Settings (sources, outputs, endpoints, schedules, processing) live in [`config/enkore.yaml`](config/enkore.yaml), validated by `@hik/core` (`packages/core/config`). The file can hold several project setups under `projects:`. YAML is the documented format; `.json` and `.toml` files with the same structure work too.
 
 ```
 deno task process --config my-setup.yaml --project other

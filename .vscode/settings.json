@@ -7,5 +7,5 @@
   "deno.codeLens.references": true,
   "deno.codeLens.referencesAllFunctions": true,
   "deno.suggest.completeFunctionCalls": true,
-  "cSpell.words": ["enkore"]
+  "cSpell.words": ["enkore", "hik"]
 }

@@ -1,4 +1,4 @@
-# @enkore/ui
+# @hik/ui
 
 Static PWA front end (read-only first), served by the server.
 

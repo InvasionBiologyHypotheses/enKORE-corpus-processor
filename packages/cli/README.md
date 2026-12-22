@@ -1,4 +1,4 @@
-# @enkore/cli
+# @hik/cli
 
 Command line interface to run and manage the processor.
 

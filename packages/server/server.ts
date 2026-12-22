@@ -4,7 +4,7 @@
  * @module
  */
 
-import { handleOai, type OaiRepository, type RepositoryInfo } from "@enkore/oai";
+import { handleOai, type OaiRepository, type RepositoryInfo } from "@hik/oai";
 
 /** A request handler for Deno.serve. Anything but GET and POST gets 405. */
 export function oaiHandler(repo: OaiRepository, info: RepositoryInfo): (req: Request) => Promise<Response> {

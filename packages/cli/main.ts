@@ -9,12 +9,12 @@
 
 import { load } from "@std/dotenv";
 
-import { applyConfigFromArgs, parseOptions } from "@enkore/core";
+import { applyConfigFromArgs, parseOptions } from "@hik/core";
 import { runPipeline } from "./controller.ts";
-import { getLogger, setupLogging } from "@enkore/core";
+import { getLogger, setupLogging } from "@hik/core";
 import { runScheduled } from "./scheduler.ts";
-import { initWikidataSource } from "@enkore/core";
-import { DEFAULT_USER_AGENT, installPoliteFetch } from "@enkore/core";
+import { initWikidataSource } from "@hik/core";
+import { DEFAULT_USER_AGENT, installPoliteFetch } from "@hik/core";
 
 /** Sets up the environment, logging and HTTP, then runs the pipeline once or on the schedule. Exits the process when done. */
 async function main(): Promise<void> {
@@ -24,7 +24,7 @@ async function main(): Promise<void> {
 
   // Every request gets a User-Agent and is retried with back-off on 429/502/503/504 (#93).
   // Set USER_AGENT in .env to add contact details (Wikimedia asks for them),
-  // e.g. "enKORE/1.0 (you@example.org)".
+  // e.g. "HiKProcessor/1.0 (you@example.org)".
   const userAgent = installPoliteFetch({
     userAgent: Deno.env.get("USER_AGENT") || DEFAULT_USER_AGENT,
     onRetry: ({ url, status, attempt, waitMs }) =>

@@ -1,6 +1,6 @@
 import { assert, assertEquals, assertStringIncludes } from "@std/assert";
-import { handleOai, type RepositoryInfo } from "@enkore/oai";
-import { Snapshot } from "@enkore/store";
+import { handleOai, type RepositoryInfo } from "@hik/oai";
+import { Snapshot } from "@hik/store";
 import { oaiHandler, SnapshotRepository } from "../packages/server/mod.ts";
 
 const info: RepositoryInfo = { repositoryName: "Test", baseURL: "http://x/oai", adminEmail: "a@b.c", pageSize: 2 };
