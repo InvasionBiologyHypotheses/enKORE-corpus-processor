@@ -21,6 +21,11 @@ import { FileRecordStore, Snapshot, SnapshotRecordStore } from "@enkore/store";
 import { fetchSources, fetchWikidataItems } from "@enkore/core";
 import type { SourceBundle, SparqlEntries, WikidataItem } from "@enkore/core";
 import { writeJSON } from "@enkore/core";
+import {
+  processorVersion,
+  publishCorpus,
+  type PublishResult,
+} from "./publish.ts";
 
 const log = getLogger("controller");
 
@@ -32,6 +37,8 @@ export interface Modules {
   store: RecordStore;
   runLog: RunLog;
   sleep: (ms: number) => Promise<void>;
+  /** Hands the corpus changes on after a run (`corpus.publish`). Tests leave it out. */
+  publish?: (items: number) => Promise<PublishResult>;
 }
 
 /** Files only, or files plus the SQLite snapshot when `outputs.snapshot` is set. */
@@ -43,7 +50,8 @@ export function defaultStore(): RecordStore {
 
 /** The real modules, each wired to its default settings. */
 export const defaultModules = (): Modules => ({
-  fetchEntries: (o) => fetchEntries({
+  fetchEntries: (o) =>
+    fetchEntries({
       pull: o.pull,
       url: o.url,
       file: o.file,
@@ -55,6 +63,13 @@ export const defaultModules = (): Modules => ({
   store: defaultStore(),
   runLog: new RunLog(),
   sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+  publish: async (items) =>
+    publishCorpus({
+      dir: settings.corpus.dir,
+      config: settings.corpus.publish ?? { mode: "none" },
+      items,
+      processorVersion: await processorVersion(),
+    }),
 });
 
 /** What {@linkcode runPipeline} returns. */
@@ -68,7 +83,10 @@ export interface RunResult {
 }
 
 /** The item URLs of this run: from -i, or from the entries. */
-async function selectItems(options: RunOptions, modules: Modules): Promise<string[]> {
+async function selectItems(
+  options: RunOptions,
+  modules: Modules,
+): Promise<string[]> {
   if (options.items) return options.items.split("|").filter(Boolean);
 
   const entries = await modules.fetchEntries(options);
@@ -96,9 +114,13 @@ async function fetchBatch(
       metrics.increment("items not fetched");
       return [];
     }
-    log.warn(`Batch of ${urls.length} failed (${error}); retrying the items one by one`);
+    log.warn(
+      `Batch of ${urls.length} failed (${error}); retrying the items one by one`,
+    );
     metrics.increment("batches retried singly");
-    const single = await Promise.all(urls.map((url) => fetchBatch([url], { modules, metrics })));
+    const single = await Promise.all(
+      urls.map((url) => fetchBatch([url], { modules, metrics })),
+    );
     return single.flat();
   }
 }
@@ -106,7 +128,11 @@ async function fetchBatch(
 /** Processes the items of one batch together. A failing item does not stop the others. */
 async function processBatch(
   urls: string[],
-  { modules, flags, metrics }: { modules: Modules; flags: FlagCollector; metrics: Metrics },
+  { modules, flags, metrics }: {
+    modules: Modules;
+    flags: FlagCollector;
+    metrics: Metrics;
+  },
 ): Promise<void> {
   const items = await fetchBatch(urls, { modules, metrics });
 
@@ -118,7 +144,9 @@ async function processBatch(
   results.forEach((result, i) => {
     metrics.increment("items processed");
     if (result.status === "fulfilled") {
-      metrics.increment(result.value === "written" ? "records written" : "records rejected");
+      metrics.increment(
+        result.value === "written" ? "records written" : "records rejected",
+      );
     } else {
       log.error(`${items[i]?.id}: ${result.reason}`);
       metrics.increment("items failed");
@@ -158,19 +186,30 @@ export async function runPipeline(
   if ((options.pull && !options.items) || options.prune) {
     const result = await store.prune(new Set(urls.map(qidOf)));
     emptied = result.emptied.length;
-    for (const file of result.emptied) runLog.append("Log_emptied_files.txt", `Emptying file: ${file}`);
-    runLog.append("Log_emptied_files.txt", `# Total XML-emptied: #v1[${emptied}]#v1`);
+    for (const file of result.emptied) {
+      runLog.append("Log_emptied_files.txt", `Emptying file: ${file}`);
+    }
+    runLog.append(
+      "Log_emptied_files.txt",
+      `# Total XML-emptied: #v1[${emptied}]#v1`,
+    );
     log.info(
       `Records: ${result.total} found, ${emptied} emptied, ${result.alreadyEmpty} already empty, ${result.kept} kept`,
     );
   } else {
-    log.info("Not a full run: leaving the other files in corpus/processed/ alone (use --prune to override)");
+    log.info(
+      "Not a full run: leaving the other files in corpus/processed/ alone (use --prune to override)",
+    );
   }
 
   // Batches
   for (let at = options.offset; at < urls.length; at += options.size) {
     const batch = urls.slice(at, at + options.size);
-    log.info(`Items ${at + 1}-${at + batch.length} of ${urls.length} (${Math.round((100 * at) / urls.length)}%)`);
+    log.info(
+      `Items ${at + 1}-${at + batch.length} of ${urls.length} (${
+        Math.round((100 * at) / urls.length)
+      }%)`,
+    );
     await processBatch(batch, { modules, flags, metrics });
     if (at + options.size < urls.length) await modules.sleep(options.delay);
   }
@@ -184,11 +223,17 @@ export async function runPipeline(
   );
   await writeFlagsReport(flags, {
     path: `${settings.paths.logs}flags.json`,
-    validation: { valid: corpus.valid, invalid: corpus.invalid, deleted: corpus.deleted },
+    validation: {
+      valid: corpus.valid,
+      invalid: corpus.invalid,
+      deleted: corpus.deleted,
+    },
   });
 
   const files = await store.count();
-  for (const file of files.emptyFiles) runLog.append("Log_empty_files.txt", `Empty file: ${file}`);
+  for (const file of files.emptyFiles) {
+    runLog.append("Log_empty_files.txt", `Empty file: ${file}`);
+  }
   runLog.append(
     "Log_total_files.txt",
     `# Total XML-files: #v1[${files.total}]#v1; Total XML-content: #v2[${files.content}]#v2; Total XML-empty: #v3[${files.empty}]#v3`,
@@ -197,27 +242,68 @@ export async function runPipeline(
   const seconds = (Date.now() - started) / 1000;
   runLog.append(
     "Log_process_time.txt",
-    `# Total time; in hours: #v1[${Math.round((1000 * seconds) / 3600) / 1000}]#v1; in minutes: #v2[${Math.round((100 * seconds) / 60) / 100}]#v2; in seconds: #v3[${Math.round(10 * seconds) / 10}]#v3`,
+    `# Total time; in hours: #v1[${
+      Math.round((1000 * seconds) / 3600) / 1000
+    }]#v1; in minutes: #v2[${
+      Math.round((100 * seconds) / 60) / 100
+    }]#v2; in seconds: #v3[${Math.round(10 * seconds) / 10}]#v3`,
   );
   runLog.finish();
-  log.info(`Run finished: ${urls.length} items in ${Math.round(seconds)} s ${JSON.stringify(metrics.snapshot())}`);
+  log.info(
+    `Run finished: ${urls.length} items in ${Math.round(seconds)} s ${
+      JSON.stringify(metrics.snapshot())
+    }`,
+  );
 
   await writeReport({
     seconds,
     files,
     emptied,
     metrics: metrics.snapshot(),
-    validation: { valid: corpus.valid, invalid: corpus.invalid, deleted: corpus.deleted },
+    validation: {
+      valid: corpus.valid,
+      invalid: corpus.invalid,
+      deleted: corpus.deleted,
+    },
   });
 
-  return { items: urls.length, metrics: metrics.snapshot(), flags: flags.flags.length };
+  // The run is complete; a failed publish does not undo it, but it must not pass silently.
+  if (modules.publish) {
+    try {
+      const published = await modules.publish(urls.length);
+      if (published.pullRequest) {
+        log.info(`Pull request: ${published.pullRequest}`);
+      }
+    } catch (error) {
+      log.error(
+        `Publishing the corpus failed: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+      throw error;
+    }
+  }
+
+  return {
+    items: urls.length,
+    metrics: metrics.snapshot(),
+    flags: flags.flags.length,
+  };
 }
 
 /** Adds what whole-corpus validation found to the flags. */
-function recordCorpusFlags(corpus: CorpusValidation, flags: FlagCollector): void {
+function recordCorpusFlags(
+  corpus: CorpusValidation,
+  flags: FlagCollector,
+): void {
   for (const { file, errors } of corpus.results) {
     for (const e of errors) {
-      flags.add({ qid: qidFromFilename(file), field: e.field ?? "", rule: e.rule, snippet: e.snippet ?? "" });
+      flags.add({
+        qid: qidFromFilename(file),
+        field: e.field ?? "",
+        rule: e.rule,
+        snippet: e.snippet ?? "",
+      });
     }
   }
 }

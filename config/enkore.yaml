@@ -24,6 +24,24 @@ projects:
         kind: rest
         url: https://api.crossref.org/works/{id:encoded}
 
+    # The corpus is a separate git repository (the data), checked out at `dir`. Paths below use
+    # `{corpus}` for it. ENKORE_CORPUS_DIR overrides `dir` (containers, CI).
+    corpus:
+      dir: ./corpus
+      # What happens to the corpus repository after a run:
+      #   none    leave the files as they are (default)
+      #   commit  git commit the changes in `dir`
+      #   push    commit, rebase on the remote and push to `branch`
+      #   pr      commit on `branch`, push it and open a pull request into `base`
+      # The access token comes from the environment variable named in `tokenEnv`, never from here.
+      publish:
+        mode: none
+        # remote: origin
+        # branch: corpus-update
+        # base: main
+        # repository: InvasionBiologyHypotheses/enKORE-corpus
+        # tokenEnv: ENKORE_CORPUS_TOKEN
+
     sources:
       entries:
         endpoint: qlever
@@ -46,7 +64,7 @@ projects:
           }
         # A pull with fewer unique items than this share of the previous list stops the run.
         minShare: 0.8
-        file: ./corpus/entries_log2.json
+        file: "{corpus}/entries_log2.json"
       # Abstract services, tried in order.
       abstracts:
         - {
@@ -71,14 +89,14 @@ projects:
       licence: crossref-work
 
     outputs:
-      processed: ./corpus/processed/
+      processed: "{corpus}/processed/"
       # A file with this content marks a deleted record; zero bytes when the file is missing.
-      deletedTemplate: ./corpus/Template_emptied_XML.txt
-      reducedEntries: ./corpus/reduced_entries.json
+      deletedTemplate: "{corpus}/Template_emptied_XML.txt"
+      reducedEntries: "{corpus}/reduced_entries.json"
       logs: ./logs/
       # Optional. SQLite snapshot of the records: only items that left the entries become
       # tombstones, once, and the snapshot knows each record's datestamp. Off when absent.
-      # snapshot: ./corpus/snapshot.sqlite
+      # snapshot: "{corpus}/snapshot.sqlite"
       # Copied here after a run when the folder exists (Toolforge).
       publicReport: /data/project/enkore/public_html/report.html
 
