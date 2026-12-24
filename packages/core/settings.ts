@@ -11,6 +11,7 @@
 import { parseArgs } from "@std/cli/parse-args";
 import {
   type Config,
+  type CorpusConfig,
   fillUrl,
   loadConfig,
   type ProjectConfig,
@@ -43,6 +44,8 @@ export interface Settings {
   project: string;
   entries: { endpoint: string; query: string; minShare: number; file: string };
   paths: ProjectConfig["outputs"];
+  /** Where the corpus repository is checked out, and what to do with it after a run. */
+  corpus: CorpusConfig;
   processing: {
     initialOffset: number;
     processingDelay: number;
@@ -56,25 +59,61 @@ export interface Settings {
   crossrefWorkUrl: (doi: string) => string;
 }
 
+/** Environment variable that overrides `corpus.dir` (containers, CI). */
+export const CORPUS_DIR_ENV = "HIK_CORPUS_DIR";
+/** The name used before the project became the HiK Processor; still honoured. */
+const LEGACY_CORPUS_DIR_ENV = "ENKORE_CORPUS_DIR";
+
+type Env = (name: string) => string | undefined;
+
+/** Reads a variable; a missing `--allow-env` permission counts as not set. */
+const processEnv: Env = (name) => {
+  try {
+    return Deno.env.get(name);
+  } catch {
+    return undefined;
+  }
+};
+
+/** Replaces `{corpus}` in a path by the corpus directory (no trailing slash). */
+export function withCorpus(path: string, dir: string): string {
+  return path.replaceAll("{corpus}", dir.replace(/\/+$/, ""));
+}
+
 /**
  * Derives the settings of a project of a config.
  *
  * @param config a validated config
  * @param project the project name; the config's default when omitted
+ * @param env looks up an environment variable (`HIK_CORPUS_DIR`)
  */
-export function buildSettings(config: Config, project?: string): Settings {
+export function buildSettings(
+  config: Config,
+  project?: string,
+  env: Env = processEnv,
+): Settings {
   const { name, project: p } = selectProject(config, project);
   const url = (endpoint: string) => p.endpoints[endpoint].url;
   const entries = p.sources.entries;
+  const corpus: CorpusConfig = {
+    ...p.corpus,
+    dir: env(CORPUS_DIR_ENV) || env(LEGACY_CORPUS_DIR_ENV) || p.corpus?.dir || "./corpus",
+  };
+  const inCorpus = (path: string) => withCorpus(path, corpus.dir);
+  const paths = { ...p.outputs };
+  for (const k of ["processed", "deletedTemplate", "reducedEntries", "snapshot"] as const) {
+    if (paths[k] !== undefined) paths[k] = inCorpus(paths[k]!);
+  }
   return {
     project: name,
     entries: {
       endpoint: url(entries.endpoint),
       query: entries.query,
       minShare: entries.minShare,
-      file: entries.file,
+      file: inCorpus(entries.file),
     },
-    paths: { ...p.outputs },
+    paths,
+    corpus,
     processing: {
       initialOffset: p.processing.initialOffset,
       processingDelay: p.processing.delay,
@@ -118,7 +157,7 @@ export async function loadSettings(
   const file = flags.config ?? (env("HIK_CONFIG") || undefined) ??
     DEFAULT_CONFIG_PATH.pathname;
   const project = flags.project ?? (env("HIK_PROJECT") || undefined);
-  return buildSettings(await loadConfig(file, env), project);
+  return buildSettings(await loadConfig(file, env), project, env);
 }
 
 /**

@@ -66,8 +66,35 @@ export interface ScheduleConfig {
   enabled: boolean;
 }
 
+/**
+ * What happens to the corpus repository after a run. `mode` names a publisher
+ * (built in: `none`, `commit`, `push`, `pr`); others can be registered in code.
+ */
+export interface PublishConfig {
+  mode: string;
+  /** Git remote, default `origin`. */
+  remote?: string;
+  /** Branch the corpus repository is published to; for `pr` the branch the PR is opened from. */
+  branch?: string;
+  /** Branch a PR targets, default `main`. */
+  base?: string;
+  /** `owner/name` on GitHub, needed for `pr`. */
+  repository?: string;
+  /** Name of the environment variable that holds the access token. The token is never in the config. */
+  tokenEnv?: string;
+}
+
+/** Where the corpus repository (the data, separate from the processor) is checked out. */
+export interface CorpusConfig {
+  /** Directory of the corpus checkout. `{corpus}` in outputs and entries paths stands for it. */
+  dir: string;
+  publish?: PublishConfig;
+}
+
 /** One project setup. */
 export interface ProjectConfig {
+  /** Optional: without it `{corpus}` is `./corpus` and nothing is published. */
+  corpus?: CorpusConfig;
   sources: SourcesConfig;
   outputs: OutputsConfig;
   endpoints: Record<string, EndpointConfig>;
@@ -151,6 +178,7 @@ export function looksLikeCron(expr: string): boolean {
 
 function checkProject(c: Checker, raw: unknown, path: string): void {
   const p = c.obj(raw, path, [
+    "corpus",
     "sources",
     "outputs",
     "endpoints",
@@ -255,6 +283,40 @@ function checkProject(c: Checker, raw: unknown, path: string): void {
       "rest",
       `${path}.sources.licence`,
     );
+  }
+
+  // corpus
+  if (p.corpus !== undefined) {
+    const cp = c.obj(p.corpus, `${path}.corpus`, ["dir", "publish"]);
+    if (cp) {
+      c.str(cp, "dir", `${path}.corpus`);
+      if (cp.publish !== undefined) {
+        const pp = `${path}.corpus.publish`;
+        const pub = c.obj(cp.publish, pp, [
+          "mode",
+          "remote",
+          "branch",
+          "base",
+          "repository",
+          "tokenEnv",
+        ]);
+        if (pub) {
+          const mode = c.str(pub, "mode", pp);
+          for (const k of ["remote", "branch", "base", "tokenEnv"]) {
+            if (pub[k] !== undefined) c.str(pub, k, pp);
+          }
+          if (pub.repository !== undefined) {
+            const r = c.str(pub, "repository", pp);
+            if (r && !/^[\w.-]+\/[\w.-]+$/.test(r)) {
+              c.add(`${pp}.repository`, `expected owner/name, got ${show(r)}`);
+            }
+          }
+          if (mode === "pr" && pub.repository === undefined) {
+            c.add(`${pp}.repository`, "required when mode is pr");
+          }
+        }
+      }
+    }
   }
 
   // outputs
