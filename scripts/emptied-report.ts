@@ -2,7 +2,7 @@
  * Explains the records that had content in the 2023 baseline and are blank now (#103).
  *
  *   deno run --allow-read --allow-write --allow-env --allow-net --allow-run=git,tar scripts/emptied-report.ts \
- *     [--old-ref 913fbdc5^] [--new-dir corpus/processed] [--out <facts.json>]
+ *     [--old-ref 913fbdc5^] [--new-dir corpus/oai_pmh/oai_dc] [--out <facts.json>]
  *
  * Asks QLever (not the Wikidata endpoint, which is slow and blocked in some places) what each record's item
  * looks like now and classifies it with src/quality/emptied.ts. QLever shares a query budget between
@@ -17,7 +17,7 @@ import { classifyEmptied, type ItemFacts } from "../src/quality/emptied.ts";
 const { values: o } = parseArgs({
   options: {
     "old-ref": { type: "string", default: "913fbdc5^" },
-    "new-dir": { type: "string", default: "corpus/processed" },
+    "new-dir": { type: "string", default: "corpus/oai_pmh/oai_dc" },
     out: { type: "string" },
     endpoint: { type: "string", default: "https://qlever.dev/api/wikidata" },
   },

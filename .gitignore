@@ -3,7 +3,8 @@ logs/*
 !logs/.gitkeep
 !logs/flags.json
 node_modules
-corpus/snapshot.sqlite*
+# a checkout of the enKORE-corpus repository (see docs/corpus-repo.md)
+/corpus/
 packages/ui/app/node_modules/
 packages/ui/app/build/
 packages/ui/app/.svelte-kit/

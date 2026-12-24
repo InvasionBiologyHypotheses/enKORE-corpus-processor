@@ -184,7 +184,7 @@ export async function runPipeline(
 
   // Records that are not in the entries are blanked (deleted-record markers). That is only
   // right when the entries are the complete list: a full pull, or --prune. A run over a test
-  // list or over -i items would otherwise blank every other file in corpus/processed/.
+  // list or over -i items would otherwise blank every other file in the corpus checkout.
   let emptied = 0;
   if ((options.pull && !options.items) || options.prune) {
     const result = await store.prune(new Set(urls.map(qidOf)));
@@ -201,7 +201,7 @@ export async function runPipeline(
     );
   } else {
     log.info(
-      "Not a full run: leaving the other files in corpus/processed/ alone (use --prune to override)",
+      "Not a full run: leaving the other files in the corpus checkout alone (use --prune to override)",
     );
   }
 

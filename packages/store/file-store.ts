@@ -1,7 +1,7 @@
 /**
  * File record store (issue #27): records on the file system.
  *
- * One XML file per Wikidata item in corpus/processed/, named wikidata-<Q-id>.xml.
+ * One XML file per Wikidata item in the corpus checkout (oai_pmh/oai_dc/), named wikidata-<Q-id>.xml.
  * A zero-byte file (the content of the deleted-record template) marks a deleted
  * record for the OAI-PMH server. A database store implements the same
  * RecordStore interface (see @hik/core).

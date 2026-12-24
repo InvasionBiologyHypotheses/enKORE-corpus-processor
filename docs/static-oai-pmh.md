@@ -6,7 +6,7 @@ serves records from a directory):
 
 | simple-oai-pmh | HiK Processor |
 | --- | --- |
-| directory name = `metadataPrefix` | the directory in `outputs.processed` (e.g. `./corpus/oai/oai_dc/`) |
+| directory name = `metadataPrefix` | the directory in `outputs.processed` (e.g. `./corpus/oai_pmh/oai_dc/`) |
 | file name = `identifier` | `wikidata-<Q-id>.xml`, so the identifier is `wikidata-<Q-id>` |
 | file modification time = datestamp | the time the content last changed |
 | 0-byte file = deleted record | records that left the entries, see `outputs.deletedTemplate` |

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Validate oai_dc records against schemas/oai_dc.xsd with xmllint (issue #88).
 # Zero-byte files are deletion markers for the OAI-PMH server and are skipped.
-# Usage: scripts/xsd-validate.sh [file-or-directory ...]   (default: corpus/processed)
+# Usage: scripts/xsd-validate.sh [file-or-directory ...]   (default: corpus/oai_pmh/oai_dc)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 targets=("$@")
-[ ${#targets[@]} -eq 0 ] && targets=(corpus/processed)
+[ ${#targets[@]} -eq 0 ] && targets=(corpus/oai_pmh/oai_dc)
 
 list=$(mktemp)
 trap 'rm -f "$list"' EXIT

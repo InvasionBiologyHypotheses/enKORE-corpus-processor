@@ -27,7 +27,7 @@ projects:
     # The corpus is a separate git repository (the data), checked out at `dir`. Paths below use
     # `{corpus}` for it. HIK_CORPUS_DIR (formerly ENKORE_CORPUS_DIR) overrides `dir` (containers, CI).
     corpus:
-      dir: ./corpus
+      dir: ./corpus   # checkout of https://github.com/InvasionBiologyHypotheses/enKORE-corpus
       # What happens to the corpus repository after a run:
       #   none    leave the files as they are (default)
       #   commit  git commit the changes in `dir`
@@ -89,7 +89,7 @@ projects:
       licence: crossref-work
 
     outputs:
-      processed: "{corpus}/processed/"
+      processed: "{corpus}/oai_pmh/oai_dc/"
       # A file with this content marks a deleted record; zero bytes when the file is missing.
       deletedTemplate: "{corpus}/Template_emptied_XML.txt"
       reducedEntries: "{corpus}/reduced_entries.json"

@@ -44,8 +44,10 @@ test("the 503 emptied records, by what Wikidata says about them now", () => {
   assert.deepEqual(counts, expected);
 });
 
-test("every emptied record has a baseline export (blank unless it matches again), and 333 were in the Sep 2023 entry list", () => {
-  const dir = new URL("../corpus/processed/", import.meta.url);
+// Needs a checkout of the corpus repository at ./corpus (CI checks it out; see docs/corpus-repo.md).
+const corpusDir = new URL("../corpus/oai_pmh/oai_dc/", import.meta.url);
+test("every emptied record has a baseline export (blank unless it matches again), and 333 were in the Sep 2023 entry list", { skip: !existsSync(corpusDir) && "no corpus checkout at ./corpus" }, () => {
+  const dir = corpusDir;
   for (const r of fixture.records) {
     const f = new URL(`wikidata-${r.qid}.xml`, dir);
     assert.ok(existsSync(f), `${r.qid} has no file`);
