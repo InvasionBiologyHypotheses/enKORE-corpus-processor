@@ -85,6 +85,30 @@ async function changes(
   return { added, modified, tombstoned };
 }
 
+/**
+ * The author for commits when the checkout has no git identity of its own (a container or CI
+ * runner). A configured `user.name` / `user.email` always wins.
+ */
+async function identity(dir: string): Promise<Record<string, string>> {
+  const has = async (key: string) => {
+    try {
+      return (await git(dir, ["config", "--get", key])).trim() !== "";
+    } catch {
+      return false;
+    }
+  };
+  const env: Record<string, string> = {};
+  if (!(await has("user.name"))) {
+    env.GIT_AUTHOR_NAME = env.GIT_COMMITTER_NAME = "HiK Processor";
+  }
+  if (!(await has("user.email"))) {
+    env.GIT_AUTHOR_EMAIL =
+      env.GIT_COMMITTER_EMAIL =
+        "hik-processor@users.noreply.github.com";
+  }
+  return env;
+}
+
 /** Commits everything changed in the corpus. Returns null when nothing changed. */
 export async function commitCorpus(
   ctx: PublishContext,
@@ -105,7 +129,7 @@ export async function commitCorpus(
   ].filter((l, i, a) => l !== "" || i === 1 || a[i - 1] !== "").join("\n") +
     "\n";
   await git(ctx.dir, ["add", "-A"]);
-  await git(ctx.dir, ["commit", "-q", "-m", message]);
+  await git(ctx.dir, ["commit", "-q", "-m", message], await identity(ctx.dir));
   const commit = (await git(ctx.dir, ["rev-parse", "--short", "HEAD"])).trim();
   log.info(`Corpus: committed ${commit} (${summary})`);
   return { changed: true, commit, summary };
