@@ -11,6 +11,7 @@
 import { parseArgs } from "@std/cli/parse-args";
 import {
   type Config,
+  type CorpusConfig,
   fillUrl,
   loadConfig,
   type ProjectConfig,
@@ -24,7 +25,10 @@ import {
 // their shape, so the pipeline modules did not change.
 
 /** The config shipped with the repository. */
-export const DEFAULT_CONFIG_PATH: URL = new URL("../../config/enkore.yaml", import.meta.url);
+export const DEFAULT_CONFIG_PATH: URL = new URL(
+  "../../config/enkore.yaml",
+  import.meta.url,
+);
 
 /** The abstract services' settings plus a function that builds the request URL. */
 export interface AbstractSource {
@@ -40,7 +44,13 @@ export interface AbstractSource {
 export interface Settings {
   entries: { endpoint: string; query: string; minShare: number; file: string };
   paths: ProjectConfig["outputs"];
-  processing: { initialOffset: number; processingDelay: number; batchSize: number };
+  /** Where the corpus repository is checked out, and what to do with it after a run. */
+  corpus: CorpusConfig;
+  processing: {
+    initialOffset: number;
+    processingDelay: number;
+    batchSize: number;
+  };
   /** Seconds-resolution cron expression. Off when empty. */
   schedule: string;
 }
@@ -52,18 +62,54 @@ interface Derived {
   crossrefWork: (doi: string) => string;
 }
 
+/** Environment variable that overrides `corpus.dir` (containers, CI). */
+export const CORPUS_DIR_ENV = "HIK_CORPUS_DIR";
+/** The name used before the project became the HiK Processor; still honoured. */
+const LEGACY_CORPUS_DIR_ENV = "ENKORE_CORPUS_DIR";
+
+function envCorpusDir(): string | undefined {
+  try {
+    return Deno.env.get(CORPUS_DIR_ENV) ||
+      Deno.env.get(LEGACY_CORPUS_DIR_ENV) || undefined;
+  } catch {
+    return undefined; // no --allow-env
+  }
+}
+
+/** Replaces `{corpus}` in a path by the corpus directory (no trailing slash). */
+export function withCorpus(path: string, dir: string): string {
+  return path.replaceAll("{corpus}", dir.replace(/\/+$/, ""));
+}
+
 function fromProject(project: ProjectConfig): Derived {
   const url = (name: string) => project.endpoints[name].url;
   const entries = project.sources.entries;
+  const corpus: CorpusConfig = {
+    ...project.corpus,
+    dir: envCorpusDir() ?? project.corpus?.dir ?? "./corpus",
+  };
+  const inCorpus = (p: string) => withCorpus(p, corpus.dir);
+  const paths = { ...project.outputs };
+  for (
+    const k of [
+      "processed",
+      "deletedTemplate",
+      "reducedEntries",
+      "snapshot",
+    ] as const
+  ) {
+    if (paths[k] !== undefined) paths[k] = inCorpus(paths[k]!);
+  }
   return {
     settings: {
       entries: {
         endpoint: url(entries.endpoint),
         query: entries.query,
         minShare: entries.minShare,
-        file: entries.file,
+        file: inCorpus(entries.file),
       },
-      paths: { ...project.outputs },
+      paths,
+      corpus,
       processing: {
         initialOffset: project.processing.initialOffset,
         processingDelay: project.processing.delay,
@@ -115,6 +161,7 @@ export function applyConfig(config: Config, project?: string): string {
   const next = fromProject(p);
   Object.assign(settings.entries, next.settings.entries);
   Object.assign(settings.paths, next.settings.paths);
+  settings.corpus = next.settings.corpus;
   Object.assign(settings.processing, next.settings.processing);
   settings.schedule = next.settings.schedule;
   abstractSources.splice(0, abstractSources.length, ...next.abstractSources);
