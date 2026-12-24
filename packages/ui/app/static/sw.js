@@ -1,5 +1,5 @@
 // Service worker: the app shell opens offline; API answers are fetched fresh, with the last answer as the fallback.
-const CACHE = "enkore-v1";
+const CACHE = "hik-v1";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(["/", "/manifest.webmanifest", "/icon.svg"])).then(() => self.skipWaiting()));

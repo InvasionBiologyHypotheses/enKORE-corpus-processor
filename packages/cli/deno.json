@@ -1,5 +1,5 @@
 {
-  "name": "@enkore/cli",
+  "name": "@hik/cli",
   "version": "0.0.0",
   "exports": "./mod.ts"
 }

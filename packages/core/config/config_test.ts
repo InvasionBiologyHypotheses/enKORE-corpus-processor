@@ -167,3 +167,47 @@ Deno.test("fillUrl", () => {
     "https://x/10.1%2Fa%20b",
   );
 });
+
+Deno.test("${VAR} and ${VAR:-default} are filled from the environment", () => {
+  const env = (n: string) => ({ HIK_X: "https://example.org/sparql" })[n];
+  const doc = raw();
+  doc.projects.enkore.endpoints.qlever.url = "${HIK_X}";
+  doc.projects.enkore.outputs.logs = "${HIK_LOGS:-./logs/}";
+  doc.projects.enkore.outputs.processed = "$${literal}/";
+  const config = parseConfig(JSON.stringify(doc), "json", undefined, env);
+  const p = selectProject(config).project;
+  assertEquals(p.endpoints.qlever.url, "https://example.org/sparql");
+  assertEquals(p.outputs.logs, "./logs/");
+  assertEquals(p.outputs.processed, "${literal}/");
+});
+
+Deno.test("unset variables without a default are all reported with their path", () => {
+  const doc = raw();
+  doc.projects.enkore.endpoints.qlever.url = "${HIK_A}";
+  doc.projects.enkore.outputs.logs = "${HIK_B}";
+  try {
+    parseConfig(JSON.stringify(doc), "json", "x.json", () => undefined);
+    throw new Error("expected a ConfigError");
+  } catch (e) {
+    assert(e instanceof ConfigError);
+    assertEquals(e.issues.length, 2);
+    assert(e.issues[0].includes("projects.enkore.endpoints.qlever.url"));
+    assert(e.issues[1].includes("HIK_B"));
+  }
+});
+
+Deno.test("HIK_CONFIG and HIK_PROJECT choose the config and project", async () => {
+  const { applyConfigFromArgs, settings } = await import("../mod.ts");
+  const file = await Deno.makeTempFile({ suffix: ".json" });
+  const doc = raw();
+  doc.projects.other = structuredClone(doc.projects.enkore);
+  doc.projects.other.outputs.logs = "./other-logs/";
+  await Deno.writeTextFile(file, JSON.stringify(doc));
+  const before = settings.paths.logs;
+  const env = (n: string) => ({ HIK_CONFIG: file, HIK_PROJECT: "other" })[n];
+  await applyConfigFromArgs([], env);
+  assertEquals(settings.paths.logs, "./other-logs/");
+  // a flag beats the variable
+  await applyConfigFromArgs(["--project", "enkore"], env);
+  assertEquals(settings.paths.logs, before);
+});

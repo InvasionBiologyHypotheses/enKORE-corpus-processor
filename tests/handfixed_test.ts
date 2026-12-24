@@ -11,8 +11,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { renderRecord } from "@enkore/core";
-import { validateRecord } from "@enkore/core";
+import { renderRecord } from "@hik/core";
+import { validateRecord } from "@hik/core";
 
 const dir = new URL("./fixtures/handfixed/", import.meta.url);
 const read = (name: string) => readFileSync(new URL(name, dir), "utf8");

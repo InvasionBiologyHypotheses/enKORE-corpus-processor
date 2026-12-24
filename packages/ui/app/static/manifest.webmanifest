@@ -1,6 +1,6 @@
 {
-  "name": "enKORE corpus",
-  "short_name": "enKORE",
+  "name": "HiK Processor",
+  "short_name": "HiK",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#ffffff",

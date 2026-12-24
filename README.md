@@ -1,10 +1,13 @@
-# enKORE-corpus-processor
+# HiK Processor (Hi Knowledge Data Processor)
+
+A containerisable pipeline that turns Wikibase records into OAI-PMH records and other formats. The `enKORE` project (config/enkore.yaml, corpus/) is its first use. The repository is hik-processor (formerly enKORE-corpus-processor).
+
 
 ## Dependencies
 
 git clone this repo:
 
-`git clone https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor.git`
+`git clone https://github.com/InvasionBiologyHypotheses/hik-processor.git`
 
 install Deno 2 - see https://docs.deno.com/runtime/getting_started/installation/
 
@@ -19,6 +22,11 @@ There are various flags that can be used to control the processor.
 `deno run --allow-read --allow-write --allow-net --allow-env ./packages/cli/main.ts -f ./corpus/entries.json`
 
 Flags (see `packages/core/settings.ts`): `-p false` reads the entries from `-f <file>` instead of pulling them, `-i "<url>|<url>"` processes just those items, `-s`/`-o`/`-d` set the batch size, first item and rest between batches (ms), `--prune` blanks the records that are not in the entries even when not pulling, and `--cron "<expr>"` repeats the run on a schedule (cron expression with seconds). Set `USER_AGENT` in `.env` to add contact details to every request.
+
+### Configuration from the environment
+
+- `HIK_CONFIG` and `HIK_PROJECT` choose the config file and project (the `--config` and `--project` flags win).
+- Any string in the config can use `${VAR}` or `${VAR:-default}`, and `$${` writes a literal `${`. A variable that is unset and has no default stops the run and lists every such value by its path. Keep secrets such as access tokens in the environment, not in the file.
 
 Run the tests with `deno task test` and type-check with `deno task check`.
 
@@ -43,7 +51,7 @@ The pipeline is TypeScript, run directly by Deno. Each step is a module that kno
 Types shared by the modules are in `packages/core/types.ts`.
 
 ## Wiki-manual
-https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki
+https://github.com/InvasionBiologyHypotheses/hik-processor/wiki
 
 ## Cleaning, validation and flags
 
@@ -59,7 +67,7 @@ Tests: `deno task test`. Schema check with xmllint: `scripts/xsd-validate.sh [fi
 
 ## Configuration
 
-Settings (sources, outputs, endpoints, schedules, processing) live in [`config/enkore.yaml`](config/enkore.yaml), validated by `@enkore/core` (`packages/core/config`). The file can hold several project setups under `projects:`. YAML is the documented format; `.json` and `.toml` files with the same structure work too.
+Settings (sources, outputs, endpoints, schedules, processing) live in [`config/enkore.yaml`](config/enkore.yaml), validated by `@hik/core` (`packages/core/config`). The file can hold several project setups under `projects:`. YAML is the documented format; `.json` and `.toml` files with the same structure work too.
 
 ```
 deno task process --config my-setup.yaml --project other

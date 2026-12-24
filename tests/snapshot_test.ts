@@ -1,5 +1,5 @@
 import { assert, assertEquals } from "@std/assert";
-import { diffSnapshot, FileRecordStore, Snapshot, SnapshotRecordStore } from "@enkore/store";
+import { diffSnapshot, FileRecordStore, Snapshot, SnapshotRecordStore } from "@hik/store";
 
 Deno.test("diffSnapshot sorts items into added, kept, deleted, revived and still deleted", () => {
   const previous = new Map<string, "live" | "deleted">([

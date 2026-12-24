@@ -1,5 +1,5 @@
 import { assert, assertEquals, assertRejects } from "@std/assert";
-import { ConfigError, parseConfig, withCorpus } from "@enkore/core";
+import { ConfigError, parseConfig, withCorpus } from "@hik/core";
 import { publishCorpus, registerPublisher } from "../packages/cli/publish.ts";
 
 async function git(cwd: string, ...args: string[]): Promise<string> {

@@ -1,4 +1,4 @@
-# Default config for the enKORE corpus processor (documented format: YAML; JSON and TOML also work).
+# Default config for the HiK Processor (this file sets up the enKORE project) (documented format: YAML; JSON and TOML also work).
 # One file can hold several project setups side by side under "projects"; pick one with --project.
 version: 1
 default: enkore

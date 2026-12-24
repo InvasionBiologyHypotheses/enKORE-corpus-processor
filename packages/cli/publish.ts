@@ -12,8 +12,8 @@
  * @module
  */
 
-import type { PublishConfig } from "@enkore/core";
-import { getLogger } from "@enkore/core";
+import type { PublishConfig } from "@hik/core";
+import { getLogger } from "@hik/core";
 
 const log = getLogger("publish");
 

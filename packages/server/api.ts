@@ -4,8 +4,8 @@
  * @module
  */
 
-import { recordFilename } from "@enkore/core";
-import type { RecordState, Snapshot, SnapshotRow } from "@enkore/store";
+import { recordFilename } from "@hik/core";
+import type { RecordState, Snapshot, SnapshotRow } from "@hik/store";
 
 import { identifierOf } from "./repository.ts";
 

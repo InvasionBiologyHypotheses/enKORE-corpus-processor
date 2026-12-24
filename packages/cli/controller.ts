@@ -10,17 +10,17 @@
  * @module
  */
 
-import { type RecordStore, type RunOptions, settings } from "@enkore/core";
-import { fetchEntries, itemUrls, qidOf } from "@enkore/core";
-import { getLogger, Metrics, RunLog } from "@enkore/core";
-import { processItem } from "@enkore/core";
-import { FlagCollector, qidFromFilename, writeFlagsReport } from "@enkore/core";
-import { type CorpusValidation, validateCorpus } from "@enkore/core";
-import { writeReport } from "@enkore/core";
-import { FileRecordStore, Snapshot, SnapshotRecordStore } from "@enkore/store";
-import { fetchSources, fetchWikidataItems } from "@enkore/core";
-import type { SourceBundle, SparqlEntries, WikidataItem } from "@enkore/core";
-import { writeJSON } from "@enkore/core";
+import { type RecordStore, type RunOptions, settings } from "@hik/core";
+import { fetchEntries, itemUrls, qidOf } from "@hik/core";
+import { getLogger, Metrics, RunLog } from "@hik/core";
+import { processItem } from "@hik/core";
+import { FlagCollector, qidFromFilename, writeFlagsReport } from "@hik/core";
+import { type CorpusValidation, validateCorpus } from "@hik/core";
+import { writeReport } from "@hik/core";
+import { FileRecordStore, Snapshot, SnapshotRecordStore } from "@hik/store";
+import { fetchSources, fetchWikidataItems } from "@hik/core";
+import type { SourceBundle, SparqlEntries, WikidataItem } from "@hik/core";
+import { writeJSON } from "@hik/core";
 import {
   processorVersion,
   publishCorpus,

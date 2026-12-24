@@ -3,11 +3,11 @@
 // touch are tested without Wikidata.
 import { assert, assertEquals } from "@std/assert";
 
-import { parseOptions, type RunOptions, settings } from "@enkore/core";
+import { parseOptions, type RunOptions, settings } from "@hik/core";
 import { type Modules, runPipeline } from "../packages/cli/controller.ts";
-import { RunLog } from "@enkore/core";
-import { FileRecordStore } from "@enkore/store";
-import type { SparqlEntries, WikidataItem } from "@enkore/core";
+import { RunLog } from "@hik/core";
+import { FileRecordStore } from "@hik/store";
+import type { SparqlEntries, WikidataItem } from "@hik/core";
 
 const entity = (q: string) => `http://www.wikidata.org/entity/${q}`;
 const entries = (...qids: string[]): SparqlEntries => ({
@@ -80,7 +80,7 @@ Deno.test("a full pull writes every record, blanks the ones not listed and write
     assertEquals(await sizeOf(dir, "wikidata-Q9.xml"), 0);
     assertEquals(JSON.parse(await Deno.readTextFile(`${dir}/reduced.json`)).results.bindings.length, 2);
     assertEquals(JSON.parse(await Deno.readTextFile(`${dir}/logs/flags.json`)).total, 0);
-    assert((await Deno.readTextFile(`${dir}/logs/report.html`)).includes("enKORE report"));
+    assert((await Deno.readTextFile(`${dir}/logs/report.html`)).includes("HiK Processor report"));
     assert((await Deno.readTextFile(`${dir}/logs/Log_emptied_files.txt`)).includes("#v1[1]#v1"));
   });
 });

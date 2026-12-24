@@ -9,7 +9,7 @@
  */
 
 import { Cron } from "croner";
-import { getLogger } from "@enkore/core";
+import { getLogger } from "@hik/core";
 
 const log = getLogger("scheduler");
 
@@ -20,7 +20,10 @@ const log = getLogger("scheduler");
  * @param job the work to run
  * @param schedule a cron expression with seconds; empty to run once
  */
-export async function runScheduled(job: () => Promise<void>, schedule: string): Promise<void> {
+export async function runScheduled(
+  job: () => Promise<void>,
+  schedule: string,
+): Promise<void> {
   if (!schedule) {
     await job();
     return;

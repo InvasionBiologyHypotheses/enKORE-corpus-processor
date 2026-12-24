@@ -4,7 +4,7 @@
  * One XML file per Wikidata item in corpus/processed/, named wikidata-<Q-id>.xml.
  * A zero-byte file (the content of the deleted-record template) marks a deleted
  * record for the OAI-PMH server. A database store implements the same
- * RecordStore interface (see @enkore/core).
+ * RecordStore interface (see @hik/core).
  *
  * @module
  */
@@ -17,7 +17,7 @@ import {
   recordFilename,
   settings,
   writeTXT,
-} from "@enkore/core";
+} from "@hik/core";
 
 /** A {@linkcode RecordStore} that keeps one XML file per record in a directory. */
 export class FileRecordStore implements RecordStore {

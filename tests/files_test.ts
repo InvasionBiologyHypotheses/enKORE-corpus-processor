@@ -6,9 +6,9 @@ import {
   readJSON,
   writeJSON,
   writeTXT,
-} from "@enkore/core";
-import { RunLog } from "@enkore/core";
-import { validateCorpus } from "@enkore/core";
+} from "@hik/core";
+import { RunLog } from "@hik/core";
+import { validateCorpus } from "@hik/core";
 
 async function tempDir() {
   return (await Deno.makeTempDir({ prefix: "files-test-" })) + "/";
