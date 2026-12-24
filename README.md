@@ -23,6 +23,11 @@ There are various flags that can be used to control the processor.
 
 Flags (see `packages/core/settings.ts`): `-p false` reads the entries from `-f <file>` instead of pulling them, `-i "<url>|<url>"` processes just those items, `-s`/`-o`/`-d` set the batch size, first item and rest between batches (ms), `--prune` blanks the records that are not in the entries even when not pulling, and `--cron "<expr>"` repeats the run on a schedule (cron expression with seconds). Set `USER_AGENT` in `.env` to add contact details to every request.
 
+### Configuration from the environment
+
+- `HIK_CONFIG` and `HIK_PROJECT` choose the config file and project (the `--config` and `--project` flags win).
+- Any string in the config can use `${VAR}` or `${VAR:-default}`, and `$${` writes a literal `${`. A variable that is unset and has no default stops the run and lists every such value by its path. Keep secrets such as access tokens in the environment, not in the file.
+
 Run the tests with `deno task test` and type-check with `deno task check`.
 
 ## How the code is organised
