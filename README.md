@@ -1,13 +1,13 @@
 # HiK Processor (Hi Knowledge Data Processor)
 
-A containerisable pipeline that turns Wikibase records into OAI-PMH records and other formats. The `enKORE` project (config/enkore.yaml, corpus/) is its first use. Repository folder and URLs still say enKORE-corpus-processor until the repo is renamed.
+A containerisable pipeline that turns Wikibase records into OAI-PMH records and other formats. The `enKORE` project (config/enkore.yaml, corpus/) is its first use. The repository is hik-processor (formerly enKORE-corpus-processor).
 
 
 ## Dependencies
 
 git clone this repo:
 
-`git clone https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor.git`
+`git clone https://github.com/InvasionBiologyHypotheses/hik-processor.git`
 
 install Deno 2 - see https://docs.deno.com/runtime/getting_started/installation/
 
@@ -51,7 +51,7 @@ The pipeline is TypeScript, run directly by Deno. Each step is a module that kno
 Types shared by the modules are in `packages/core/types.ts`.
 
 ## Wiki-manual
-https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor/wiki
+https://github.com/InvasionBiologyHypotheses/hik-processor/wiki
 
 ## Cleaning, validation and flags
 

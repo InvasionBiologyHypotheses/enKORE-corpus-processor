@@ -11,7 +11,7 @@
 
 /** The User-Agent sent when none is configured. */
 export const DEFAULT_USER_AGENT =
-  "HiKProcessor/1.0 (https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor)";
+  "HiKProcessor/1.0 (https://github.com/InvasionBiologyHypotheses/hik-processor)";
 
 /** Seconds from a Retry-After header (delay-seconds or HTTP-date), or null. */
 export function parseRetryAfter(
