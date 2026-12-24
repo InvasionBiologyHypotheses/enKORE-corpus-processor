@@ -39,7 +39,9 @@ export function interpolateEnv(
         return all;
       });
     }
-    if (Array.isArray(value)) return value.map((v, i) => walk(v, `${path}[${i}]`));
+    if (Array.isArray(value)) {
+      return value.map((v, i) => walk(v, `${path}[${i}]`));
+    }
     if (typeof value === "object" && value !== null) {
       return Object.fromEntries(
         Object.entries(value).map(([k, v]) => [k, walk(v, `${path}.${k}`)]),

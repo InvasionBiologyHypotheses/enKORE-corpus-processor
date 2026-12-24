@@ -18,13 +18,7 @@ import {
   selectProject,
 } from "@hik/core";
 
-// ##### Settings come from the config file (roadmap f2) ###############################
-//
-// The defaults live in config/enkore.yaml (schema and loader: packages/core/config).
-// `--config <file> [--project <name>]` swaps in another setup; the exports below keep
-// their shape, so the pipeline modules did not change.
-
-/** The config shipped with the repository. */
+/** The config shipped with the repository, used when no other file is named. */
 export const DEFAULT_CONFIG_PATH: URL = new URL(
   "../../config/enkore.yaml",
   import.meta.url,
@@ -40,8 +34,14 @@ export interface AbstractSource {
   format: "json";
 }
 
-/** The settings of the active project, as the pipeline modules read them. */
+/**
+ * The settings of one project, as the pipeline modules read them. Build it once at start-up
+ * with {@linkcode loadSettings} (or {@linkcode buildSettings}) and pass it on: nothing in
+ * the library reads settings from a global.
+ */
 export interface Settings {
+  /** Name of the project this was built for. */
+  project: string;
   entries: { endpoint: string; query: string; minShare: number; file: string };
   paths: ProjectConfig["outputs"];
   /** Where the corpus repository is checked out, and what to do with it after a run. */
@@ -53,13 +53,10 @@ export interface Settings {
   };
   /** Seconds-resolution cron expression. Off when empty. */
   schedule: string;
-}
-
-/** What {@linkcode fromProject} derives from a project of a config. */
-interface Derived {
-  settings: Settings;
+  /** The abstract services, tried in order (see `findAbstract`). */
   abstractSources: AbstractSource[];
-  crossrefWork: (doi: string) => string;
+  /** URL of the Crossref works API for a DOI, used for licence and publisher. */
+  crossrefWorkUrl: (doi: string) => string;
 }
 
 /** Environment variable that overrides `corpus.dir` (containers, CI). */
@@ -67,141 +64,115 @@ export const CORPUS_DIR_ENV = "HIK_CORPUS_DIR";
 /** The name used before the project became the HiK Processor; still honoured. */
 const LEGACY_CORPUS_DIR_ENV = "ENKORE_CORPUS_DIR";
 
-function envCorpusDir(): string | undefined {
+type Env = (name: string) => string | undefined;
+
+/** Reads a variable; a missing `--allow-env` permission counts as not set. */
+const processEnv: Env = (name) => {
   try {
-    return Deno.env.get(CORPUS_DIR_ENV) ||
-      Deno.env.get(LEGACY_CORPUS_DIR_ENV) || undefined;
+    return Deno.env.get(name);
   } catch {
-    return undefined; // no --allow-env
+    return undefined;
   }
-}
+};
 
 /** Replaces `{corpus}` in a path by the corpus directory (no trailing slash). */
 export function withCorpus(path: string, dir: string): string {
   return path.replaceAll("{corpus}", dir.replace(/\/+$/, ""));
 }
 
-function fromProject(project: ProjectConfig): Derived {
-  const url = (name: string) => project.endpoints[name].url;
-  const entries = project.sources.entries;
+/**
+ * Derives the settings of a project of a config.
+ *
+ * @param config a validated config
+ * @param project the project name; the config's default when omitted
+ * @param env looks up an environment variable (`HIK_CORPUS_DIR`)
+ */
+export function buildSettings(
+  config: Config,
+  project?: string,
+  env: Env = processEnv,
+): Settings {
+  const { name, project: p } = selectProject(config, project);
+  const url = (endpoint: string) => p.endpoints[endpoint].url;
+  const entries = p.sources.entries;
   const corpus: CorpusConfig = {
-    ...project.corpus,
-    dir: envCorpusDir() ?? project.corpus?.dir ?? "./corpus",
+    ...p.corpus,
+    dir: env(CORPUS_DIR_ENV) || env(LEGACY_CORPUS_DIR_ENV) || p.corpus?.dir || "./corpus",
   };
-  const inCorpus = (p: string) => withCorpus(p, corpus.dir);
-  const paths = { ...project.outputs };
-  for (
-    const k of [
-      "processed",
-      "deletedTemplate",
-      "reducedEntries",
-      "snapshot",
-    ] as const
-  ) {
+  const inCorpus = (path: string) => withCorpus(path, corpus.dir);
+  const paths = { ...p.outputs };
+  for (const k of ["processed", "deletedTemplate", "reducedEntries", "snapshot"] as const) {
     if (paths[k] !== undefined) paths[k] = inCorpus(paths[k]!);
   }
   return {
-    settings: {
-      entries: {
-        endpoint: url(entries.endpoint),
-        query: entries.query,
-        minShare: entries.minShare,
-        file: inCorpus(entries.file),
-      },
-      paths,
-      corpus,
-      processing: {
-        initialOffset: project.processing.initialOffset,
-        processingDelay: project.processing.delay,
-        batchSize: project.processing.batchSize,
-      },
-      /** Seconds-resolution cron expression. Off when empty. */
-      schedule: project.schedules.find((s) => s.enabled)?.cron ?? "",
+    project: name,
+    entries: {
+      endpoint: url(entries.endpoint),
+      query: entries.query,
+      minShare: entries.minShare,
+      file: inCorpus(entries.file),
     },
-    abstractSources: project.sources.abstracts.map((a): AbstractSource => ({
+    paths,
+    corpus,
+    processing: {
+      initialOffset: p.processing.initialOffset,
+      processingDelay: p.processing.delay,
+      batchSize: p.processing.batchSize,
+    },
+    schedule: p.schedules.find((s) => s.enabled)?.cron ?? "",
+    abstractSources: p.sources.abstracts.map((a): AbstractSource => ({
       name: a.name,
       wikidataProperty: { ...a.property },
       url: (id) => fillUrl(url(a.endpoint), id),
       path: a.path,
       format: "json",
     })),
-    crossrefWork: (doi: string) => fillUrl(url(project.sources.licence), doi),
+    crossrefWorkUrl: (doi: string) => fillUrl(url(p.sources.licence), doi),
   };
 }
 
-const initial: Derived = fromProject(
-  selectProject(await loadConfig(DEFAULT_CONFIG_PATH.pathname)).project,
-);
-
-/** The query that lists the works to process, as the default config has it. */
-export const SPARQL_QUERY = initial.settings.entries.query;
-
-/**
- * Settings of the active project. Command-line flags override some of them in
- * {@linkcode parseOptions}; {@linkcode applyConfig} replaces them from a config file.
- */
-export const settings = initial.settings;
-
-/** The abstract services, tried in order (see `findAbstract` in packages/core/sources/abstracts.ts). */
-export const abstractSources: AbstractSource[] = initial.abstractSources;
-
-let crossrefWork = initial.crossrefWork;
-
-/** Crossref works API, used for licence and publisher. */
-export const crossrefWorkUrl = (doi: string): string => crossrefWork(doi);
+/** `--config` / `--project` from the arguments. */
+function configFlags(args: string[]): { config?: string; project?: string } {
+  const { config, project } = parseArgs(args, {
+    string: ["config", "project"],
+    alias: { config: "c" },
+  });
+  return { config, project };
+}
 
 /**
- * Switches the running pipeline to a project of a config.
+ * Loads the settings of a run. The config file and project come from `--config` / `--project`,
+ * then from the `HIK_CONFIG` / `HIK_PROJECT` environment variables, then from the config
+ * shipped in the repository (its default project).
  *
- * @param config a validated config
- * @param project the project name; the config's default when omitted
+ * @param args the command-line arguments, normally `Deno.args`
+ * @param env looks up an environment variable; defaults to the process environment
+ * @throws {ConfigError} when the file is missing or invalid
  */
-export function applyConfig(config: Config, project?: string): string {
-  const { name, project: p } = selectProject(config, project);
-  const next = fromProject(p);
-  Object.assign(settings.entries, next.settings.entries);
-  Object.assign(settings.paths, next.settings.paths);
-  settings.corpus = next.settings.corpus;
-  Object.assign(settings.processing, next.settings.processing);
-  settings.schedule = next.settings.schedule;
-  abstractSources.splice(0, abstractSources.length, ...next.abstractSources);
-  crossrefWork = next.crossrefWork;
-  return name;
+export async function loadSettings(
+  args: string[] = [],
+  env: (name: string) => string | undefined = (n) => Deno.env.get(n),
+): Promise<Settings> {
+  const flags = configFlags(args);
+  const file = flags.config ?? (env("HIK_CONFIG") || undefined) ??
+    DEFAULT_CONFIG_PATH.pathname;
+  const project = flags.project ?? (env("HIK_PROJECT") || undefined);
+  return buildSettings(await loadConfig(file, env), project, env);
 }
 
 /**
  * The URL that asks a SPARQL endpoint for a query's result as JSON.
  *
- * @param endpoint the SPARQL endpoint
- * @param query the query text, which is URL-encoded here
+ * @param settings the settings of the run
+ * @param endpoint the SPARQL endpoint; the entries endpoint when omitted
+ * @param query the query text, which is URL-encoded here; the entries query when omitted
  */
 export function sparqlUrl(
+  settings: Settings,
   endpoint: string = settings.entries.endpoint,
   query: string = settings.entries.query,
 ): string {
   return `${endpoint}?format=json&query=${encodeURIComponent(query)}`;
-}
-
-/**
- * Applies the config file and project to {@linkcode settings}. Sources, first match wins:
- * `--config` / `--project`, then the `HIK_CONFIG` / `HIK_PROJECT` environment variables.
- * Call before {@linkcode parseOptions}, which takes its defaults from the settings.
- *
- * @throws {ConfigError} when the file is missing or invalid
- */
-export async function applyConfigFromArgs(
-  args: string[],
-  env: (name: string) => string | undefined = (n) => Deno.env.get(n),
-): Promise<void> {
-  const parsed = parseArgs(args, {
-    string: ["config", "project"],
-    alias: { config: "c" },
-  });
-  const config = parsed.config ?? (env("HIK_CONFIG") || undefined);
-  const project = parsed.project ?? (env("HIK_PROJECT") || undefined);
-  if (config == null && project == null) return;
-  const file = config ?? DEFAULT_CONFIG_PATH.pathname;
-  applyConfig(await loadConfig(file, env), project);
 }
 
 // ##### Command line ##################################################################
@@ -233,12 +204,13 @@ export interface RunOptions {
 }
 
 /**
- * Command-line flags merged with the defaults above.
+ * Command-line flags merged with the defaults of the settings.
  *
  * @param args the arguments, normally `Deno.args`
+ * @param settings the settings of the run
  * @returns the options of the run
  */
-export function parseOptions(args: string[]): RunOptions {
+export function parseOptions(args: string[], settings: Settings): RunOptions {
   const parsed = parseArgs(args, {
     string: ["items", "file", "url", "cron", "config", "project"],
     boolean: ["pull", "prune"],
@@ -271,7 +243,7 @@ export function parseOptions(args: string[]): RunOptions {
   const pull = Boolean(parsed.pull);
   return {
     pull,
-    url: parsed.url ?? (pull ? sparqlUrl() : null),
+    url: parsed.url ?? (pull ? sparqlUrl(settings) : null),
     items: parsed.items ?? null,
     // Pulled entries are saved to the configured file unless -f says otherwise.
     file: parsed.file ?? (pull ? settings.entries.file : null),

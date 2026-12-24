@@ -197,17 +197,18 @@ Deno.test("unset variables without a default are all reported with their path", 
 });
 
 Deno.test("HIK_CONFIG and HIK_PROJECT choose the config and project", async () => {
-  const { applyConfigFromArgs, settings } = await import("../mod.ts");
+  const { loadSettings } = await import("../mod.ts");
   const file = await Deno.makeTempFile({ suffix: ".json" });
   const doc = raw();
   doc.projects.other = structuredClone(doc.projects.enkore);
   doc.projects.other.outputs.logs = "./other-logs/";
   await Deno.writeTextFile(file, JSON.stringify(doc));
-  const before = settings.paths.logs;
   const env = (n: string) => ({ HIK_CONFIG: file, HIK_PROJECT: "other" })[n];
-  await applyConfigFromArgs([], env);
-  assertEquals(settings.paths.logs, "./other-logs/");
+  const fromEnv = await loadSettings([], env);
+  assertEquals(fromEnv.project, "other");
+  assertEquals(fromEnv.paths.logs, "./other-logs/");
   // a flag beats the variable
-  await applyConfigFromArgs(["--project", "enkore"], env);
-  assertEquals(settings.paths.logs, before);
+  const fromFlag = await loadSettings(["--project", "enkore"], env);
+  assertEquals(fromFlag.project, "enkore");
+  assertEquals(fromFlag.paths.logs, "./logs/");
 });

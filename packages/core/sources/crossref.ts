@@ -4,7 +4,6 @@
  * @module
  */
 
-import { crossrefWorkUrl } from "../settings.ts";
 import { getLogger } from "../logger.ts";
 import type { CrossrefItem } from "../types.ts";
 
@@ -15,7 +14,10 @@ const log = getLogger("crossref");
  * the request failed). Rate limits (429) and 5xx answers are retried with
  * back-off by the shared fetch in src/util/http.ts.
  */
-export async function fetchCrossrefItem(doi: string | undefined): Promise<CrossrefItem | null> {
+export async function fetchCrossrefItem(
+  doi: string | undefined,
+  crossrefWorkUrl: (doi: string) => string,
+): Promise<CrossrefItem | null> {
   if (!doi) return null;
   try {
     const response = await fetch(crossrefWorkUrl(doi));

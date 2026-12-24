@@ -17,7 +17,6 @@
  */
 
 import * as log from "@std/log";
-import { settings } from "./settings.ts";
 
 // ##### Messages ######################################################################
 
@@ -55,7 +54,7 @@ export interface LoggingOptions {
  * @param options.dir directory of `process.log`; no file when null
  */
 export async function setupLogging(
-  { consoleLevel = "DEBUG", dir = settings.paths.logs }: LoggingOptions = {},
+  { consoleLevel = "DEBUG", dir = null }: LoggingOptions = {},
 ): Promise<void> {
   const handlers: Record<string, log.BaseHandler> = {
     console: new log.ConsoleHandler("DEBUG", {
@@ -129,7 +128,7 @@ export const RUN_LOG_FILES: Record<string, string | null> = {
  * "\r\n", as before, so the files keep their layout.
  */
 export class RunLog {
-  constructor(private dir: string = settings.paths.logs) {}
+  constructor(private dir: string) {}
 
   /** Replace a file's content. */
   write(file: string, content: string): void {

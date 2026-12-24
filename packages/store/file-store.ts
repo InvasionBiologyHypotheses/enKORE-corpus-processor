@@ -15,15 +15,14 @@ import {
   type PruneResult,
   type RecordStore,
   recordFilename,
-  settings,
   writeTXT,
 } from "@hik/core";
 
 /** A {@linkcode RecordStore} that keeps one XML file per record in a directory. */
 export class FileRecordStore implements RecordStore {
   constructor(
-    private dir: string = settings.paths.processed,
-    private deletedTemplatePath: string = settings.paths.deletedTemplate,
+    private dir: string,
+    private deletedTemplatePath: string,
   ) {}
 
   /**

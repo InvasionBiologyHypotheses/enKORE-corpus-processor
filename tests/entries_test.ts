@@ -1,6 +1,6 @@
 // Issue #93: test entry files are valid, and empty lists are errors, not fallbacks.
 import { assert, assertEquals, assertRejects, assertThrows } from "@std/assert";
-import { SPARQL_QUERY, settings } from "@hik/core";
+import { loadSettings } from "@hik/core";
 import { assertEntries, assertNotShrunk, fetchEntries, itemUrls, qidOf, reduceEntries } from "@hik/core";
 
 const item = (q: string) => ({ item: { type: "uri", value: `http://www.wikidata.org/entity/${q}` }, topic: { value: "x" } });
@@ -101,7 +101,9 @@ Deno.test("an empty pull fails whatever the previous list was", async () => {
   });
 });
 
-Deno.test("the default query runs on QLever and needs no federation or label service", () => {
+Deno.test("the default query runs on QLever and needs no federation or label service", async () => {
+  const settings = await loadSettings([], () => undefined);
+  const SPARQL_QUERY = settings.entries.query;
   assertEquals(settings.entries.endpoint, "https://qlever.dev/api/wikidata");
   assert(SPARQL_QUERY.includes("PREFIX wdt:"));
   assert(!SPARQL_QUERY.includes("SERVICE"));

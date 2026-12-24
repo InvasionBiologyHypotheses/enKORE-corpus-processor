@@ -1,12 +1,15 @@
 // Tests for the small modules: metadata processor, saver, config, scheduler, metrics.
 import { assert, assertEquals } from "@std/assert";
 
-import { parseOptions, settings, sparqlUrl } from "@hik/core";
+import { loadSettings, parseOptions, sparqlUrl } from "@hik/core";
+
 import { Metrics } from "@hik/core";
 import { buildMetadata } from "@hik/core";
 import { FileRecordStore } from "@hik/store";
 import { runScheduled } from "../packages/cli/scheduler.ts";
 import type { WikidataItem } from "@hik/core";
+
+const settings = await loadSettings([], () => undefined);
 
 const CC = { license: [{ URL: "http://creativecommons.org/licenses/by/4.0/" }], publisher: "Crossref Press" };
 
@@ -115,19 +118,19 @@ Deno.test("FileRecordStore keeps datestamps stable: unchanged records and tombst
 });
 
 Deno.test("a pulled run saves to the configured entries file unless -f says otherwise", () => {
-  const defaults = parseOptions([]);
+  const defaults = parseOptions([], settings);
   assertEquals(defaults.pull, true);
   assertEquals(defaults.file, settings.entries.file);
-  assertEquals(defaults.url, sparqlUrl());
+  assertEquals(defaults.url, sparqlUrl(settings));
   assertEquals(defaults.size, settings.processing.batchSize);
-  const test = parseOptions(["-p", "false", "-f", "./corpus/entries_test00.json", "-s", "5", "-d", "10"]);
+  const test = parseOptions(["-p", "false", "-f", "./corpus/entries_test00.json", "-s", "5", "-d", "10"], settings);
   assertEquals([test.pull, test.file, test.url, test.size, test.delay], [false, "./corpus/entries_test00.json", null, 5, 10]);
-  assertEquals(parseOptions(["--no-pull", "--prune"]).prune, true);
-  assertEquals(parseOptions(["-i", "a|b"]).items, "a|b");
+  assertEquals(parseOptions(["--no-pull", "--prune"], settings).prune, true);
+  assertEquals(parseOptions(["-i", "a|b"], settings).items, "a|b");
 });
 
 Deno.test("the SPARQL URL asks for JSON and carries the whole query", () => {
-  const url = new URL(sparqlUrl());
+  const url = new URL(sparqlUrl(settings));
   assertEquals(url.origin + url.pathname, "https://qlever.dev/api/wikidata");
   assertEquals(url.searchParams.get("format"), "json");
   assert(url.searchParams.get("query")!.includes("wdt:P6104 wd:Q56241615"));
