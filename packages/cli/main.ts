@@ -28,11 +28,7 @@ async function main(): Promise<void> {
   const userAgent = installPoliteFetch({
     userAgent: Deno.env.get("USER_AGENT") || DEFAULT_USER_AGENT,
     onRetry: ({ url, status, attempt, waitMs }) =>
-      log.warn(
-        `HTTP ${status} from ${url}; retry ${attempt} in ${
-          Math.round(waitMs / 1000)
-        }s`,
-      ),
+      log.warn(`HTTP ${status} from ${url}; retry ${attempt} in ${Math.round(waitMs / 1000)}s`),
   });
   initWikidataSource(userAgent);
 
