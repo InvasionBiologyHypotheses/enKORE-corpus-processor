@@ -9,6 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Check out the corpus repository (data for the corpus checks)
+        uses: actions/checkout@v7
+        with:
+          repository: InvasionBiologyHypotheses/enKORE-corpus
+          path: corpus
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
@@ -26,7 +31,7 @@ jobs:
         # Reports problems in the current corpus without blocking the PR;
         # they are fixed when the corpus is regenerated with the new cleaner.
         continue-on-error: true
-        run: scripts/xsd-validate.sh corpus/processed
+        run: scripts/xsd-validate.sh corpus/oai_pmh/oai_dc
   ui:
     runs-on: ubuntu-latest
     defaults:

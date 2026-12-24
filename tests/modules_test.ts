@@ -123,8 +123,8 @@ Deno.test("a pulled run saves to the configured entries file unless -f says othe
   assertEquals(defaults.file, settings.entries.file);
   assertEquals(defaults.url, sparqlUrl(settings));
   assertEquals(defaults.size, settings.processing.batchSize);
-  const test = parseOptions(["-p", "false", "-f", "./corpus/entries_test00.json", "-s", "5", "-d", "10"], settings);
-  assertEquals([test.pull, test.file, test.url, test.size, test.delay], [false, "./corpus/entries_test00.json", null, 5, 10]);
+  const test = parseOptions(["-p", "false", "-f", "./tests/fixtures/entries/entries_test00.json", "-s", "5", "-d", "10"], settings);
+  assertEquals([test.pull, test.file, test.url, test.size, test.delay], [false, "./tests/fixtures/entries/entries_test00.json", null, 5, 10]);
   assertEquals(parseOptions(["--no-pull", "--prune"], settings).prune, true);
   assertEquals(parseOptions(["-i", "a|b"], settings).items, "a|b");
 });

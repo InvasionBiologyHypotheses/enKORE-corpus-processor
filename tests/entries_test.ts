@@ -17,15 +17,15 @@ Deno.test("reduceEntries keeps one binding per item, in order", () => {
   assertEquals(Object.keys(out.results.bindings[0]), ["item"]);
 });
 
-Deno.test("every corpus/entries_test*.json that is tracked is non-empty valid SPARQL JSON", async () => {
-  for await (const e of Deno.readDir("corpus")) {
+Deno.test("every tests/fixtures/entries/entries_test*.json is non-empty valid SPARQL JSON", async () => {
+  for await (const e of Deno.readDir("tests/fixtures/entries")) {
     if (!/^entries_test.*\.json$/.test(e.name)) continue;
-    assertEntries(JSON.parse(await Deno.readTextFile(`corpus/${e.name}`)), e.name);
+    assertEntries(JSON.parse(await Deno.readTextFile(`tests/fixtures/entries/${e.name}`)), e.name);
   }
 });
 
 Deno.test("entries_test00.json has a handful of unique items", async () => {
-  const d = JSON.parse(await Deno.readTextFile("corpus/entries_test00.json"));
+  const d = JSON.parse(await Deno.readTextFile("tests/fixtures/entries/entries_test00.json"));
   assertEquals(reduceEntries(d).results.bindings.length, d.results.bindings.length);
   assertEquals(d.results.bindings.length >= 3 && d.results.bindings.length <= 5, true);
 });

@@ -3,7 +3,7 @@
  * 913fbdc) with the current corpus and prints a report by category.
  *
  *   deno run --allow-read --allow-write --allow-env --allow-run=git,tar scripts/baseline-report.ts \
- *     [--old-ref <git ref>] [--old-dir <dir>] [--new-dir corpus/processed] \
+ *     [--old-ref <git ref>] [--old-dir <dir>] [--new-dir corpus/oai_pmh/oai_dc] \
  *     [--out <report.md>] [--overrides <overrides.json>] [--json <summary.json>]
  *
  * Nothing in corpus/ is changed. The old exports come from `git archive` into
@@ -30,7 +30,7 @@ const { values: o } = parseArgs({
   options: {
     "old-ref": { type: "string", default: "913fbdc5^" },
     "old-dir": { type: "string" },
-    "new-dir": { type: "string", default: "corpus/processed" },
+    "new-dir": { type: "string", default: "corpus/oai_pmh/oai_dc" },
     out: { type: "string" },
     overrides: { type: "string" },
     json: { type: "string" },

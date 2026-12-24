@@ -20,6 +20,13 @@ jobs:
           deno-version: v2.x
       - name: Check out repo
         uses: actions/checkout@v7
+      - name: Check out the corpus repository
+        uses: actions/checkout@v7
+        with:
+          repository: InvasionBiologyHypotheses/enKORE-corpus
+          path: corpus
+          # A token with write access to the corpus repository (secret CORPUS_TOKEN).
+          token: ${{ secrets.CORPUS_TOKEN }}
       - name: Create Log Directory
         run: mkdir -p logs
       - name: Run Corpus Processor
@@ -29,12 +36,16 @@ jobs:
         continue-on-error: true
         run: |
           sudo apt-get update && sudo apt-get install -y libxml2-utils
-          scripts/xsd-validate.sh corpus/processed
+          scripts/xsd-validate.sh corpus/oai_pmh/oai_dc
       - name: Set Date Environment Variable
         id: date
         run: echo "title=Automatic Corpus Processing: $(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
         with:
+          # The pull request is opened in the corpus repository, not in this one.
+          path: corpus
+          token: ${{ secrets.CORPUS_TOKEN }}
           title: ${{ steps.date.outputs.title }}
           branch: corpus-update
+          commit-message: ${{ steps.date.outputs.title }}

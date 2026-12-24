@@ -9,7 +9,7 @@ Deno.test("default config reproduces the previous settings", async () => {
   assertEquals(settings.entries.minShare, 0.8);
   assertEquals(settings.entries.file, "./corpus/entries_log2.json");
   assertEquals(settings.paths, {
-    processed: "./corpus/processed/",
+    processed: "./corpus/oai_pmh/oai_dc/",
     deletedTemplate: "./corpus/Template_emptied_XML.txt",
     reducedEntries: "./corpus/reduced_entries.json",
     logs: "./logs/",
@@ -91,7 +91,7 @@ Deno.test("--config and --project build the settings of another project", async 
 
   // loading another project does not touch settings that were built earlier
   const enkore = await loadSettings([], noEnv);
-  assertEquals(enkore.paths.processed, "./corpus/processed/");
+  assertEquals(enkore.paths.processed, "./corpus/oai_pmh/oai_dc/");
 
   await assertRejects(
     () =>

@@ -19,7 +19,7 @@ To run the corpus locally, clone this repo, install deno and run:
 
 There are various flags that can be used to control the processor.
 
-`deno run --allow-read --allow-write --allow-net --allow-env ./packages/cli/main.ts -f ./corpus/entries.json`
+`deno run --allow-read --allow-write --allow-net --allow-env ./packages/cli/main.ts -f ./corpus/entries_log2.json`
 
 Flags (see `packages/core/settings.ts`): `-p false` reads the entries from `-f <file>` instead of pulling them, `-i "<url>|<url>"` processes just those items, `-s`/`-o`/`-d` set the batch size, first item and rest between batches (ms), `--prune` blanks the records that are not in the entries even when not pulling, and `--cron "<expr>"` repeats the run on a schedule (cron expression with seconds). Set `USER_AGENT` in `.env` to add contact details to every request.
 
@@ -61,7 +61,7 @@ Each record is then validated (`packages/core/quality/validate.ts`): well-formed
 
 Anything that can't be fixed reliably (likely mojibake, unknown entities or markup, replacement characters, missing fields, invalid records) goes into `logs/flags.json` with the Q-id, field, rule and a snippet. The counts are printed at the end of a run and added to the GitHub job summary, with a warning if the total went up since the last run.
 
-Zero-byte files in `corpus/processed/` are deletion markers for the OAI-PMH server. Validation skips them and they are not flagged.
+Zero-byte files in `corpus/oai_pmh/oai_dc/` are deletion markers for the OAI-PMH server. Validation skips them and they are not flagged.
 
 Tests: `deno task test`. Schema check with xmllint: `scripts/xsd-validate.sh [files or directories]` (uses the local copies in `schemas/`).
 

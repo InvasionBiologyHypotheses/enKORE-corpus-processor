@@ -14,7 +14,7 @@ const log = getLogger("report");
 export interface RunSummary {
   /** Seconds the run took. */
   seconds: number;
-  /** Records in corpus/processed/: all, with content, and deleted-record markers. */
+  /** Records in the corpus checkout: all, with content, and deleted-record markers. */
   files: { total: number; content: number; empty: number };
   /** Result of validating the corpus. */
   validation: { valid: number; invalid: number; deleted: number } | null;
