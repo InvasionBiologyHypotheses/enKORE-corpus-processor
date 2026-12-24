@@ -136,19 +136,25 @@ export function sparqlUrl(
 }
 
 /**
- * Applies `--config` / `--project` from the arguments (if any) to {@linkcode settings}.
+ * Applies the config file and project to {@linkcode settings}. Sources, first match wins:
+ * `--config` / `--project`, then the `HIK_CONFIG` / `HIK_PROJECT` environment variables.
  * Call before {@linkcode parseOptions}, which takes its defaults from the settings.
  *
  * @throws {ConfigError} when the file is missing or invalid
  */
-export async function applyConfigFromArgs(args: string[]): Promise<void> {
-  const { config, project } = parseArgs(args, {
+export async function applyConfigFromArgs(
+  args: string[],
+  env: (name: string) => string | undefined = (n) => Deno.env.get(n),
+): Promise<void> {
+  const parsed = parseArgs(args, {
     string: ["config", "project"],
     alias: { config: "c" },
   });
+  const config = parsed.config ?? (env("HIK_CONFIG") || undefined);
+  const project = parsed.project ?? (env("HIK_PROJECT") || undefined);
   if (config == null && project == null) return;
   const file = config ?? DEFAULT_CONFIG_PATH.pathname;
-  applyConfig(await loadConfig(file), project);
+  applyConfig(await loadConfig(file, env), project);
 }
 
 // ##### Command line ##################################################################
