@@ -10,7 +10,7 @@
  * @module
  */
 
-import { type RecordStore, type RunOptions, settings } from "@hik/core";
+import type { RecordStore, RunOptions, Settings } from "@hik/core";
 import { fetchEntries, itemUrls, qidOf } from "@hik/core";
 import { getLogger, Metrics, RunLog } from "@hik/core";
 import { processItem } from "@hik/core";
@@ -35,14 +35,14 @@ export interface Modules {
 }
 
 /** Files only, or files plus the SQLite snapshot when `outputs.snapshot` is set. */
-export function defaultStore(): RecordStore {
-  const files = new FileRecordStore();
+export function defaultStore(settings: Settings): RecordStore {
+  const files = new FileRecordStore(settings.paths.processed, settings.paths.deletedTemplate);
   const path = settings.paths.snapshot;
   return path ? new SnapshotRecordStore(files, new Snapshot(path)) : files;
 }
 
-/** The real modules, each wired to its default settings. */
-export const defaultModules = (): Modules => ({
+/** The real modules, each wired to the settings of the run. */
+export const defaultModules = (settings: Settings): Modules => ({
   fetchEntries: (o) => fetchEntries({
       pull: o.pull,
       url: o.url,
@@ -51,9 +51,9 @@ export const defaultModules = (): Modules => ({
       minShare: settings.entries.minShare,
     }),
   fetchItems: fetchWikidataItems,
-  fetchSources,
-  store: defaultStore(),
-  runLog: new RunLog(),
+  fetchSources: (item) => fetchSources(item, settings),
+  store: defaultStore(settings),
+  runLog: new RunLog(settings.paths.logs),
   sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
 });
 
@@ -68,7 +68,11 @@ export interface RunResult {
 }
 
 /** The item URLs of this run: from -i, or from the entries. */
-async function selectItems(options: RunOptions, modules: Modules): Promise<string[]> {
+async function selectItems(
+  options: RunOptions,
+  modules: Modules,
+  settings: Settings,
+): Promise<string[]> {
   if (options.items) return options.items.split("|").filter(Boolean);
 
   const entries = await modules.fetchEntries(options);
@@ -130,11 +134,13 @@ async function processBatch(
  * Runs the pipeline once. Throws when the entries can't be used.
  *
  * @param options the options of the run
+ * @param settings the settings of the run
  * @param modules what the controller calls; tests pass stand-ins
  */
 export async function runPipeline(
   options: RunOptions,
-  modules: Modules = defaultModules(),
+  settings: Settings,
+  modules: Modules = defaultModules(settings),
 ): Promise<RunResult> {
   const started = Date.now();
   const flags = new FlagCollector();
@@ -144,7 +150,7 @@ export async function runPipeline(
   runLog.start();
   log.info(`Run started at ${new Date(started).toISOString()}`);
 
-  const urls = await selectItems(options, modules);
+  const urls = await selectItems(options, modules, settings);
   log.info(`${urls.length} items to process`);
   if (urls.length === 0) {
     log.info("No items to process - exiting.");
@@ -208,7 +214,7 @@ export async function runPipeline(
     emptied,
     metrics: metrics.snapshot(),
     validation: { valid: corpus.valid, invalid: corpus.invalid, deleted: corpus.deleted },
-  });
+  }, settings.paths);
 
   return { items: urls.length, metrics: metrics.snapshot(), flags: flags.flags.length };
 }

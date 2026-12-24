@@ -7,6 +7,7 @@
  * @module
  */
 
+import type { Settings } from "../settings.ts";
 import type { SourceBundle, WikidataItem } from "../types.ts";
 import { findAbstract } from "./abstracts.ts";
 import { fetchCrossrefItem } from "./crossref.ts";
@@ -14,8 +15,11 @@ import { fetchCrossrefItem } from "./crossref.ts";
 export { fetchWikidataItems, initWikidataSource } from "./wikidata.ts";
 
 /** Everything the other sources have for a work that Wikidata already described. */
-export async function fetchSources(wikidataItem: WikidataItem): Promise<SourceBundle> {
-  const crossrefItem = await fetchCrossrefItem(wikidataItem.DOI);
-  const abstract = await findAbstract(wikidataItem);
+export async function fetchSources(
+  wikidataItem: WikidataItem,
+  settings: Pick<Settings, "abstractSources" | "crossrefWorkUrl">,
+): Promise<SourceBundle> {
+  const crossrefItem = await fetchCrossrefItem(wikidataItem.DOI, settings.crossrefWorkUrl);
+  const abstract = await findAbstract(wikidataItem, settings.abstractSources);
   return { wikidataItem, crossrefItem, abstract };
 }

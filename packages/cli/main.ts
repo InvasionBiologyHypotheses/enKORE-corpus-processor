@@ -9,7 +9,7 @@
 
 import { load } from "@std/dotenv";
 
-import { applyConfigFromArgs, parseOptions } from "@hik/core";
+import { loadSettings, parseOptions } from "@hik/core";
 import { runPipeline } from "./controller.ts";
 import { getLogger, setupLogging } from "@hik/core";
 import { runScheduled } from "./scheduler.ts";
@@ -19,7 +19,6 @@ import { DEFAULT_USER_AGENT, installPoliteFetch } from "@hik/core";
 /** Sets up the environment, logging and HTTP, then runs the pipeline once or on the schedule. Exits the process when done. */
 async function main(): Promise<void> {
   await load({ export: true });
-  await setupLogging();
   const log = getLogger("main");
 
   // Every request gets a User-Agent and is retried with back-off on 429/502/503/504 (#93).
@@ -33,10 +32,11 @@ async function main(): Promise<void> {
   initWikidataSource(userAgent);
 
   try {
-    await applyConfigFromArgs(Deno.args);
-    const options = parseOptions(Deno.args);
+    const settings = await loadSettings(Deno.args);
+    await setupLogging({ dir: settings.paths.logs });
+    const options = parseOptions(Deno.args, settings);
     await runScheduled(async () => {
-      await runPipeline(options);
+      await runPipeline(options, settings);
     }, options.cron);
   } catch (error) {
     log.error(error instanceof Error ? error.message : String(error));

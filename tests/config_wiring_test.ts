@@ -1,16 +1,10 @@
 import { assertEquals, assertRejects } from "@std/assert";
-import { ConfigError } from "@hik/core";
-import {
-  abstractSources,
-  applyConfigFromArgs,
-  crossrefWorkUrl,
-  parseOptions,
-  settings,
-  sparqlUrl,
-} from "@hik/core";
+import { ConfigError, loadSettings, parseOptions, sparqlUrl } from "@hik/core";
 
-// The values the pipeline used before settings came from config/enkore.yaml.
-Deno.test("default config reproduces the previous settings", () => {
+const noEnv = () => undefined;
+
+Deno.test("default config reproduces the previous settings", async () => {
+  const settings = await loadSettings([], noEnv);
   assertEquals(settings.entries.endpoint, "https://qlever.dev/api/wikidata");
   assertEquals(settings.entries.minShare, 0.8);
   assertEquals(settings.entries.file, "./corpus/entries_log2.json");
@@ -27,32 +21,32 @@ Deno.test("default config reproduces the previous settings", () => {
     batchSize: 1,
   });
   assertEquals(settings.schedule, "");
-  assertEquals(abstractSources.map((s) => s.name), [
+  assertEquals(settings.abstractSources.map((s) => s.name), [
     "crossref",
     "pmc",
     "pubmed",
   ]);
   assertEquals(
-    abstractSources[0].url("10.1/x"),
+    settings.abstractSources[0].url("10.1/x"),
     "https://api.crossref.org/v1/works/10.1/x",
   );
   assertEquals(
-    abstractSources[1].url("123"),
+    settings.abstractSources[1].url("123"),
     "https://www.ebi.ac.uk/europepmc/webservices/rest/article/PMC/PMC123?resultType=core&format=json",
   );
   assertEquals(
-    crossrefWorkUrl("10.1/x"),
+    settings.crossrefWorkUrl("10.1/x"),
     "https://api.crossref.org/works/10.1%2Fx",
   );
   assertEquals(
-    sparqlUrl().startsWith(
+    sparqlUrl(settings).startsWith(
       "https://qlever.dev/api/wikidata?format=json&query=PREFIX%20wd",
     ),
     true,
   );
 });
 
-Deno.test("--config and --project switch the setup, others are untouched", async () => {
+Deno.test("--config and --project build the settings of another project", async () => {
   const dir = await Deno.makeTempDir();
   const base = await Deno.readTextFile(
     new URL("../config/enkore.yaml", import.meta.url),
@@ -74,47 +68,38 @@ Deno.test("--config and --project switch the setup, others are untouched", async
 `;
   await Deno.writeTextFile(`${dir}/multi.yaml`, base + extra);
 
-  const saved = structuredClone({
-    settings,
-    sources: abstractSources.map((s) => s.name),
-  });
-  const savedSources = [...abstractSources];
-  try {
-    await applyConfigFromArgs([
-      "--config",
-      `${dir}/multi.yaml`,
-      "--project",
-      "other",
-    ]);
-    const o = parseOptions([]);
-    assertEquals(settings.paths.processed, "./o/p/");
-    assertEquals([o.size, o.delay, o.offset, o.cron], [
-      4,
-      50,
-      3,
-      "0 0 3 * * *",
-    ]);
-    assertEquals(o.file, "./o/entries.json");
-    assertEquals(abstractSources.map((s) => s.name), ["ex"]);
-    assertEquals(abstractSources[0].url("7"), "https://example.org/abs/7");
-    assertEquals(sparqlUrl().startsWith("https://example.org/sparql?"), true);
+  await Deno.writeTextFile(`${dir}/multi.yaml`, base + extra);
 
-    await assertRejects(
-      () =>
-        applyConfigFromArgs([
-          "--config",
-          `${dir}/multi.yaml`,
-          "--project",
-          "nope",
-        ]),
-      ConfigError,
-      'project "nope" not found',
-    );
-  } finally {
-    Object.assign(settings.entries, saved.settings.entries);
-    Object.assign(settings.paths, saved.settings.paths);
-    Object.assign(settings.processing, saved.settings.processing);
-    settings.schedule = saved.settings.schedule;
-    abstractSources.splice(0, abstractSources.length, ...savedSources);
-  }
+  const settings = await loadSettings(
+    ["--config", `${dir}/multi.yaml`, "--project", "other"],
+    noEnv,
+  );
+  const o = parseOptions([], settings);
+  assertEquals(settings.project, "other");
+  assertEquals(settings.paths.processed, "./o/p/");
+  assertEquals([o.size, o.delay, o.offset, o.cron], [4, 50, 3, "0 0 3 * * *"]);
+  assertEquals(o.file, "./o/entries.json");
+  assertEquals(settings.abstractSources.map((s) => s.name), ["ex"]);
+  assertEquals(
+    settings.abstractSources[0].url("7"),
+    "https://example.org/abs/7",
+  );
+  assertEquals(
+    sparqlUrl(settings).startsWith("https://example.org/sparql?"),
+    true,
+  );
+
+  // loading another project does not touch settings that were built earlier
+  const enkore = await loadSettings([], noEnv);
+  assertEquals(enkore.paths.processed, "./corpus/processed/");
+
+  await assertRejects(
+    () =>
+      loadSettings(
+        ["--config", `${dir}/multi.yaml`, "--project", "nope"],
+        noEnv,
+      ),
+    ConfigError,
+    'project "nope" not found',
+  );
 });

@@ -7,7 +7,6 @@
  * @module
  */
 
-import { settings } from "./settings.ts";
 import { getLogger, timestamp } from "./logger.ts";
 
 const log = getLogger("report");
@@ -78,11 +77,14 @@ ${sections.filter((s) => s.length).map((s) => hr + s.join("")).join("")}
 }
 
 /** Writes logs/report.html, and copies it to the public folder when that exists (Toolforge). */
-export async function writeReport(summary: RunSummary): Promise<void> {
-  const path = `${settings.paths.logs}report.html`;
+export async function writeReport(
+  summary: RunSummary,
+  paths: { logs: string; publicReport: string },
+): Promise<void> {
+  const path = `${paths.logs}report.html`;
   await Deno.writeTextFile(path, renderReport(summary));
   try {
-    await Deno.copyFile(path, settings.paths.publicReport);
+    await Deno.copyFile(path, paths.publicReport);
     log.info("Running inside Toolforge: report.html was copied to public_html");
   } catch {
     log.debug("Running outside Toolforge: no public_html to copy report.html to");

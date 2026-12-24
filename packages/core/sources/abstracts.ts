@@ -6,7 +6,7 @@
 
 import get from "just-safe-get";
 
-import { type AbstractSource, abstractSources } from "../settings.ts";
+import type { AbstractSource } from "../settings.ts";
 import { getLogger } from "../logger.ts";
 import type { WikidataItem } from "../types.ts";
 
@@ -37,7 +37,7 @@ export async function fetchAbstract(
 /** The first abstract any service has for the item, or null. */
 export async function findAbstract(
   item: WikidataItem,
-  sources: AbstractSource[] = abstractSources,
+  sources: AbstractSource[],
 ): Promise<string | null> {
   for (const source of sources) {
     const found = await fetchAbstract(item, source);
